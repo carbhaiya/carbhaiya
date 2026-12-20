@@ -11,7 +11,7 @@ Goal: one useful, original English post per day for Google Search and Google Dis
 ## Writing standard
 - Human, simple English for Indian buyers; direct answer near the start.
 - Original analysis: who should buy, who should skip, total cost, practical trade-offs and a clear verdict.
-- Usually 800-1,200 words for guides; shorter only for genuine news with complete facts.
+- No fixed word count (Kendall confirmed 2026-12-20; Google has no preferred word count). Length follows search intent: news/price updates as short as the complete verified facts allow, guides/comparisons only as long as needed to fully answer the buyer question. Never pad to reach a number, and never publish thin content that leaves the reader needing to search again. Follow current Google guidance: people-first helpful content, E-E-A-T/trust, original analysis and calculations, entity/topic clarity, freshness only when genuinely updated, and Search Console feedback over superstition.
 - Natural headings, tables/checklists where useful, no keyword stuffing or repeated AI phrases.
 - Internal links to related posts and calculators; external links to primary sources when needed.
 - Accurate title without clickbait that the article cannot support.
