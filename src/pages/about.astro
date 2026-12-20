@@ -1,4 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Content, frontmatter } from '../content/pages/about.md';
 ---
-<BaseLayout title="About Car Bhaiya" description="Car Bhaiya helps Indian car buyers understand new cars, electric cars, prices and ownership costs in simple language."><article class="article"><h1>About Car Bhaiya</h1><p>Car Bhaiya is made for car buyers in India. We explain upcoming cars, electric cars, price updates and buying decisions in clear, simple English.</p><p>Our goal is not just to report car news. We help you judge whether a car fits your budget, driving needs and family requirements.</p></article></BaseLayout>
+<BaseLayout title={frontmatter.title + ' | Car Bhaiya'} description={frontmatter.description}><article class="article"><Content /></article></BaseLayout>

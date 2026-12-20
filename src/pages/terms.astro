@@ -1,4 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Content, frontmatter } from '../content/pages/terms.md';
 ---
-<BaseLayout title="Terms of Use | Car Bhaiya" description="Car Bhaiya terms of use."><article class="article"><h1>Terms of Use</h1><p>The information on this website is for general guidance only. Before making a final car-buying decision, confirm prices, features and loan terms with the dealer, bank and official sources.</p></article></BaseLayout>
+<BaseLayout title={frontmatter.title + ' | Car Bhaiya'} description={frontmatter.description}><article class="article"><Content /></article></BaseLayout>

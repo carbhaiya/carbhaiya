@@ -1,8 +1,11 @@
 ---
 import '../styles/global.css';
+import settings from '../data/site-settings.json';
 const { title = 'Car Bhaiya — India Car News, Prices & Buying Guides', description = 'Simple India car news, upcoming cars, electric car guides, prices and practical buying advice.', image = '/images/default-cover.svg', type = 'website', pubDate, updatedDate, author } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const imageUrl = new URL(image, Astro.site);
+const adsenseId = settings.adsensePublisherId.trim();
+const adsenseAccount = adsenseId ? (adsenseId.startsWith('ca-') ? adsenseId : `ca-${adsenseId}`) : '';
 const schema = type === 'article' ? {
   '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
   image: [imageUrl.href], datePublished: pubDate?.toISOString(), dateModified: (updatedDate || pubDate)?.toISOString(),
@@ -33,6 +36,11 @@ const schema = type === 'article' ? {
   <meta name="theme-color" content="#0b1220" />
   <link rel="alternate" type="application/rss+xml" title="Car Bhaiya RSS" href="/rss.xml" />
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  {settings.searchConsoleVerification && <meta name="google-site-verification" content={settings.searchConsoleVerification} />}
+  {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
+  {settings.enableAds && adsenseAccount && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseAccount}`} crossorigin="anonymous"></script>}
+  {settings.analyticsMeasurementId && <script async src={`https://www.googletagmanager.com/gtag/js?id=${settings.analyticsMeasurementId}`}></script>}
+  {settings.analyticsMeasurementId && <script set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${settings.analyticsMeasurementId}');`} />}
 </head>
 <body>
   <header class="topbar"><div class="wrap">
@@ -46,8 +54,20 @@ const schema = type === 'article' ? {
   <main><slot /></main>
   <footer><div class="wrap">
     <p><strong>Car Bhaiya</strong> — Simple, practical guidance for car buyers in India.</p>
-    <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></p>
+    <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/editorial-policy/">Editorial Policy</a></p>
     <p>Prices and launch dates can change. Always confirm the final on-road price with your local dealer.</p>
   </div></footer>
+  {settings.cookieConsentEnabled && (
+    <div id="cookie-consent" class="cookie-consent" hidden>
+      <p>{settings.cookieConsentText} <a href="/privacy-policy/">Privacy Policy</a></p>
+      <div><button id="cookie-reject" type="button">Reject</button><button id="cookie-accept" type="button">Accept</button></div>
+    </div>
+  )}
+  <script>
+    const banner = document.getElementById('cookie-consent');
+    if (banner && !localStorage.getItem('carbhaiya-cookie-choice')) banner.hidden = false;
+    document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; });
+    document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'rejected'); banner.hidden = true; });
+  </script>
 </body>
 </html>

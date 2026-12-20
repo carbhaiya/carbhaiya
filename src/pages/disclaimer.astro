@@ -1,4 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Content, frontmatter } from '../content/pages/disclaimer.md';
 ---
-<BaseLayout title="Disclaimer | Car Bhaiya" description="Car Bhaiya disclaimer about car prices, launch dates and estimates."><article class="article"><h1>Disclaimer</h1><p>Car prices, launch dates, mileage, range and offers can change by time, city and variant. Expected prices and expected launch dates should not be treated as confirmed information.</p><p>Calculator results are estimates, not a final quote from a bank or dealer.</p></article></BaseLayout>
+<BaseLayout title={frontmatter.title + ' | Car Bhaiya'} description={frontmatter.description}><article class="article"><Content /></article></BaseLayout>

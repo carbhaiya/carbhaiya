@@ -1,4 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import settings from '../data/site-settings.json';
 ---
-<BaseLayout title="Contact Car Bhaiya" description="Contact Car Bhaiya for corrections, suggestions and business enquiries."><article class="article"><h1>Contact Car Bhaiya</h1><p>For corrections, suggestions or business enquiries, please email:</p><p><strong>hello@example.com</strong></p><p>We read every message and reply to genuine enquiries as soon as possible.</p></article></BaseLayout>
+<BaseLayout title="Contact Car Bhaiya" description="Contact Car Bhaiya for corrections, suggestions and business enquiries.">
+  <article class="article">
+    <h1>Contact Car Bhaiya</h1>
+    <p>For corrections, suggestions or business enquiries, please contact the Car Bhaiya team.</p>
+    {settings.contactEmail ? (
+      <p>Email: <a href={`mailto:${settings.contactEmail}`}><strong>{settings.contactEmail}</strong></a></p>
+    ) : (
+      <p>Our public contact email will be published here shortly. Please include the article link when reporting a correction.</p>
+    )}
+    <p>We read every message and reply to genuine enquiries as soon as possible.</p>
+  </article>
+</BaseLayout>

@@ -35,3 +35,45 @@ collections:
       - { label: Draft, name: draft, widget: boolean, default: true }
       - { label: Featured, name: featured, widget: boolean, default: false }
       - { label: Body, name: body, widget: markdown }
+  - name: settings
+    label: Website & AdSense Settings
+    files:
+      - name: site_settings
+        label: AdSense, Search Console, Analytics & Cookies
+        file: src/data/site-settings.json
+        fields:
+          - { label: Site Name, name: siteName, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: Public Contact Email, name: contactEmail, widget: string, required: false, hint: 'Shown on the Contact page. Use a real email address.' }
+          - { label: AdSense Publisher ID, name: adsensePublisherId, widget: string, required: false, hint: 'Example: ca-pub-1234567890123456. This also generates ads.txt and the AdSense verification meta tag.' }
+          - { label: Enable AdSense Ads, name: enableAds, widget: boolean, default: false, hint: 'Turn on only after AdSense approves the site.' }
+          - { label: Google Search Console Verification Code, name: searchConsoleVerification, widget: string, required: false, hint: 'Paste only the content value from the google-site-verification meta tag.' }
+          - { label: Google Analytics Measurement ID, name: analyticsMeasurementId, widget: string, required: false, hint: 'Example: G-XXXXXXXXXX' }
+          - { label: Cookie Consent Banner, name: cookieConsentEnabled, widget: boolean, default: true }
+          - { label: Cookie Consent Text, name: cookieConsentText, widget: text }
+  - name: pages
+    label: Important Pages
+    files:
+      - name: about
+        label: About Page
+        file: src/content/pages/about.md
+        fields: &page_fields
+          - { label: Title, name: title, widget: string }
+          - { label: SEO Description, name: description, widget: text }
+          - { label: Body, name: body, widget: markdown }
+      - name: privacy_policy
+        label: Privacy Policy
+        file: src/content/pages/privacy-policy.md
+        fields: *page_fields
+      - name: terms
+        label: Terms of Use
+        file: src/content/pages/terms.md
+        fields: *page_fields
+      - name: disclaimer
+        label: Disclaimer
+        file: src/content/pages/disclaimer.md
+        fields: *page_fields
+      - name: editorial_policy
+        label: Editorial Policy
+        file: src/content/pages/editorial-policy.md
+        fields: *page_fields
