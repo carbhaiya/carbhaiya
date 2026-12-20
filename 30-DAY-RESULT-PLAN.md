@@ -1,6 +1,6 @@
 # Car Bhaiya 30-day result plan
 
-Start date: the day carbhaiya.in is connected. Kendall wants a visible result within 30 days. Ranking, Discover traffic, AdSense approval and revenue cannot be guaranteed, so the plan targets measurable progress: indexing, impressions, clicks, content depth and AdSense readiness.
+Start date: the day carbhaiya.in is connected. Kendall wants a visible result within 30 days. Ranking, Discover traffic, AdSense approval and revenue cannot be guaranteed, so the plan targets measurable traffic progress first: indexing, impressions, organic clicks and Discover clicks if Google sends them; AdSense readiness is secondary.
 
 ## Day 0-1: Launch correctly
 - Connect carbhaiya.in and www redirect; update canonical, RSS, sitemap and admin URLs.
