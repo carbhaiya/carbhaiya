@@ -1,6 +1,6 @@
 ---
-title: "New Car On-Road Price Mein Kya-Kya Jodta Hai? Booking Se Pehle Checklist"
-description: "Ex-showroom price aur on-road price mein farq samjho. RTO, insurance, TCS aur dealer charges ki poori checklist."
+title: "On-Road Price in India: Complete Checklist Before You Book a Car"
+description: "Understand the difference between ex-showroom and on-road price, including RTO charges, insurance, TCS and dealer fees."
 pubDate: 2026-12-20
 category: Buying Guide
 tags: [on road price, new car, rto, insurance, india]
@@ -11,31 +11,30 @@ draft: false
 featured: true
 ---
 
-Car ki advertisement mein dikhne wali price aksar **ex-showroom price** hoti hai. Ghar tak car lane mein jo total paisa lagta hai, use **on-road price** kehte hain.
+The price shown in most car advertisements is the **ex-showroom price**. The total amount you pay to bring the car home is the **on-road price**.
 
-## On-road price mein kya-kya hota hai?
+## What is included in the on-road price?
 
-1. **Ex-showroom price** — car ki base price
-2. **RTO registration aur road tax** — state ke hisaab se badalta hai
-3. **Insurance** — comprehensive, third-party aur add-ons ke hisaab se
-4. **TCS** — kuch price range par lagu ho sakta hai
-5. **Fastag aur number plate charges**
-6. **Extended warranty ya service package** — agar tum choose karo
-7. **Accessories** — jo tum dealer se lagwao
+1. **Ex-showroom price** of the selected variant
+2. **RTO registration and road tax**, which vary by state
+3. **Insurance**, depending on comprehensive cover, third-party cover and add-ons
+4. **TCS**, where applicable
+5. **FASTag and number plate charges**
+6. **Extended warranty or service package**, if you choose one
 
-## Dealer se ye sawal zaroor poochho
+## Questions to ask the dealer
 
-- Kya ye quote meri city ki final on-road price hai?
-- Insurance mein kaun se add-ons shamil hain?
-- Koi handling ya incidental charge toh nahi hai?
-- Accessories optional hain ya package mein zabardasti jode gaye hain?
-- Discount ke baad final payable amount kitna hoga?
-- Booking amount refundable hai ya nahi?
+- Is this the final on-road price for my city?
+- Which insurance add-ons are included?
+- Are there any handling or incidental charges?
+- Are accessories optional, or have they been added to the package?
+- What is the final payable amount after discounts?
+- Is the booking amount refundable?
 
-## EMI ka hisaab pehle lagao
+## Calculate the EMI first
 
-Sirf car ki price mat dekho. Down payment ke baad loan kitna bachega aur EMI kitni hogi, ye pehle calculate karo. Hamara [Car Loan EMI Calculator](/tools/emi-calculator/) isme madad karega.
+Do not look only at the car's price. Work out the loan amount after your down payment and estimate the monthly EMI before booking. Our [Car Loan EMI Calculator](/tools/emi-calculator/) can help.
 
-## Final baat
+## Bottom line
 
-Do dealers ke quote compare karte waqt sirf discount mat dekho. Insurance, accessories aur extra charges mila kar **final on-road price** compare karo.
+When comparing quotes from two dealers, do not compare only the discount. Compare the **final on-road price** after insurance, accessories and every additional charge.

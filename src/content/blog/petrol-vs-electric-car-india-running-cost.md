@@ -1,6 +1,6 @@
 ---
-title: "Petrol vs Electric Car in India: Monthly Running Cost Kitna Hoga?"
-description: "Petrol aur electric car ka monthly running cost apni driving ke hisaab se samjho, aur jaano EV kis ke liye zyada faydemand hai."
+title: "Petrol vs Electric Car in India: Monthly Running Cost Compared"
+description: "Compare the monthly running cost of a petrol car and an electric car in India, and see who can save more with an EV."
 pubDate: 2026-12-20
 category: Electric Cars
 tags: [electric car, petrol vs ev, running cost, india]
@@ -11,32 +11,32 @@ draft: false
 featured: true
 ---
 
-Electric car lene ka sabse bada sawal ye hota hai: **har mahine bachat kitni hogi?** Jawab tumhari monthly running par depend karta hai.
+The biggest question before buying an electric car is simple: **how much will you save every month?** The answer depends mainly on how much you drive.
 
-## Ek simple example
+## A simple monthly example
 
-Maan lo tum mahine mein 1,200 km chalate ho.
+Suppose you drive 1,200 km every month.
 
-- Petrol car 16 km/litre ka mileage de aur petrol ₹100/litre ho, toh monthly kharcha lagbhag **₹7,500** hoga.
-- Electric car 6 km/kWh chale aur ghar ki bijli ₹8/kWh ho, toh monthly kharcha lagbhag **₹1,600** hoga.
+- A petrol car returning 16 km per litre, with petrol at ₹100 per litre, would cost about **₹7,500 per month** in fuel.
+- An electric car travelling 6 km per kWh, charged at home at ₹8 per kWh, would cost about **₹1,600 per month** in electricity.
 
-Is example mein EV se mahine ki bachat lagbhag **₹5,900** aur saal ki bachat lagbhag **₹70,800** banti hai.
+In this example, the EV saves about **₹5,900 per month**, or roughly **₹70,800 per year**, on running costs.
 
-Apne numbers ke hisaab se exact estimate ke liye hamara [Petrol vs EV Cost Calculator](/tools/petrol-vs-ev-calculator/) use karo.
+Use our [Petrol vs EV Cost Calculator](/tools/petrol-vs-ev-calculator/) to estimate the result with your own driving distance, mileage, fuel price and electricity rate.
 
-## EV kis ke liye sahi hai?
+## Who should consider an EV?
 
-EV zyada faydemand ho sakti hai agar:
+An electric car may be a better fit if:
 
-- Tumhari monthly running zyada hai
-- Ghar ya office mein charging ki suvidha hai
-- Zyada tar driving city mein hoti hai
-- Tum car ko kai saal rakhne wale ho
+- You drive a lot every month
+- You can charge at home or at work
+- Most of your driving is in the city
+- Your regular routes are within the car's real-world range
 
-## EV lene se pehle ye bhi dekho
+## Look beyond running cost
 
-Sirf running cost dekh kar decision mat lo. Car ki on-road price, battery warranty, charging time, service centre, insurance aur resale value bhi compare karo. Agar charging ki suvidha nahi hai, toh sasti running ke bawjud roz ki pareshani badh sakti hai.
+Do not decide only on fuel savings. Compare the on-road price, battery warranty, charging time, service network, insurance and resale value. Without convenient charging, an EV can be inconvenient despite its lower running cost.
 
-## Final baat
+## Bottom line
 
-Kam running walon ke liye petrol car simple aur practical ho sakti hai. Zyada running aur home charging walon ke liye electric car lambe time mein achhi bachat de sakti hai.
+A petrol car can be simple and practical for low monthly driving. For higher running with home charging, an electric car can deliver meaningful long-term savings.

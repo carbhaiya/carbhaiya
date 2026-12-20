@@ -20,7 +20,7 @@ const date = post.data.pubDate.toLocaleDateString('en-IN', { day:'numeric', mont
   <p class="meta">By {post.data.author} · {date}</p>
   <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" />
   <Content />
-  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Booking se pehle local dealer se final on-road price confirm karo.</div>
+  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Please confirm the final on-road price with your local dealer before booking.</div>
 </article>
 {related.length > 0 && <section class="section"><div class="wrap"><h2>Related posts</h2><div class="grid">{related.map((p) => <PostCard post={p} />)}</div></div></section>}
 </BaseLayout>

@@ -13,5 +13,5 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft && data.cat
 ---
 <BaseLayout title={`${category} in India | Car Bhaiya`} description={`Latest ${category.toLowerCase()} updates, guides and practical advice for Indian car buyers.`}>
 <section class="section"><div class="wrap"><h1>{category}</h1>
-{posts.length ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div> : <p>Is category mein pehli post jald aa rahi hai.</p>}
+{posts.length ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div> : <p>The first post in this category is coming soon.</p>}
 </div></section></BaseLayout>
