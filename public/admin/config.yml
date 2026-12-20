@@ -1,11 +1,10 @@
-# Before launch: replace YOUR_GITHUB_USERNAME/YOUR_REPO with the real GitHub repository.
-# Login uses GitHub OAuth. See README.md for the one-time setup.
+# Car Bhaiya admin panel. Sign in with a GitHub access token.
 backend:
   name: github
   repo: carbhaiya/carbhaiya
   branch: main
+  auth_methods: [token]
 
-local_backend: true
 site_url: https://carbhaiya.pages.dev
 display_url: https://carbhaiya.pages.dev
 media_folder: public/images/uploads
@@ -22,7 +21,7 @@ collections:
     format: frontmatter
     fields:
       - { label: Title, name: title, widget: string }
-      - { label: SEO Description, name: description, widget: text, hint: '120-160 characters. Search result mein dikhega.' }
+      - { label: SEO Description, name: description, widget: text, hint: '120-160 characters. This appears in search results.' }
       - { label: Publish Date, name: pubDate, widget: datetime }
       - { label: Updated Date, name: updatedDate, widget: datetime, required: false }
       - label: Category
