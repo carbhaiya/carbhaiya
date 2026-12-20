@@ -36,3 +36,12 @@ Start date: the day carbhaiya.in is connected. Kendall wants a visible result wi
 - Search impressions and first organic clicks visible.
 - About 30 useful posts and a clear topical structure.
 - AdSense application submitted or a specific fix list if not ready.
+
+## Traffic target
+Kendall's demand is a few thousand visits in the first month after domain connection. This is an ambitious stretch target for a new domain in a competitive niche, not a guarantee.
+
+- Minimum healthy result: 500-1,000 visits with growing impressions and clicks.
+- Good result: 2,000-3,000 visits.
+- Stretch result: 5,000+ visits, normally requiring one or more Discover/news posts to take off.
+
+To improve the odds, combine daily Search posts with fresh Discover-style news, calculators/tools, internal linking, Search Console optimisation and legitimate sharing on social/community channels. No bots, fake traffic, copied content or paid click schemes, because they endanger AdSense.
