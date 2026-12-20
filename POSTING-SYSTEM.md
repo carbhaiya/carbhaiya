@@ -1,0 +1,30 @@
+# Car Bhaiya posting system
+
+Goal: one useful, original English post per day for Google Search and Google Discover. No copied, thin or mass-produced articles.
+
+## Before writing
+1. Check Search Console queries, impressions, CTR and pages close to ranking.
+2. Check current Indian car news, manufacturer announcements, launches, price changes and reader questions.
+3. Choose one clear search intent: news, price, comparison, buying guide, running cost or ownership problem.
+4. Verify facts from official manufacturer, government or primary sources first. Label expected prices/dates clearly.
+
+## Writing standard
+- Human, simple English for Indian buyers; direct answer near the start.
+- Original analysis: who should buy, who should skip, total cost, practical trade-offs and a clear verdict.
+- Usually 800-1,200 words for guides; shorter only for genuine news with complete facts.
+- Natural headings, tables/checklists where useful, no keyword stuffing or repeated AI phrases.
+- Internal links to related posts and calculators; external links to primary sources when needed.
+- Accurate title without clickbait that the article cannot support.
+
+## Discover readiness
+- Large, legal, relevant featured image with descriptive alt text.
+- Fresh, specific headline and clear publish/update dates.
+- Fast mobile page, article schema, Open Graph tags and max-image-preview already enabled.
+- Publish at a consistent time and update important posts instead of creating duplicates.
+
+## Quality check before publish
+- Facts, prices, dates and calculations checked.
+- No copied text/photos and no AI image presented as a real car.
+- SEO title/description, category, tags, image and internal links complete.
+- Build passes; live page, sitemap and RSS checked after deployment.
+- Search Console performance reviewed later; improve title/content when impressions are high but CTR or ranking is weak.
