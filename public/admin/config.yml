@@ -6,8 +6,8 @@ backend:
   branch: main
 
 local_backend: true
-site_url: https://carbhaiya.in
-display_url: https://carbhaiya.in
+site_url: https://carbhaiya.pages.dev
+display_url: https://carbhaiya.pages.dev
 media_folder: public/images/uploads
 public_folder: /images/uploads
 publish_mode: editorial_workflow

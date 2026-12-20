@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://carbhaiya.in/sitemap-index.xml
+Sitemap: https://carbhaiya.pages.dev/sitemap-index.xml
