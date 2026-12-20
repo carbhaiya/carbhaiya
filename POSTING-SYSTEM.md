@@ -44,3 +44,12 @@ Kendall wants Car Bhaiya to compete in Search, Discover, Top Stories and AI Over
 - Top Stories: publish verified car news quickly, accurate headline, author/date transparency, article schema, sitemap/RSS and no misleading updates. Eligibility is Google's decision.
 - AI Overviews: direct answer near the top, clear headings, tables, original calculations, primary-source citations and unambiguous facts Google can cite.
 No surface is guaranteed; the same trustworthy, useful content gives the best chance across all of them.
+
+## Zero-mistake rule (Kendall, 2026-12-20)
+Kendall ne kaha hai: aage se ek bhi galti nahi honi chahiye. Har post/page publish se pehle ye QA checklist lazmi hai:
+- Facts, prices, dates, calculations dobara verify (calculator se cross-check); TCS/RTO/insurance jaise numbers ke example sahi threshold par.
+- Koi khaali section/heading nahi; har heading ke neeche content.
+- Grammar/spelling proofread; koi awkward phrase ("simple English" jaisi self-description) nahi.
+- Image alt image se match kare; model post mein asli car ki legal photo + credit.
+- Internal links, title/meta duplicate check, schema sahi type (News sirf news category).
+- Build pass + live page verify publish ke baad; galti mile to turant fix aur Kendall ko batao.
