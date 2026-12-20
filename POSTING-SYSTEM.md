@@ -28,3 +28,10 @@ Goal: one useful, original English post per day for Google Search and Google Dis
 - SEO title/description, category, tags, image and internal links complete.
 - Build passes; live page, sitemap and RSS checked after deployment.
 - Search Console performance reviewed later; improve title/content when impressions are high but CTR or ranking is weak.
+
+## Discover check before every post
+Kendall specifically asked that Discover-style posts be checked against what is currently running in Discover before writing.
+- Check current Google News/Discover-style car headlines, Google Trends India, manufacturer announcements and major competitor headlines that day.
+- Note the pattern: fresh launch/price change, specific model + buyer benefit, clear number/date, strong legal image and a title that creates curiosity without hiding the main fact.
+- Do not copy headlines or articles. Use the pattern with original facts, calculations and verdict.
+- If no genuine fresh Discover topic exists that day, publish the best Search guide instead of forcing clickbait.
