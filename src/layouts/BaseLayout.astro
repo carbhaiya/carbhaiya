@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+const { title = 'Car Bhaiya — India Car News, Prices & Buying Guides', description = 'Simple India car news, upcoming cars, electric car guides, prices and practical buying advice.', image = '/images/default-cover.svg', type = 'website', pubDate, updatedDate, author } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const imageUrl = new URL(image, Astro.site);
+const schema = type === 'article' ? {
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
+  image: [imageUrl.href], datePublished: pubDate?.toISOString(), dateModified: (updatedDate || pubDate)?.toISOString(),
+  author: { '@type': 'Organization', name: author || 'Car Bhaiya Team' },
+  publisher: { '@type': 'Organization', name: 'Car Bhaiya' }, mainEntityOfPage: canonical.href,
+} : {
+  '@context': 'https://schema.org', '@type': 'WebSite', name: 'Car Bhaiya', url: Astro.site?.href, inLanguage: 'en-IN',
+};
+---
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta property="og:type" content={type} />
+  <meta property="og:site_name" content="Car Bhaiya" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={imageUrl} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="alternate" type="application/rss+xml" title="Car Bhaiya RSS" href="/rss.xml" />
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</head>
+<body>
+  <header class="topbar"><div class="wrap">
+    <a href="/"><div class="logo">Car <span>Bhaiya</span></div><div class="tagline">Car lene se pehle, Bhaiya se pooch lo</div></a>
+    <nav aria-label="Main">
+      <a href="/category/car-news/">Car News</a><a href="/category/upcoming-cars/">Upcoming</a>
+      <a href="/category/electric-cars/">Electric Cars</a><a href="/category/buying-guide/">Buying Guide</a>
+      <a href="/tools/">Tools</a><a href="/search/">Search</a>
+    </nav>
+  </div></header>
+  <main><slot /></main>
+  <footer><div class="wrap">
+    <p><strong>Car Bhaiya</strong> — India ke car buyers ke liye simple, practical jaankari.</p>
+    <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></p>
+    <p>Prices and launch dates can change. Always confirm the final on-road price with your local dealer.</p>
+  </div></footer>
+</body>
+</html>

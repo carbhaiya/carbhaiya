@@ -1,0 +1,13 @@
+---
+const { post } = Astro.props;
+const date = post.data.pubDate.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+---
+<article class="card">
+  <a href={`/blog/${post.id}/`}><img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" loading="lazy" /></a>
+  <div class="card-body">
+    <div class="eyebrow">{post.data.category}</div>
+    <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+    <p>{post.data.description}</p>
+    <p class="meta">{date} · {post.data.author}</p>
+  </div>
+</article>

@@ -1,0 +1,38 @@
+# Before launch: replace YOUR_GITHUB_USERNAME/YOUR_REPO with the real GitHub repository.
+# Login uses GitHub OAuth. See README.md for the one-time setup.
+backend:
+  name: github
+  repo: carbhaiya/carbhaiya
+  branch: main
+
+local_backend: true
+site_url: https://carbhaiya.in
+display_url: https://carbhaiya.in
+media_folder: public/images/uploads
+public_folder: /images/uploads
+publish_mode: editorial_workflow
+
+collections:
+  - name: blog
+    label: Blog Posts
+    folder: src/content/blog
+    create: true
+    slug: '{{slug}}'
+    extension: md
+    format: frontmatter
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: SEO Description, name: description, widget: text, hint: '120-160 characters. Search result mein dikhega.' }
+      - { label: Publish Date, name: pubDate, widget: datetime }
+      - { label: Updated Date, name: updatedDate, widget: datetime, required: false }
+      - label: Category
+        name: category
+        widget: select
+        options: [Car News, Upcoming Cars, Electric Cars, Buying Guide, Car Tips]
+      - { label: Tags, name: tags, widget: list, required: false }
+      - { label: Featured Image, name: image, widget: image, required: false, default: /images/default-cover.svg }
+      - { label: Image Alt Text, name: imageAlt, widget: string, required: false }
+      - { label: Author, name: author, widget: string, default: Car Bhaiya Team }
+      - { label: Draft, name: draft, widget: boolean, default: true }
+      - { label: Featured, name: featured, widget: boolean, default: false }
+      - { label: Body, name: body, widget: markdown }

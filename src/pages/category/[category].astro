@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+const categories = ['Car News','Upcoming Cars','Electric Cars','Buying Guide','Car Tips'];
+const slugify = (s) => s.toLowerCase().replaceAll(' ', '-');
+export function getStaticPaths() {
+  const categories = ['Car News','Upcoming Cars','Electric Cars','Buying Guide','Car Tips'];
+  return categories.map((category) => ({ params: { category: category.toLowerCase().replaceAll(' ', '-') }, props: { category } }));
+}
+const { category } = Astro.props;
+const posts = (await getCollection('blog', ({ data }) => !data.draft && data.category === category)).sort((a,b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+<BaseLayout title={`${category} in India | Car Bhaiya`} description={`Latest ${category.toLowerCase()} updates, guides and practical advice for Indian car buyers.`}>
+<section class="section"><div class="wrap"><h1>{category}</h1>
+{posts.length ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div> : <p>Is category mein pehli post jald aa rahi hai.</p>}
+</div></section></BaseLayout>

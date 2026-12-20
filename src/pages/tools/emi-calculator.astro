@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Car Loan EMI Calculator India | Car Bhaiya" description="Calculate your monthly car loan EMI, total interest and total payment in India.">
+<article class="article"><div class="eyebrow">Free tool</div><h1>Car Loan EMI Calculator</h1>
+<p>Car ki on-road price, down payment, interest rate aur loan time daalo. Calculator tumhari estimated monthly EMI bata dega.</p>
+<div class="tool">
+<label>Car on-road price (₹)<input id="price" type="number" value="1000000" min="0"></label>
+<label>Down payment (₹)<input id="down" type="number" value="200000" min="0"></label>
+<label>Interest rate (% per year)<input id="rate" type="number" value="9" step="0.1" min="0"></label>
+<label>Loan time (years)<input id="years" type="number" value="5" step="0.5" min="0.5"></label>
+<div class="result" id="result"></div><p id="detail"></p>
+</div>
+<h2>EMI kam kaise karein?</h2><p>Zyada down payment, kam interest rate aur chhota loan time EMI ya total interest kam kar sakta hai. Sirf EMI mat dekho — processing fee, insurance aur total payment bhi compare karo.</p>
+</article>
+<script>
+const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+function calc(){
+ const loan=Math.max(0,+price.value-+down.value), r=+rate.value/1200, n=+years.value*12;
+ const emi=r===0?loan/n:loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+ result.textContent='Monthly EMI: '+fmt(emi);
+ detail.textContent='Loan amount '+fmt(loan)+' · Total interest '+fmt(emi*n-loan)+' · Total payment '+fmt(emi*n);
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script></BaseLayout>

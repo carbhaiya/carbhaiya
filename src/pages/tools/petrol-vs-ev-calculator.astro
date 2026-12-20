@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Petrol vs Electric Car Running Cost Calculator India | Car Bhaiya" description="Compare monthly petrol and electric car running costs based on your driving distance, mileage, fuel price and electricity rate.">
+<article class="article"><div class="eyebrow">Free tool</div><h1>Petrol vs Electric Car Cost Calculator</h1>
+<p>Apni monthly running daalo aur dekho petrol car aur electric car mein har mahine kitna kharcha aa sakta hai.</p>
+<div class="tool">
+<label>Monthly driving (km)<input id="km" type="number" value="1200" min="0"></label>
+<label>Petrol mileage (km/litre)<input id="mileage" type="number" value="16" step="0.1" min="1"></label>
+<label>Petrol price (₹/litre)<input id="petrol" type="number" value="100" step="0.1" min="0"></label>
+<label>EV efficiency (km/kWh)<input id="eff" type="number" value="6" step="0.1" min="1"></label>
+<label>Electricity price (₹/kWh)<input id="power" type="number" value="8" step="0.1" min="0"></label>
+<div class="result" id="result"></div><p id="detail"></p>
+</div>
+<h2>Sirf running cost hi sab kuch nahi hai</h2><p>EV kharidne se pehle car ki price, home charging ki suvidha, battery warranty, service network aur resale value bhi dekho. Zyada running walon ke liye EV ka fayda aam taur par zyada hota hai.</p>
+</article>
+<script>
+const fmt=(n)=>'₹'+Math.round(n).toLocaleString('en-IN');
+function calc(){
+ const p=km.value/mileage.value*petrol.value, e=km.value/eff.value*power.value;
+ result.textContent='Monthly saving with EV: '+fmt(p-e);
+ detail.textContent='Petrol cost '+fmt(p)+'/month · Electricity cost '+fmt(e)+'/month · Yearly saving '+fmt((p-e)*12);
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script></BaseLayout>

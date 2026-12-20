@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort((a,b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const categories = ['Car News','Upcoming Cars','Electric Cars','Buying Guide','Car Tips'];
+const slug = (s) => s.toLowerCase().replaceAll(' ', '-');
+---
+<BaseLayout>
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow">India car guide</div>
+    <h1>Car lene se pehle, Bhaiya se pooch lo.</h1>
+    <p>Upcoming cars, electric cars, price updates aur practical buying guides — bina confusing jargon ke, simple language mein.</p>
+    <a class="btn" href="/blog/">Latest posts padho</a><a class="btn secondary" href="/tools/">EMI &amp; EV calculator</a>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <h2>Latest car updates</h2>
+    <div class="grid">{posts.slice(0,6).map((post) => <PostCard post={post} />)}</div>
+  </div></section>
+  <section class="section" style="background:var(--soft)"><div class="wrap">
+    <h2>Topic choose karo</h2>
+    {categories.map((c) => <a class="pill" href={`/category/${slug(c)}/`}>{c}</a>)}
+    <h2 style="margin-top:36px">Free car tools</h2>
+    <div class="grid">
+      <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/emi-calculator/">Car Loan EMI Calculator</a></h3><p>Loan amount, interest aur time daal kar monthly EMI jaano.</p></div></article>
+      <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/petrol-vs-ev-calculator/">Petrol vs Electric Car Cost</a></h3><p>Apni monthly running ke hisaab se dono ka kharcha compare karo.</p></div></article>
+      <article class="card"><div class="card-body"><div class="eyebrow">Guide</div><h3><a href="/blog/on-road-price-checklist-india/">On-Road Price Checklist</a></h3><p>Showroom price ke alawa kaun se charges lagte hain, pehle samjho.</p></div></article>
+    </div>
+  </div></section>
+</BaseLayout>

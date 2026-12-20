@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const related = (await getCollection('blog', ({ data }) => !data.draft && data.category === post.data.category))
+  .filter((p) => p.id !== post.id).slice(0,3);
+const date = post.data.pubDate.toLocaleDateString('en-IN', { day:'numeric', month:'long', year:'numeric' });
+---
+<BaseLayout title={`${post.data.title} | Car Bhaiya`} description={post.data.description} image={post.data.image} type="article" pubDate={post.data.pubDate} updatedDate={post.data.updatedDate} author={post.data.author}>
+<article class="article">
+  <div class="eyebrow">{post.data.category}</div>
+  <h1>{post.data.title}</h1>
+  <p>{post.data.description}</p>
+  <p class="meta">By {post.data.author} · {date}</p>
+  <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" />
+  <Content />
+  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Booking se pehle local dealer se final on-road price confirm karo.</div>
+</article>
+{related.length > 0 && <section class="section"><div class="wrap"><h2>Related posts</h2><div class="grid">{related.map((p) => <PostCard post={p} />)}</div></div></section>}
+</BaseLayout>

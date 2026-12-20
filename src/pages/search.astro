@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).map((p) => ({
+  title: p.data.title, description: p.data.description, category: p.data.category,
+  tags: p.data.tags, url: `/blog/${p.id}/`,
+}));
+---
+<BaseLayout title="Search Car Guides | Car Bhaiya" description="Car Bhaiya par car news, buying guides, EV guides aur tips search karo.">
+<section class="section"><div class="wrap">
+<h1>Search karo</h1>
+<div class="tool"><label>Car, topic ya sawal likho<input id="q" type="search" placeholder="Jaise: EMI, EV, on-road price"></label></div>
+<div id="results" class="grid" style="margin-top:22px"></div>
+</div></section>
+<script define:vars={{ posts }}>
+const q=document.getElementById('q'), box=document.getElementById('results');
+function render(){
+ const term=q.value.trim().toLowerCase();
+ const found=posts.filter(p=>!term || [p.title,p.description,p.category,...p.tags].join(' ').toLowerCase().includes(term));
+ box.innerHTML=found.length?found.map(p=>`<article class="card"><div class="card-body"><div class="eyebrow">${p.category}</div><h3><a href="${p.url}">${p.title}</a></h3><p>${p.description}</p></div></article>`).join(''):'<p>Koi post nahi mili. Dusra shabd try karo.</p>';
+}
+q.addEventListener('input',render);render();
+</script></BaseLayout>
