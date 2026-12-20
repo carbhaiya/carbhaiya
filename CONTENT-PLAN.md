@@ -1,6 +1,6 @@
 # Car Bhaiya — First 30 Days Content Plan
 
-Audience: India · Language: simple English with Hinglish headlines where natural
+Audience: India · Language: English only (Kendall confirmed 2026-12-20; no Hinglish content)
 Focus: upcoming cars, electric cars, budget SUVs, practical buying decisions
 
 ## Week 1 — Foundation
@@ -42,8 +42,14 @@ Focus: upcoming cars, electric cars, budget SUVs, practical buying decisions
 30. Pehle mahine ki best posts aur reader questions ka roundup
 
 ## Daily routine
-- Morning: trend + Search Console queries check
-- One original post with a large, legal featured image
+- Before writing, check what car posts are currently surfacing in Google Discover / Google News that day (fresh launch, price change, specific model, clear number/date, strong image pattern). Use that pattern for an original post; never copy a headline or article. (Kendall asked for this check on 2026-12-20.)
+- If there is no genuine fresh Discover topic that day, do not force clickbait — publish a strong Search guide instead.
+- Build every post for all four surfaces (Kendall, 2026-12-20):
+  - **Search:** clear topic and complete answer, internal links, Search Console-led improvements
+  - **Discover:** fresh topic, honest attractive title, large legal featured image
+  - **Top Stories:** verified car news published promptly, clear headline, visible author/date, Article schema
+  - **AI Overview:** direct answer near the top, clear headings, a table where useful, original calculation, official sources cited
+- One original post per day; fact-check prices/dates/specs against official sources before publishing, label expected figures as expected, and add original calculation/comparison and a clear buyer verdict. No thin scaled AI posts, no copied text/photos, no AI image presented as a real car.
 - Internal links to 2–3 older posts and one calculator
 - Update one old post when facts change
-- Weekly: Search Console clicks, impressions, CTR, position and Discover report
+- Weekly report to Kendall: pages indexed, impressions, clicks, which post performed, what was improved, and the next step. No traffic or earning guarantees.
