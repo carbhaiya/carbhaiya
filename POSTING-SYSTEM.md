@@ -35,3 +35,11 @@ Kendall specifically asked that Discover-style posts be checked against what is 
 - Note the pattern: fresh launch/price change, specific model + buyer benefit, clear number/date, strong legal image and a title that creates curiosity without hiding the main fact.
 - Do not copy headlines or articles. Use the pattern with original facts, calculations and verdict.
 - If no genuine fresh Discover topic exists that day, publish the best Search guide instead of forcing clickbait.
+
+## Every Google surface
+Kendall wants Car Bhaiya to compete in Search, Discover, Top Stories and AI Overviews.
+- Search: one clear intent, complete answer, topical cluster, internal links and Search Console optimisation.
+- Discover: check current Discover/News patterns first, fresh specific topic, honest curiosity title, large legal image, fast page and clear dates.
+- Top Stories: publish verified car news quickly, accurate headline, author/date transparency, article schema, sitemap/RSS and no misleading updates. Eligibility is Google's decision.
+- AI Overviews: direct answer near the top, clear headings, tables, original calculations, primary-source citations and unambiguous facts Google can cite.
+No surface is guaranteed; the same trustworthy, useful content gives the best chance across all of them.
