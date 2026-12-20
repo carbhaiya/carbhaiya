@@ -1,19 +1,58 @@
 ---
 import '../styles/global.css';
 import settings from '../data/site-settings.json';
-const { title = 'Car Bhaiya — India Car News, Prices & Buying Guides', description = 'Simple India car news, upcoming cars, electric car guides, prices and practical buying advice.', image = '/images/default-cover.svg', type = 'website', pubDate, updatedDate, author } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
-const imageUrl = new URL(image, Astro.site);
+const {
+  title = 'Car Bhaiya — India Car News, Prices & Buying Guides',
+  description = 'Simple India car news, upcoming cars, electric car guides, prices and practical buying advice.',
+  image = '/images/default-cover.jpg',
+  imageAlt = 'Car Bhaiya — Ask Bhaiya before you buy a car',
+  type = 'website', pubDate, updatedDate, author = 'Car Bhaiya Editorial Team',
+  category, breadcrumbs = [], noindex = false,
+} = Astro.props;
+const site = Astro.site ?? new URL('https://carbhaiya.in');
+const canonical = new URL(Astro.url.pathname, site);
+const imageUrl = new URL(image, site);
 const adsenseId = settings.adsensePublisherId.trim();
 const adsenseAccount = adsenseId ? (adsenseId.startsWith('ca-') ? adsenseId : `ca-${adsenseId}`) : '';
-const schema = type === 'article' ? {
-  '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
-  image: [imageUrl.href], datePublished: pubDate?.toISOString(), dateModified: (updatedDate || pubDate)?.toISOString(),
-  author: { '@type': 'Organization', name: author || 'Car Bhaiya Team' },
-  publisher: { '@type': 'Organization', name: 'Car Bhaiya' }, mainEntityOfPage: canonical.href,
-} : {
-  '@context': 'https://schema.org', '@type': 'WebSite', name: 'Car Bhaiya', url: Astro.site?.href, inLanguage: 'en-IN',
+const org = {
+  '@type': 'Organization', '@id': new URL('/#organization', site).href,
+  name: 'Car Bhaiya', url: site.href,
+  logo: { '@type': 'ImageObject', url: new URL('/images/logo.png', site).href, width: 512, height: 512 },
+  description: 'Car Bhaiya helps car buyers in India understand new cars, electric cars, prices and ownership costs in clear, simple English.',
+  ...(settings.contactEmail ? { email: settings.contactEmail } : {}),
 };
+const website = {
+  '@type': 'WebSite', '@id': new URL('/#website', site).href, name: 'Car Bhaiya',
+  url: site.href, inLanguage: 'en-IN', publisher: { '@id': org['@id'] },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: new URL('/search/?q={search_term_string}', site).href },
+    'query-input': 'required name=search_term_string',
+  },
+};
+const graph = [org, website];
+if (type === 'article') {
+  graph.push({
+    '@type': 'NewsArticle', '@id': canonical.href + '#article',
+    headline: title.replace(/ \| Car Bhaiya$/, ''), description,
+    image: [{ '@type': 'ImageObject', url: imageUrl.href, width: 1200, height: 675 }],
+    datePublished: pubDate?.toISOString(),
+    dateModified: (updatedDate || pubDate)?.toISOString(),
+    author: { '@type': 'Organization', name: author, url: new URL('/author/car-bhaiya-editorial-team/', site).href },
+    publisher: { '@id': org['@id'] },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
+    inLanguage: 'en-IN', isAccessibleForFree: true,
+    ...(category ? { articleSection: category } : {}),
+  });
+}
+if (breadcrumbs.length) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: new URL(b.url, site).href })),
+  });
+}
+const schema = { '@context': 'https://schema.org', '@graph': graph };
+const year = new Date().getFullYear();
 ---
 <!doctype html>
 <html lang="en-IN">
@@ -23,15 +62,29 @@ const schema = type === 'article' ? {
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="alternate" hreflang="en-IN" href={canonical} />
+  <link rel="alternate" hreflang="x-default" href={canonical} />
+  <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'} />
   <meta property="og:type" content={type} />
   <meta property="og:site_name" content="Car Bhaiya" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={imageUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content={imageAlt} />
+  {type === 'article' && pubDate && <meta property="article:published_time" content={pubDate.toISOString()} />}
+  {type === 'article' && (updatedDate || pubDate) && <meta property="article:modified_time" content={(updatedDate || pubDate).toISOString()} />}
+  {type === 'article' && category && <meta property="article:section" content={category} />}
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={imageUrl} />
+  <meta name="twitter:image:alt" content={imageAlt} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/images/logo.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#0b1220" />
   <link rel="alternate" type="application/rss+xml" title="Car Bhaiya RSS" href="/rss.xml" />
@@ -43,31 +96,82 @@ const schema = type === 'article' ? {
   {settings.analyticsMeasurementId && <script set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${settings.analyticsMeasurementId}');`} />}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar"><div class="wrap">
-    <a href="/"><div class="logo">Car <span>Bhaiya</span></div><div class="tagline">Ask Bhaiya before you buy a car</div></a>
-    <nav aria-label="Main">
-      <a href="/category/car-news/">Car News</a><a href="/category/upcoming-cars/">Upcoming</a>
-      <a href="/category/electric-cars/">Electric Cars</a><a href="/category/buying-guide/">Buying Guide</a>
-      <a href="/tools/">Tools</a><a href="/search/">Search</a>
+    <a class="brand" href="/" aria-label="Car Bhaiya home">
+      <span class="logo">Car <span>Bhaiya</span></span>
+      <span class="tagline">Ask Bhaiya before you buy a car</span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="main-nav" aria-label="Main">
+      <a href="/blog/">Latest</a>
+      <a href="/category/car-news/">Car News</a>
+      <a href="/category/upcoming-cars/">Upcoming</a>
+      <a href="/category/electric-cars/">Electric Cars</a>
+      <a href="/category/buying-guide/">Buying Guide</a>
+      <a href="/category/car-tips/">Car Tips</a>
+      <a href="/tools/">Tools</a>
+      <a href="/search/">Search</a>
     </nav>
   </div></header>
-  <main><slot /></main>
+  <main id="main"><slot /></main>
   <footer><div class="wrap">
-    <p><strong>Car Bhaiya</strong> — Simple, practical guidance for car buyers in India.</p>
-    <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/editorial-policy/">Editorial Policy</a></p>
-    <p>Prices and launch dates can change. Always confirm the final on-road price with your local dealer.</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">Car <span>Bhaiya</span></p>
+        <p>Simple, practical guidance for car buyers in India — prices, running costs, loans and ownership, explained clearly.</p>
+      </div>
+      <nav aria-label="Topics">
+        <p class="footer-head">Topics</p>
+        <a href="/category/car-news/">Car News</a>
+        <a href="/category/upcoming-cars/">Upcoming Cars</a>
+        <a href="/category/electric-cars/">Electric Cars</a>
+        <a href="/category/buying-guide/">Buying Guide</a>
+        <a href="/category/car-tips/">Car Tips</a>
+      </nav>
+      <nav aria-label="Tools">
+        <p class="footer-head">Free tools</p>
+        <a href="/tools/emi-calculator/">EMI Calculator</a>
+        <a href="/tools/on-road-price-calculator/">On-Road Price Estimator</a>
+        <a href="/tools/petrol-vs-ev-calculator/">Petrol vs EV Cost</a>
+        <a href="/search/">Search</a>
+        <a href="/rss.xml">RSS Feed</a>
+      </nav>
+      <nav aria-label="Company">
+        <p class="footer-head">Car Bhaiya</p>
+        <a href="/about/">About</a>
+        <a href="/author/car-bhaiya-editorial-team/">Editorial Team</a>
+        <a href="/contact/">Contact</a>
+        <a href="/editorial-policy/">Editorial Policy</a>
+        <a href="/corrections-policy/">Corrections Policy</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        {settings.cookieConsentEnabled && <button id="cookie-settings" class="footer-btn" type="button">Cookie Settings</button>}
+      </nav>
+    </div>
+    <p class="footer-note">Prices, offers and launch dates can change by city and variant. Always confirm the final on-road price with your local dealer before booking.</p>
+    <p class="footer-note">© {year} Car Bhaiya. All rights reserved.</p>
   </div></footer>
   {settings.cookieConsentEnabled && (
-    <div id="cookie-consent" class="cookie-consent" hidden>
+    <div id="cookie-consent" class="cookie-consent" hidden role="dialog" aria-label="Cookie consent">
       <p>{settings.cookieConsentText} <a href="/privacy-policy/">Privacy Policy</a></p>
       <div><button id="cookie-reject" type="button">Reject</button><button id="cookie-accept" type="button">Accept</button></div>
     </div>
   )}
   <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('main-nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
     const banner = document.getElementById('cookie-consent');
     if (banner && !localStorage.getItem('carbhaiya-cookie-choice')) banner.hidden = false;
     document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; });
     document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'rejected'); banner.hidden = true; });
+    document.getElementById('cookie-settings')?.addEventListener('click', () => { if (banner) banner.hidden = false; });
   </script>
 </body>
 </html>

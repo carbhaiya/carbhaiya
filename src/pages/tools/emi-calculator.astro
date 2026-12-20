@@ -1,25 +1,59 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+const breadcrumbs = [
+  { name: 'Home', url: '/' }, { name: 'Free Car Tools', url: '/tools/' },
+  { name: 'EMI Calculator', url: '/tools/emi-calculator/' },
+];
 ---
-<BaseLayout title="Car Loan EMI Calculator India | Car Bhaiya" description="Calculate your monthly car loan EMI, total interest and total payment in India.">
-<article class="article"><div class="eyebrow">Free tool</div><h1>Car Loan EMI Calculator</h1>
-<p>Enter the on-road price, down payment, interest rate and loan tenure to estimate your monthly EMI.</p>
-<div class="tool">
-<label>Car on-road price (₹)<input id="price" type="number" value="1000000" min="0"></label>
-<label>Down payment (₹)<input id="down" type="number" value="200000" min="0"></label>
-<label>Interest rate (% per year)<input id="rate" type="number" value="9" step="0.1" min="0"></label>
-<label>Loan time (years)<input id="years" type="number" value="5" step="0.5" min="0.5"></label>
-<div class="result" id="result"></div><p id="detail"></p>
-</div>
-<h2>How can you reduce your EMI?</h2><p>A larger down payment, a lower interest rate and a shorter tenure can reduce your EMI or total interest. Compare the processing fee, insurance and total payment too, not just the EMI.</p>
+<BaseLayout title="Car Loan EMI Calculator India — Monthly EMI & Total Interest | Car Bhaiya" description="Calculate your monthly car loan EMI, total interest and total payment in India from on-road price, down payment, interest rate and tenure." breadcrumbs={breadcrumbs}>
+<article class="article">
+  <Breadcrumbs items={breadcrumbs} />
+  <div class="eyebrow" style="margin-top:14px">Free tool</div>
+  <h1>Car Loan EMI Calculator</h1>
+  <p class="lede">Enter the on-road price, down payment, interest rate and tenure to estimate your monthly EMI — and, just as importantly, the total interest you will pay.</p>
+  <div class="tool">
+    <label for="price">Car on-road price (₹)</label>
+    <input id="price" type="number" value="1000000" min="0" step="10000" inputmode="numeric" />
+    <label for="down">Down payment (₹)</label>
+    <input id="down" type="number" value="200000" min="0" step="10000" inputmode="numeric" />
+    <label for="rate">Interest rate (% per year)</label>
+    <input id="rate" type="number" value="9" step="0.1" min="0" max="30" inputmode="decimal" />
+    <label for="years">Loan tenure (years)</label>
+    <input id="years" type="number" value="5" step="0.5" min="0.5" max="10" inputmode="decimal" />
+    <div class="result" id="result" aria-live="polite"></div>
+    <ul class="breakdown" id="breakdown"></ul>
+  </div>
+  <h2>How the EMI is calculated</h2>
+  <p>Your loan amount is the on-road price minus your down payment. The EMI uses the standard reducing-balance formula banks use: EMI = P × r × (1+r)<sup>n</sup> ÷ ((1+r)<sup>n</sup> − 1), where P is the loan amount, r is the monthly interest rate and n is the number of monthly instalments.</p>
+  <h2>How to reduce your EMI — and total cost</h2>
+  <ul>
+    <li><strong>Bigger down payment:</strong> borrowing less cuts both EMI and total interest.</li>
+    <li><strong>Lower interest rate:</strong> even 0.5% matters over five years. Compare banks, not just the dealer's first offer.</li>
+    <li><strong>Shorter tenure:</strong> raises the EMI but reduces total interest sharply. A longer tenure does the opposite.</li>
+    <li><strong>Watch extra charges:</strong> processing fees and bundled insurance can add to the real cost even when the EMI looks low.</li>
+  </ul>
+  <p>Read our full <a href="/blog/car-loan-emi-down-payment-guide-india/">Car Loan EMI and Down Payment Guide</a>, and estimate the price first with the <a href="/tools/on-road-price-calculator/">On-Road Price Estimator</a>.</p>
+  <div class="notice"><strong>Estimate only:</strong> actual EMI depends on the bank's sanctioned rate, fees and loan structure. Confirm the final figures in the bank's sanction letter.</div>
 </article>
 <script>
 const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
-function calc(){
- const loan=Math.max(0,+price.value-+down.value), r=+rate.value/1200, n=+years.value*12;
- const emi=r===0?loan/n:loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
- result.textContent='Monthly EMI: '+fmt(emi);
- detail.textContent='Loan amount '+fmt(loan)+' · Total interest '+fmt(emi*n-loan)+' · Total payment '+fmt(emi*n);
+const el = (id) => document.getElementById(id);
+function calc() {
+  const price = Math.max(0, +el('price').value || 0);
+  const down = Math.min(price, Math.max(0, +el('down').value || 0));
+  const loan = price - down;
+  const r = Math.max(0, +el('rate').value || 0) / 1200;
+  const n = Math.max(1, Math.round((+el('years').value || 0) * 12));
+  const emi = loan === 0 ? 0 : (r === 0 ? loan / n : loan * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1));
+  el('result').textContent = 'Monthly EMI: ' + fmt(emi);
+  el('breakdown').innerHTML =
+    '<li><span>Loan amount</span><span>' + fmt(loan) + '</span></li>' +
+    '<li><span>Down payment</span><span>' + fmt(down) + '</span></li>' +
+    '<li><span>Total interest (' + n + ' months)</span><span>' + fmt(emi * n - loan) + '</span></li>' +
+    '<li><span>Total cost of car (down payment + all EMIs)</span><span>' + fmt(down + emi * n) + '</span></li>';
 }
-document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
-</script></BaseLayout>
+document.querySelectorAll('.tool input').forEach((i) => i.addEventListener('input', calc));
+calc();
+</script>
+</BaseLayout>

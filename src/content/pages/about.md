@@ -5,17 +5,29 @@ description: "Car Bhaiya helps Indian car buyers understand new cars, electric c
 
 # About Car Bhaiya
 
-Car Bhaiya is made for car buyers in India. We explain upcoming cars, electric cars, price updates and buying decisions in clear, simple English.
+Car Bhaiya is an independent car guide made for buyers in India. Our tagline says it plainly: **"Ask Bhaiya before you buy a car."**
 
-Our goal is not just to report car news. We help you judge whether a car fits your budget, driving needs and family requirements.
+Buying a car in India is rarely just about the showroom price. There is RTO tax that changes by state, insurance add-ons you may not need, loan terms that quietly raise the total cost, waiting periods, and running costs that decide whether a petrol car, CNG car or electric car actually saves you money. Most buyers meet all of this at the dealership, under time pressure. Car Bhaiya exists so you can understand it calmly, before you book.
 
 ## What we publish
 
-- Car news and upcoming car updates for India
-- Electric car guides and running-cost comparisons
-- Practical buying guides, price checklists and loan guidance
-- Ownership tips that help you avoid costly mistakes
+- **Car news, explained** — price changes and launches, with what actually changed and who it affects
+- **Upcoming cars** — expected prices and dates clearly labelled as expected, never presented as confirmed
+- **Electric car guides** — running-cost comparisons, home charging and honest who-should-buy advice
+- **Buying guides** — first-car decisions, on-road price checklists, loan and EMI guidance, used-car inspection
+- **Ownership tips** — insurance, maintenance budgets and everyday decisions that save money
+- **Free calculators** — EMI, on-road price and petrol vs EV running cost, using your own numbers
 
 ## How we work
 
-We write original guides, clearly label expected prices and launch dates, and update important information when it changes. Car prices and offers vary by city and variant, so readers should always confirm the final on-road price with a local dealer.
+Every guide is written in clear, simple English for Indian buyers. We show our calculations, label estimates as estimates, and separate confirmed information from expected prices or launch dates. When prices or facts change, we update the article and show the update date. If we get something wrong, our [Corrections Policy](/corrections-policy/) explains how we fix it.
+
+We do not copy articles or photos from other websites. Our cover images are original illustrations, and we never present an illustration or AI-generated image as a photograph of a real car.
+
+## Who writes Car Bhaiya
+
+Articles are published by the [Car Bhaiya Editorial Team](/author/car-bhaiya-editorial-team/). We are a small, independent publication, not a dealership, manufacturer or loan agent — we do not sell cars, and no dealer pays us to recommend one. Advertising, when enabled, does not decide our conclusions; see our [Editorial Policy](/editorial-policy/).
+
+## A note on prices
+
+Car prices, offers and launch dates change by city, variant and month. Use our guides and calculators to prepare, then always confirm the final on-road price and loan terms with your local dealer and bank before booking.

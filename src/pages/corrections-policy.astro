@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { Content, frontmatter } from '../content/pages/corrections-policy.md';
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Corrections Policy', url: '/corrections-policy/' }];
+---
+<BaseLayout title={frontmatter.title + ' | Car Bhaiya'} description={frontmatter.description} breadcrumbs={breadcrumbs}>
+<article class="article">
+  <Breadcrumbs items={breadcrumbs} />
+  <Content />
+</article>
+</BaseLayout>

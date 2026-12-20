@@ -1,1 +1,1 @@
-{"name":"Car Bhaiya","short_name":"Car Bhaiya","start_url":"/","display":"standalone","background_color":"#0b1220","theme_color":"#0b1220","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Car Bhaiya","short_name":"Car Bhaiya","description":"India car news, prices and buying guides in clear, simple English.","start_url":"/","display":"standalone","background_color":"#0b1220","theme_color":"#0b1220","icons":[{"src":"/images/logo.png","sizes":"512x512","type":"image/png"},{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]}

@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+const breadcrumbs = [
+  { name: 'Home', url: '/' }, { name: 'Free Car Tools', url: '/tools/' },
+  { name: 'On-Road Price Estimator', url: '/tools/on-road-price-calculator/' },
+];
+---
+<BaseLayout title="On-Road Price Calculator India — RTO, Insurance & TCS Estimator | Car Bhaiya" description="Estimate a car's on-road price in India from ex-showroom price: state RTO tax, registration, insurance, TCS and other charges." breadcrumbs={breadcrumbs}>
+<article class="article">
+  <Breadcrumbs items={breadcrumbs} />
+  <div class="eyebrow" style="margin-top:14px">Free tool</div>
+  <h1>On-Road Price Estimator</h1>
+  <p class="lede">The advertised price is usually ex-showroom. Estimate what you will actually pay on-road by adding RTO tax, registration, insurance and other charges.</p>
+  <div class="tool">
+    <label for="exshowroom">Ex-showroom price (₹)</label>
+    <input id="exshowroom" type="number" value="900000" min="0" step="10000" inputmode="numeric" />
+    <label for="state">State (sets an indicative RTO tax % — you can edit it)</label>
+    <select id="state">
+      <option value="11" selected>Maharashtra</option>
+      <option value="8">Delhi</option>
+      <option value="14">Karnataka</option>
+      <option value="15">Tamil Nadu</option>
+      <option value="6">Gujarat</option>
+      <option value="8">Uttar Pradesh</option>
+      <option value="10">West Bengal</option>
+      <option value="9">Telangana</option>
+      <option value="9">Kerala</option>
+      <option value="8">Rajasthan</option>
+      <option value="8">Madhya Pradesh</option>
+      <option value="9">Punjab / Haryana</option>
+      <option value="10">Other state</option>
+    </select>
+    <label for="rto">RTO road tax (% of ex-showroom)</label>
+    <input id="rto" type="number" value="11" step="0.5" min="0" max="25" inputmode="decimal" />
+    <label for="insurance">Insurance, first year (₹)</label>
+    <input id="insurance" type="number" value="45000" min="0" step="1000" inputmode="numeric" />
+    <label for="extras">Other charges — registration, FASTag, number plate, handling (₹)</label>
+    <input id="extras" type="number" value="5000" min="0" step="500" inputmode="numeric" />
+    <div class="result" id="result" aria-live="polite"></div>
+    <ul class="breakdown" id="breakdown"></ul>
+  </div>
+  <h2>What is included in the on-road price?</h2>
+  <ul>
+    <li><strong>Ex-showroom price</strong> of the exact variant you choose.</li>
+    <li><strong>RTO road tax and registration</strong> — set by your state, often as a percentage of the ex-showroom price, sometimes in slabs by price or fuel type. Electric cars may get concessions in some states.</li>
+    <li><strong>Insurance</strong> — typically a multi-year third-party cover plus one year of own-damage cover on a new car, plus any add-ons you choose.</li>
+    <li><strong>TCS</strong> — 1% tax collected at source generally applies when the ex-showroom price exceeds ₹10 lakh; it is adjustable against your income tax.</li>
+    <li><strong>Small charges</strong> — FASTag, number plate and sometimes dealer handling/logistics charges. Ask for an itemised quote and question anything unclear.</li>
+  </ul>
+  <p>Before booking, go through our <a href="/blog/on-road-price-checklist-india/">On-Road Price Checklist</a>, then estimate your monthly payment with the <a href="/tools/emi-calculator/">EMI Calculator</a>.</p>
+  <div class="notice"><strong>Estimate only:</strong> RTO tax percentages above are indicative starting points — actual slabs vary by state, price band, fuel type and date, and insurance depends on the insurer and add-ons. Always take an itemised on-road quote from your dealer and verify tax charges with your state transport department.</div>
+</article>
+<script>
+const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+const el = (id) => document.getElementById(id);
+function calc() {
+  const ex = Math.max(0, +el('exshowroom').value || 0);
+  const rto = ex * Math.max(0, +el('rto').value || 0) / 100;
+  const insurance = Math.max(0, +el('insurance').value || 0);
+  const extras = Math.max(0, +el('extras').value || 0);
+  const tcs = ex > 1000000 ? ex * 0.01 : 0;
+  const total = ex + rto + insurance + extras + tcs;
+  el('result').textContent = 'Estimated on-road price: ' + fmt(total);
+  el('breakdown').innerHTML =
+    '<li><span>Ex-showroom price</span><span>' + fmt(ex) + '</span></li>' +
+    '<li><span>RTO road tax</span><span>' + fmt(rto) + '</span></li>' +
+    '<li><span>Insurance (first year)</span><span>' + fmt(insurance) + '</span></li>' +
+    (tcs ? '<li><span>TCS (1%, ex-showroom above ₹10 lakh)</span><span>' + fmt(tcs) + '</span></li>' : '') +
+    '<li><span>Registration &amp; other charges</span><span>' + fmt(extras) + '</span></li>' +
+    '<li><span>Estimated on-road price</span><span>' + fmt(total) + '</span></li>';
+}
+el('state').addEventListener('change', () => { el('rto').value = el('state').value; calc(); });
+document.querySelectorAll('.tool input').forEach((i) => i.addEventListener('input', calc));
+calc();
+</script>
+</BaseLayout>

@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Car Bhaiya Editorial Team', url: '/author/car-bhaiya-editorial-team/' },
+];
+---
+<BaseLayout
+  title="Car Bhaiya Editorial Team — Author | Car Bhaiya"
+  description="Meet the Car Bhaiya Editorial Team: who researches and writes our India car buying guides, and how we work."
+  breadcrumbs={breadcrumbs}
+>
+<article class="article">
+  <Breadcrumbs items={breadcrumbs} />
+  <div class="author-box" style="margin-top:20px">
+    <img src="/images/logo.png" alt="Car Bhaiya logo" width="72" height="72" />
+    <div>
+      <h1 style="font-size:30px;margin:0 0 4px">Car Bhaiya Editorial Team</h1>
+      <p>Researching and writing practical car-buying guidance for India.</p>
+    </div>
+  </div>
+  <p>Articles on Car Bhaiya are published under the byline <strong>Car Bhaiya Editorial Team</strong>. We are a small, independent editorial team — not a dealership, manufacturer, bank or loan agent — and we are collectively accountable for the accuracy of what we publish.</p>
+  <h2>What we cover</h2>
+  <ul>
+    <li>Car news and price changes in India, explained in buyer terms</li>
+    <li>Upcoming launches, with expected figures clearly separated from confirmed ones</li>
+    <li>Electric cars: running costs, home charging and honest suitability advice</li>
+    <li>Buying decisions: budgets, on-road prices, loans, insurance and used cars</li>
+    <li>Ownership costs: maintenance, tyres, battery and yearly budgets</li>
+  </ul>
+  <h2>How we work</h2>
+  <p>We show our calculations, label estimates as estimates, and prefer official manufacturer and government sources for facts. When prices or rules change, we update the article and its update date. Our standards are set out in the <a href="/editorial-policy/">Editorial Policy</a>, and mistakes are handled under the <a href="/corrections-policy/">Corrections Policy</a>.</p>
+  <p>Spotted an error or have a topic you want explained? Reach us via the <a href="/contact/">Contact page</a>.</p>
+</article>
+<section class="section soft"><div class="wrap">
+  <h2>Latest articles by the team</h2>
+  <div class="grid">{posts.slice(0, 6).map((post) => <PostCard post={post} />)}</div>
+</div></section>
+</BaseLayout>

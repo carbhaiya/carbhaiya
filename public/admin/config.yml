@@ -29,9 +29,9 @@ collections:
         widget: select
         options: [Car News, Upcoming Cars, Electric Cars, Buying Guide, Car Tips]
       - { label: Tags, name: tags, widget: list, required: false }
-      - { label: Featured Image, name: image, widget: image, required: false, default: /images/default-cover.svg }
+      - { label: Featured Image, name: image, widget: image, required: false, default: /images/default-cover.jpg }
       - { label: Image Alt Text, name: imageAlt, widget: string, required: false }
-      - { label: Author, name: author, widget: string, default: Car Bhaiya Team }
+      - { label: Author, name: author, widget: string, default: Car Bhaiya Editorial Team }
       - { label: Draft, name: draft, widget: boolean, default: true }
       - { label: Featured, name: featured, widget: boolean, default: false }
       - { label: Body, name: body, widget: markdown }
@@ -44,7 +44,7 @@ collections:
         fields:
           - { label: Site Name, name: siteName, widget: string }
           - { label: Tagline, name: tagline, widget: string }
-          - { label: Public Contact Email, name: contactEmail, widget: string, required: false, hint: 'Shown on the Contact page. Use a real email address.' }
+          - { label: Public Contact Email, name: contactEmail, widget: string, required: false, hint: 'Shown on the Contact page and in site schema. Leave empty until a real, monitored email is ready — never enter a placeholder.' }
           - { label: AdSense Publisher ID, name: adsensePublisherId, widget: string, required: false, hint: 'Example: ca-pub-1234567890123456. This also generates ads.txt and the AdSense verification meta tag.' }
           - { label: Enable AdSense Ads, name: enableAds, widget: boolean, default: false, hint: 'Turn on only after AdSense approves the site.' }
           - { label: Google Search Console Verification Code, name: searchConsoleVerification, widget: string, required: false, hint: 'Paste only the content value from the google-site-verification meta tag.' }
@@ -76,4 +76,8 @@ collections:
       - name: editorial_policy
         label: Editorial Policy
         file: src/content/pages/editorial-policy.md
+        fields: *page_fields
+      - name: corrections_policy
+        label: Corrections Policy
+        file: src/content/pages/corrections-policy.md
         fields: *page_fields

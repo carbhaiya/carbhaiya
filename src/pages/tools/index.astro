@@ -1,8 +1,24 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Free Car Tools', url: '/tools/' }];
 ---
-<BaseLayout title="Free Car Calculators India | Car Bhaiya" description="Free car loan EMI calculator and petrol vs electric car running cost calculator for India.">
-<section class="section"><div class="wrap"><h1>Free car tools</h1><div class="grid">
-<article class="card"><div class="card-body"><h3><a href="/tools/emi-calculator/">Car Loan EMI Calculator</a></h3><p>Calculate your monthly EMI and total interest.</p></div></article>
-<article class="card"><div class="card-body"><h3><a href="/tools/petrol-vs-ev-calculator/">Petrol vs EV Cost Calculator</a></h3><p>Compare monthly running costs.</p></div></article>
-</div></div></section></BaseLayout>
+<BaseLayout title="Free Car Calculators India — EMI, On-Road Price, Petrol vs EV | Car Bhaiya" description="Free car calculators for India: car loan EMI, on-road price estimator and petrol vs electric running cost. No sign-up." breadcrumbs={breadcrumbs}>
+<section class="section"><div class="wrap">
+  <Breadcrumbs items={breadcrumbs} />
+  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">Free car tools</h1>
+  <p class="sub">Quick, honest estimates with your own numbers. Results are estimates, not dealer or bank quotes.</p>
+  <div class="grid">
+    <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/emi-calculator/">Car Loan EMI Calculator</a></h3><p>Monthly EMI, total interest and total payment from price, down payment, rate and tenure.</p></div></article>
+    <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/on-road-price-calculator/">On-Road Price Estimator</a></h3><p>Estimate RTO tax, registration, insurance, TCS and other charges over the ex-showroom price.</p></div></article>
+    <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/petrol-vs-ev-calculator/">Petrol vs EV Cost Calculator</a></h3><p>Compare monthly petrol and electricity running costs for your driving distance.</p></div></article>
+  </div>
+  <h2 style="margin-top:40px">Guides that go with these tools</h2>
+  <p>
+    <a class="pill" href="/blog/on-road-price-checklist-india/">On-Road Price Checklist</a>
+    <a class="pill" href="/blog/car-loan-emi-down-payment-guide-india/">EMI &amp; Down Payment Guide</a>
+    <a class="pill" href="/blog/petrol-vs-electric-car-india-running-cost/">Petrol vs EV Running Cost</a>
+    <a class="pill" href="/blog/first-car-buying-guide-india/">First Car Buying Guide</a>
+  </p>
+</div></section>
+</BaseLayout>

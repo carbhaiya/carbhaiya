@@ -1,9 +1,15 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Change this to the final domain before launch, e.g. https://carbhaiya.in
 export default defineConfig({
   site: 'https://carbhaiya.in',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes('/search/') && !page.includes('/admin/'),
+      changefreq: 'weekly',
+      priority: 0.7,
+    }),
+  ],
   build: { inlineStylesheets: 'auto' },
+  compressHTML: true,
 });

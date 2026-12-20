@@ -1,23 +1,43 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
-const posts = (await getCollection('blog', ({ data }) => !data.draft)).map((p) => ({
-  title: p.data.title, description: p.data.description, category: p.data.category,
-  tags: p.data.tags, url: `/blog/${p.id}/`,
-}));
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .map((p) => ({
+    title: p.data.title, description: p.data.description, category: p.data.category,
+    tags: p.data.tags, image: p.data.image, imageAlt: p.data.imageAlt, url: `/blog/${p.id}/`,
+  }));
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Search', url: '/search/' }];
 ---
-<BaseLayout title="Search Car Guides | Car Bhaiya" description="Search Car Bhaiya for car news, buying guides, EV guides and ownership tips.">
+<BaseLayout title="Search Car Guides | Car Bhaiya" description="Search Car Bhaiya for car news, buying guides, EV guides and ownership tips." breadcrumbs={breadcrumbs} noindex={true}>
 <section class="section"><div class="wrap">
-<h1>Search</h1>
-<div class="tool"><label>Enter a car, topic or question<input id="q" type="search" placeholder="For example: EMI, EV, on-road price"></label></div>
-<div id="results" class="grid" style="margin-top:22px"></div>
+  <Breadcrumbs items={breadcrumbs} />
+  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">Search</h1>
+  <p class="sub">Find guides by car, topic or question.</p>
+  <div class="tool">
+    <label for="q">Enter a car, topic or question</label>
+    <input id="q" type="search" placeholder="For example: EMI, EV, on-road price" autocomplete="off" />
+  </div>
+  <p id="count" class="meta" aria-live="polite"></p>
+  <div id="results" class="grid"></div>
+  <noscript><p>Search needs JavaScript. Browse our <a href="/blog/">latest posts</a> instead.</p></noscript>
 </div></section>
 <script define:vars={{ posts }}>
-const q=document.getElementById('q'), box=document.getElementById('results');
-function render(){
- const term=q.value.trim().toLowerCase();
- const found=posts.filter(p=>!term || [p.title,p.description,p.category,...p.tags].join(' ').toLowerCase().includes(term));
- box.innerHTML=found.length?found.map(p=>`<article class="card"><div class="card-body"><div class="eyebrow">${p.category}</div><h3><a href="${p.url}">${p.title}</a></h3><p>${p.description}</p></div></article>`).join(''):'<p>No posts found. Please try another keyword.</p>';
+const q = document.getElementById('q'), box = document.getElementById('results'), count = document.getElementById('count');
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render() {
+  const term = q.value.trim().toLowerCase();
+  const found = posts.filter((p) => !term || [p.title, p.description, p.category, ...p.tags].join(' ').toLowerCase().includes(term));
+  count.textContent = term ? found.length + ' result(s) for "' + q.value.trim() + '"' : 'Showing all ' + found.length + ' guides';
+  box.innerHTML = found.length ? found.map((p) =>
+    '<article class="card"><a href="' + p.url + '"><img src="' + p.image + '" alt="' + esc(p.imageAlt) + '" width="1200" height="675" loading="lazy"></a>' +
+    '<div class="card-body"><div class="eyebrow">' + esc(p.category) + '</div><h3><a href="' + p.url + '">' + esc(p.title) + '</a></h3><p>' + esc(p.description) + '</p></div></article>'
+  ).join('') : '<p>No posts found. Please try another keyword, or browse the <a href="/blog/">latest posts</a>.</p>';
 }
-q.addEventListener('input',render);render();
-</script></BaseLayout>
+const initial = new URLSearchParams(location.search).get('q');
+if (initial) q.value = initial;
+q.addEventListener('input', render);
+render();
+</script>
+</BaseLayout>

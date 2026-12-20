@@ -1,26 +1,85 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection, render } from 'astro:content';
+import { categorySlug, fmtDate, readingTime } from '../../lib/site';
+
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
-const { Content } = await render(post);
-const related = (await getCollection('blog', ({ data }) => !data.draft && data.category === post.data.category))
-  .filter((p) => p.id !== post.id).slice(0,3);
-const date = post.data.pubDate.toLocaleDateString('en-IN', { day:'numeric', month:'long', year:'numeric' });
+const { Content, headings } = await render(post);
+const all = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const sameCategory = all.filter((p) => p.id !== post.id && p.data.category === post.data.category);
+const others = all.filter((p) => p.id !== post.id && p.data.category !== post.data.category);
+const related = [...sameCategory, ...others].slice(0, 3);
+const toc = headings.filter((h) => h.depth === 2);
+const minutes = readingTime(post.body);
+const updated = post.data.updatedDate;
+const showUpdated = updated && updated.valueOf() !== post.data.pubDate.valueOf();
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: post.data.category, url: `/category/${categorySlug(post.data.category)}/` },
+  { name: post.data.title, url: `/blog/${post.id}/` },
+];
+const shareUrl = encodeURIComponent(`https://carbhaiya.in/blog/${post.id}/`);
+const shareTitle = encodeURIComponent(post.data.title);
 ---
-<BaseLayout title={`${post.data.title} | Car Bhaiya`} description={post.data.description} image={post.data.image} type="article" pubDate={post.data.pubDate} updatedDate={post.data.updatedDate} author={post.data.author}>
+<BaseLayout
+  title={`${post.data.title} | Car Bhaiya`}
+  description={post.data.description}
+  image={post.data.image}
+  imageAlt={post.data.imageAlt}
+  type="article"
+  pubDate={post.data.pubDate}
+  updatedDate={post.data.updatedDate}
+  author={post.data.author}
+  category={post.data.category}
+  breadcrumbs={breadcrumbs}
+>
 <article class="article">
-  <div class="eyebrow">{post.data.category}</div>
+  <Breadcrumbs items={breadcrumbs} />
+  <div class="eyebrow" style="margin-top:14px">{post.data.category}</div>
   <h1>{post.data.title}</h1>
-  <p>{post.data.description}</p>
-  <p class="meta">By {post.data.author} · {date}</p>
-  <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" />
+  <p class="lede">{post.data.description}</p>
+  <div class="byline">
+    <span>By <a href="/author/car-bhaiya-editorial-team/" rel="author">{post.data.author}</a></span>
+    <span>Published <time datetime={post.data.pubDate.toISOString()}>{fmtDate(post.data.pubDate)}</time></span>
+    {showUpdated && <span>Updated <time datetime={updated.toISOString()}>{fmtDate(updated)}</time></span>}
+    <span>{minutes} min read</span>
+  </div>
+  <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" fetchpriority="high" decoding="async" />
+  {toc.length >= 3 && (
+    <nav class="toc" aria-label="Table of contents">
+      <p>In this guide</p>
+      <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+    </nav>
+  )}
   <Content />
-  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Please confirm the final on-road price with your local dealer before booking.</div>
+  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Please confirm the final on-road price with your local dealer before booking. Found an error? See our <a href="/corrections-policy/">Corrections Policy</a>.</div>
+  {post.data.tags.length > 0 && (
+    <p class="tag-list">{post.data.tags.map((t) => <a class="pill" href={`/search/?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
+  )}
+  <div class="share-row" aria-label="Share this article">
+    <a href={`https://wa.me/?text=${shareTitle}%20${shareUrl}`} target="_blank" rel="noopener">Share on WhatsApp</a>
+    <a href={`https://twitter.com/intent/tweet?text=${shareTitle}&url=${shareUrl}`} target="_blank" rel="noopener">Share on X</a>
+    <a href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`} target="_blank" rel="noopener">Share on Facebook</a>
+  </div>
+  <aside class="author-box">
+    <img src="/images/logo.png" alt="Car Bhaiya logo" width="72" height="72" loading="lazy" />
+    <div>
+      <h3><a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a></h3>
+      <p>We research and write practical car-buying guides for India — prices, running costs, loans and ownership — in clear, simple English. Read our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+    </div>
+  </aside>
 </article>
-{related.length > 0 && <section class="section"><div class="wrap"><h2>Related posts</h2><div class="grid">{related.map((p) => <PostCard post={p} />)}</div></div></section>}
+{related.length > 0 && (
+  <section class="section soft"><div class="wrap">
+    <h2>Related guides</h2>
+    <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+  </div></section>
+)}
 </BaseLayout>

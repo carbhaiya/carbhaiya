@@ -1,17 +1,33 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
-const categories = ['Car News','Upcoming Cars','Electric Cars','Buying Guide','Car Tips'];
-const slugify = (s) => s.toLowerCase().replaceAll(' ', '-');
+import { CATEGORIES, CATEGORY_INFO, categorySlug } from '../../lib/site';
+
 export function getStaticPaths() {
-  const categories = ['Car News','Upcoming Cars','Electric Cars','Buying Guide','Car Tips'];
-  return categories.map((category) => ({ params: { category: category.toLowerCase().replaceAll(' ', '-') }, props: { category } }));
+  return CATEGORIES.map((category) => ({
+    params: { category: categorySlug(category) },
+    props: { category },
+  }));
 }
 const { category } = Astro.props;
-const posts = (await getCollection('blog', ({ data }) => !data.draft && data.category === category)).sort((a,b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const posts = (await getCollection('blog', ({ data }) => !data.draft && data.category === category))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: category, url: `/category/${categorySlug(category)}/` }];
 ---
-<BaseLayout title={`${category} in India | Car Bhaiya`} description={`Latest ${category.toLowerCase()} updates, guides and practical advice for Indian car buyers.`}>
-<section class="section"><div class="wrap"><h1>{category}</h1>
-{posts.length ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div> : <p>The first post in this category is coming soon.</p>}
-</div></section></BaseLayout>
+<BaseLayout
+  title={`${category} in India — Guides & Updates | Car Bhaiya`}
+  description={CATEGORY_INFO[category]}
+  breadcrumbs={breadcrumbs}
+>
+<section class="section"><div class="wrap">
+  <Breadcrumbs items={breadcrumbs} />
+  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">{category}</h1>
+  <p class="sub">{CATEGORY_INFO[category]}</p>
+  <p>{CATEGORIES.filter((c) => c !== category).map((c) => <a class="pill" href={`/category/${categorySlug(c)}/`}>{c}</a>)}</p>
+  {posts.length
+    ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+    : <p>New guides in this category are being prepared. Meanwhile, browse our <a href="/blog/" style="color:var(--brand);text-decoration:underline">latest posts</a>.</p>}
+</div></section>
+</BaseLayout>

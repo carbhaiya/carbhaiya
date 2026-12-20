@@ -1,9 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 3);
 ---
-<BaseLayout title="Page Not Found | Car Bhaiya" description="This page could not be found. Explore the latest Car Bhaiya guides and tools.">
-<section class="section"><div class="wrap" style="text-align:center;padding:50px 0">
-<div class="eyebrow">404</div><h1>This page could not be found.</h1>
-<p>The link may be outdated. Start with our latest posts or free car tools.</p>
-<a class="btn" href="/blog/">Latest posts</a><a class="btn" href="/tools/">Free tools</a>
-</div></section></BaseLayout>
+<BaseLayout title="Page Not Found | Car Bhaiya" description="This page could not be found. Explore the latest Car Bhaiya guides and free car tools." noindex={true}>
+<section class="section"><div class="wrap" style="text-align:center;padding-top:30px">
+  <div class="eyebrow">404</div>
+  <h1 style="font-size:40px;letter-spacing:-.03em;margin:10px 0">This page could not be found.</h1>
+  <p style="color:var(--muted)">The link may be outdated or the page may have moved.</p>
+  <p><a class="btn" href="/blog/">Latest posts</a><a class="btn secondary" href="/tools/" style="border:1px solid var(--line)">Free tools</a><a class="btn secondary" href="/search/" style="border:1px solid var(--line)">Search</a></p>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <h2>Popular guides</h2>
+  <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+</div></section>
+</BaseLayout>

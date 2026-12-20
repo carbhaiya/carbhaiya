@@ -1,30 +1,47 @@
 ---
 title: "Privacy Policy"
-description: "How Car Bhaiya handles cookies, analytics, advertising and contact information."
+description: "How Car Bhaiya handles cookies, analytics, Google AdSense advertising and contact information."
 ---
 
 # Privacy Policy
 
-This Privacy Policy explains how Car Bhaiya handles information when you visit this website.
+This Privacy Policy explains what information Car Bhaiya collects when you visit this website, why, and the choices you have. Car Bhaiya is a content website; you do not need an account to read it, and we do not sell personal information.
+
+## Information we collect
+
+- **Usage data:** If analytics is enabled, tools such as Google Analytics may collect pages visited, approximate location (city level), device and browser type, and the website that referred you. We use this in aggregate to understand which guides readers find useful.
+- **Cookie choice:** When you accept or reject cookies in our banner, we store that choice in your browser so we do not ask on every visit.
+- **Messages you send us:** If you email us, we receive your email address and the contents of your message, and use them only to reply.
+
+We do not ask for your Aadhaar, PAN, bank details or passwords on this website. Never share such details with anyone claiming to represent Car Bhaiya.
 
 ## Cookies and advertising
 
-This website may use cookies and similar technologies to understand traffic, remember your cookie choice and improve our content. When Google AdSense is enabled, Google and its partners may use cookies to serve advertisements based on your visits to this and other websites.
+This website may use cookies and similar technologies to understand traffic and improve content. When Google AdSense advertising is enabled on this site:
 
-You can manage or opt out of personalised advertising through [Google Ads Settings](https://adssettings.google.com/). You can also block or delete cookies in your browser settings, although some website features may then work differently.
+- Google, as a third-party vendor, uses cookies to serve ads on this site.
+- Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.
+- You may opt out of personalised advertising by visiting [Google Ads Settings](https://adssettings.google.com/). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info](https://www.aboutads.info/choices/).
+- Third-party vendors and ad networks may also serve ads on this site; their use of cookies is governed by their own privacy policies.
+
+You can block or delete cookies in your browser settings at any time. Some features, such as remembering your cookie choice, may then work differently. You can also change your choice on this site using the "Cookie Settings" link in the footer.
 
 ## Analytics
 
-If Google Analytics is enabled, it may collect information such as pages visited, approximate location, device type and referring website. We use this information in aggregate to understand which guides readers find useful.
-
-## Contact information
-
-If you email us, we use your email address and message only to respond to your enquiry. We do not sell personal information.
+If Google Analytics is enabled, it uses cookies to measure traffic in aggregate. You can opt out using the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## External links
 
-Our articles may link to manufacturer, dealer, bank or other external websites. Their privacy practices are governed by their own policies.
+Our articles link to manufacturer, government, bank and other external websites for reference. Their privacy practices are governed by their own policies, and we are not responsible for their content.
+
+## Children
+
+This website is intended for a general audience of car buyers and is not directed at children under 13. We do not knowingly collect personal information from children.
+
+## Your choices
+
+You may contact us to ask what information we hold about you (for example, an email you sent us) and to request its deletion. See our [Contact page](/contact/).
 
 ## Changes to this policy
 
-We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page.
+We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page with its update date in the page history of this site.

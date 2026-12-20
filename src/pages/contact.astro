@@ -1,16 +1,27 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import settings from '../data/site-settings.json';
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Contact', url: '/contact/' }];
 ---
-<BaseLayout title="Contact Car Bhaiya" description="Contact Car Bhaiya for corrections, suggestions and business enquiries.">
+<BaseLayout title="Contact Car Bhaiya — Corrections, Suggestions & Business" description="Contact the Car Bhaiya Editorial Team for corrections, suggestions and business enquiries." breadcrumbs={breadcrumbs}>
   <article class="article">
-    <h1>Contact Car Bhaiya</h1>
-    <p>For corrections, suggestions or business enquiries, please contact the Car Bhaiya team.</p>
+    <Breadcrumbs items={breadcrumbs} />
+    <h1 style="margin-top:14px">Contact Car Bhaiya</h1>
+    <p class="lede">Corrections, suggestions, topic requests and business enquiries — we read every genuine message.</p>
     {settings.contactEmail ? (
-      <p>Email: <a href={`mailto:${settings.contactEmail}`}><strong>{settings.contactEmail}</strong></a></p>
+      <>
+        <p>Email us at:</p>
+        <p style="font-size:21px"><a href={`mailto:${settings.contactEmail}`}><strong>{settings.contactEmail}</strong></a></p>
+      </>
     ) : (
-      <p>Our public contact email will be published here shortly. Please include the article link when reporting a correction.</p>
+      <div class="notice"><strong>Our public contact email is being set up</strong> and will appear on this page shortly. Thank you for your patience.</div>
     )}
-    <p>We read every message and reply to genuine enquiries as soon as possible.</p>
+    <h2>Reporting a correction</h2>
+    <p>Please include the article link, the figure or sentence you believe is wrong, and the correct information with a source if you have one. How we handle corrections is explained in our <a href="/corrections-policy/">Corrections Policy</a>.</p>
+    <h2>Business and advertising</h2>
+    <p>For advertising or partnership enquiries, please write with your company name and proposal. Note that advertising never decides our editorial conclusions — see our <a href="/editorial-policy/">Editorial Policy</a>. We do not sell cars, loans or insurance, and we cannot provide dealer quotes or personal financial advice.</p>
+    <h2>Stay safe</h2>
+    <p>Car Bhaiya will never ask for your Aadhaar, PAN, bank details, OTP or password. If anyone claiming to represent us asks for these, it is a scam — do not share them.</p>
   </article>
 </BaseLayout>
