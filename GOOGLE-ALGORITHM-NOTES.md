@@ -24,5 +24,5 @@ Last checked: 2026-12-20. Kendall asked Laadla to remember and follow Google's c
 2. One clear intent; original angle/calculation/verdict.
 3. Verify facts from official/primary sources; label expected prices/dates.
 4. 300-600 words normally; direct answer first; table/checklist if useful; internal links to posts/calculators.
-5. Large legal cover image + alt; honest title; author/date clear.
+5. Large legal cover image + alt; honest title; author/date clear. Cover style: photorealistic attractive automotive-photo look, Indian setting, natural light, 1200x675, generic unbranded cars, no logos/number-plate/readable text, never claim an AI image is a specific real car; visually verify before publishing.
 6. Publish, verify live page/sitemap/RSS; later improve from Search Console data (impressions, CTR, position, Discover, AI Overview report).

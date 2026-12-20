@@ -18,6 +18,7 @@ Goal: one useful, original English post per day for Google Search and Google Dis
 
 ## Discover readiness
 - Large, legal, relevant featured image with descriptive alt text.
+- Cover image style (Kendall, 2026-12-20): photorealistic, real-photo-like and attractive — professional automotive photography look, Indian setting (roads/family/dealership/workshop as the topic needs), natural light, 1200x675 JPG, Discover-friendly composition. Generic unbranded cars only: no brand logos/badges, no number-plate text, no readable text/signage, and never present an AI image as a photo of a specific real car model. Verify every generated image visually (no distorted hands/faces, no garbled text) before publishing.
 - Fresh, specific headline and clear publish/update dates.
 - Fast mobile page, article schema, Open Graph tags and max-image-preview already enabled.
 - Publish at a consistent time and update important posts instead of creating duplicates.
