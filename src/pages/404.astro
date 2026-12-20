@@ -13,7 +13,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   <p><a class="btn" href="/blog/">Latest posts</a><a class="btn secondary" href="/tools/" style="border:1px solid var(--line)">Free tools</a><a class="btn secondary" href="/search/" style="border:1px solid var(--line)">Search</a></p>
 </div></section>
 <section class="section soft"><div class="wrap">
-  <h2>Popular guides</h2>
+  <h2>Latest guides</h2>
   <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
 </div></section>
 </BaseLayout>

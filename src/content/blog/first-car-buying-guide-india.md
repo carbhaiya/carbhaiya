@@ -22,7 +22,7 @@ Keep the on-road price within a limit that leaves your emergency fund untouched,
 
 Read our [on-road price checklist](/blog/on-road-price-checklist-india/), estimate with the [on-road price calculator](/tools/on-road-price-calculator/), and if borrowing, use our [car loan guide](/blog/car-loan-emi-down-payment-guide-india/) and [EMI calculator](/tools/emi-calculator/).
 
-Illustrative example only: with a ₹9 lakh on-road budget, keep the car within roughly ₹7.5–8 lakh including registration and insurance, reserving the rest for first-year costs.
+Illustrative example only: with a ₹9 lakh total first-year budget, keep the on-road price within roughly ₹7.5–8 lakh including registration and insurance, reserving the rest for first-year running costs.
 
 ## Step 2: Choose fuel by monthly running
 

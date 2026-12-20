@@ -6,7 +6,7 @@ updatedDate: 2026-12-20
 category: Car Tips
 tags: [automatic car, manual car, gearbox, car buying guide, india]
 image: /images/automatic-vs-manual.jpg
-imageAlt: "Automatic and manual car gear levers compared for Indian city driving"
+imageAlt: "Car interior and gear lever in Indian city traffic"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false
@@ -14,11 +14,11 @@ featured: false
 
 For heavy Indian city traffic, an automatic car is usually the more comfortable choice, while a manual car is usually cheaper to buy. The right pick depends on where you drive most, your budget, and how much you value convenience over control. There is no single winner for everyone.
 
-This guide compares mileage, purchase cost, maintenance, driving comfort, and resale in simple terms. All numbers below are illustrative examples, not prices or mileage claims for any specific model. Always check the exact variant's price and certified mileage before booking.
+This guide compares mileage, purchase cost, maintenance, driving comfort, and resale in simple terms. Always check the exact variant's price and certified mileage before booking.
 
 ## The basic difference
 
-In a manual car, you press the clutch and change gears yourself. In an automatic, the car changes gears on its own; you only use the accelerator and brake. Modern automatics come in different types — such as AMT, CVT, torque converter, and DCT — and they feel and cost different from each other. When a dealer says "automatic", always ask which type it is.
+In a manual car, you press the clutch and change gears yourself. In an automatic, the car changes gears on its own; you only use the accelerator and brake. Modern automatics come in different types — such as AMT, CVT, torque converter, and DCT — and they differ in feel and cost. When a dealer says "automatic", always ask which type it is.
 
 ## Mileage: is automatic always less efficient?
 
@@ -62,6 +62,8 @@ In bumper-to-bumper traffic, an automatic removes constant clutch and gear work.
 If this is your first car, our [first car buying guide](/blog/first-car-buying-guide-india/) covers budget, safety, and variant selection in detail. Also use the [On-Road Price Calculator](/tools/on-road-price-calculator/) and [EMI Calculator](/tools/emi-calculator/) to see the real monthly difference between manual and automatic variants, including registration and insurance. Our [on-road price checklist](/blog/on-road-price-checklist-india/) helps you verify the dealer's quote line by line.
 
 ## Resale value
+
+Resale depends more on the model's popularity, condition, and service history than on the gearbox alone. In big cities, automatics are getting easier to sell as more buyers prefer them for traffic, while a manual of a popular model still finds buyers quickly. Do not pay a large premium only hoping for better resale — buy the gearbox that suits your daily driving.
 
 ## Checklist before you decide
 

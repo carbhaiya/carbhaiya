@@ -86,7 +86,7 @@ Prefer traceable payment over large cash, with a signed receipt showing car deta
 
 Both can work. A good dealer may offer inspected cars and paperwork help; an owner-direct deal can be cheaper with direct answers on history. Either way, do your own inspection and paper checks.
 
-### How old a used car is safe to buy?
+### How old can a used car be and still be safe to buy?
 
 Age alone does not decide it. A well-maintained older car with full records can beat a newer car with accident damage and no history. Condition, kilometres, records and parts availability matter more.
 
@@ -96,7 +96,7 @@ It can be, if serviced regularly with major wear items replaced. Price it accord
 
 ### What if insurance has expired?
 
-Factor a fresh policy into your offer and arrange cover before driving regularly. Confirm requirements with the insurer.
+Factor a fresh policy into your offer and arrange cover before driving the car at all. Confirm requirements with the insurer.
 
 ### How soon should RC transfer be completed?
 

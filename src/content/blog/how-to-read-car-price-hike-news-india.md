@@ -18,6 +18,8 @@ This guide explains how to verify price hike news, how an ex-showroom increase a
 
 ## Why price hike news is confusing
 
+Headlines often quote the maximum increase across a whole range, even if your variant went up by much less or not at all. Some reports also repeat an old announcement, mix ex-showroom and on-road figures, or skip the date from which the new price applies. That is why the same news can sound alarming in one place and minor in another.
+
 ## How to verify what actually changed
 
 ### Step 1: Find the official source

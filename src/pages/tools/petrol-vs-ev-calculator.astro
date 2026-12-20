@@ -36,8 +36,8 @@ const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const el = (id) => document.getElementById(id);
 function calc() {
   const km = Math.max(0, +el('km').value || 0);
-  const mileage = Math.max(1, +el('mileage').value || 1);
-  const eff = Math.max(1, +el('eff').value || 1);
+  const mileage = Math.min(60, Math.max(1, +el('mileage').value || 1));
+  const eff = Math.min(20, Math.max(1, +el('eff').value || 1));
   const petrolCost = km / mileage * Math.max(0, +el('petrol').value || 0);
   const evCost = km / eff * Math.max(0, +el('power').value || 0);
   const saving = petrolCost - evCost;
@@ -49,7 +49,7 @@ function calc() {
     '<li><span>Electricity cost per month</span><span>' + fmt(evCost) + '</span></li>' +
     '<li><span>Cost per km — petrol</span><span>₹' + (km ? (petrolCost / km).toFixed(2) : '0.00') + '</span></li>' +
     '<li><span>Cost per km — EV</span><span>₹' + (km ? (evCost / km).toFixed(2) : '0.00') + '</span></li>' +
-    '<li><span>Saving per year</span><span>' + fmt(saving * 12) + '</span></li>';
+    '<li><span>' + (saving >= 0 ? 'Saving per year' : 'Extra cost per year') + '</span><span>' + fmt(Math.abs(saving * 12)) + '</span></li>';
 }
 document.querySelectorAll('.tool input').forEach((i) => i.addEventListener('input', calc));
 calc();

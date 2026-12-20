@@ -1,6 +1,6 @@
 ---
-title: "About Car Bhaiya"
-description: "Car Bhaiya helps Indian car buyers understand new cars, electric cars, prices and ownership costs in clear, simple English."
+title: "About"
+description: "Car Bhaiya helps Indian car buyers understand new cars, electric cars, prices and ownership costs with honest numbers and clear verdicts."
 ---
 
 # About Car Bhaiya
@@ -20,7 +20,7 @@ Buying a car in India is rarely just about the showroom price. There is RTO tax 
 
 ## How we work
 
-Every guide is written in clear, simple English for Indian buyers. We show our calculations, label estimates as estimates, and separate confirmed information from expected prices or launch dates. When prices or facts change, we update the article and show the update date. If we get something wrong, our [Corrections Policy](/corrections-policy/) explains how we fix it.
+Every guide is written for Indian buyers, in plain language without showroom jargon. We show our calculations, label estimates as estimates, and separate confirmed information from expected prices or launch dates. When prices or facts change, we update the article and show the update date. If we get something wrong, our [Corrections Policy](/corrections-policy/) explains how we fix it.
 
 We do not copy articles or photos from other websites. Our cover images are original illustrations, and we never present an illustration or AI-generated image as a photograph of a real car.
 

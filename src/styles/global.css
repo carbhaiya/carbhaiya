@@ -120,3 +120,6 @@ footer nav a:hover{color:var(--accent)}
 }
 @media(max-width:600px){.grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.author-box{flex-direction:column}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* Long emails/URLs must not overflow small screens */
+a, .notice, .article p, .article li { overflow-wrap: anywhere; }

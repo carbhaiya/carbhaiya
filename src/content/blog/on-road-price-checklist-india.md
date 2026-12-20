@@ -52,14 +52,14 @@ This is an illustrative example only, not the price of any real car. Actual char
 
 | Component | Illustrative amount |
 | --- | ---: |
-| Ex-showroom price | ₹10,00,000 |
+| Ex-showroom price | ₹11,00,000 |
 | RTO registration and road tax | ₹1,20,000 |
 | Insurance | ₹45,000 |
-| TCS (where applicable, example) | ₹10,000 |
+| TCS at 1% (applies above ₹10 lakh ex-showroom) | ₹11,000 |
 | FASTag and number plates | ₹1,000 |
-| **Total on-road price** | **₹11,76,000** |
+| **Total on-road price** | **₹12,77,000** |
 
-Here the on-road price is ₹1,76,000 above ex-showroom. Estimate your total with our [on-road price calculator](/tools/on-road-price-calculator/), then confirm the breakup in writing.
+Here the on-road price is ₹1,77,000 above ex-showroom. Estimate your total with our [on-road price calculator](/tools/on-road-price-calculator/), then confirm the breakup in writing.
 
 ## Why two dealer quotes can differ
 

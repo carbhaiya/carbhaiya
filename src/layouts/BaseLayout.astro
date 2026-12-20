@@ -3,7 +3,7 @@ import '../styles/global.css';
 import settings from '../data/site-settings.json';
 const {
   title = 'Car Bhaiya — India Car News, Prices & Buying Guides',
-  description = 'Simple India car news, upcoming cars, electric car guides, prices and practical buying advice.',
+  description = 'India car news, upcoming cars, electric car guides, prices and practical buying advice with honest numbers.',
   image = '/images/default-cover.jpg',
   imageAlt = 'Car Bhaiya — Ask Bhaiya before you buy a car',
   type = 'website', pubDate, updatedDate, author = 'Car Bhaiya Editorial Team',
@@ -18,7 +18,7 @@ const org = {
   '@type': 'Organization', '@id': new URL('/#organization', site).href,
   name: 'Car Bhaiya', url: site.href,
   logo: { '@type': 'ImageObject', url: new URL('/images/logo.png', site).href, width: 512, height: 512 },
-  description: 'Car Bhaiya helps car buyers in India understand new cars, electric cars, prices and ownership costs in clear, simple English.',
+  description: 'Car Bhaiya helps car buyers in India understand new cars, electric cars, prices and ownership costs with honest numbers and clear verdicts.',
   ...(settings.contactEmail ? { email: settings.contactEmail } : {}),
 };
 const website = {
@@ -33,7 +33,7 @@ const website = {
 const graph = [org, website];
 if (type === 'article') {
   graph.push({
-    '@type': 'NewsArticle', '@id': canonical.href + '#article',
+    '@type': category === 'Car News' ? 'NewsArticle' : 'Article', '@id': canonical.href + '#article',
     headline: title.replace(/ \| Car Bhaiya$/, ''), description,
     image: [{ '@type': 'ImageObject', url: imageUrl.href, width: 1200, height: 675 }],
     datePublished: pubDate?.toISOString(),
@@ -91,9 +91,32 @@ const year = new Date().getFullYear();
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   {settings.searchConsoleVerification && <meta name="google-site-verification" content={settings.searchConsoleVerification} />}
   {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
-  {settings.enableAds && adsenseAccount && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseAccount}`} crossorigin="anonymous"></script>}
-  {settings.analyticsMeasurementId && <script async src={`https://www.googletagmanager.com/gtag/js?id=${settings.analyticsMeasurementId}`}></script>}
-  {settings.analyticsMeasurementId && <script set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${settings.analyticsMeasurementId}');`} />}
+  {(settings.enableAds && adsenseAccount || settings.analyticsMeasurementId) && (
+    <script define:vars={{ adsenseAccount: settings.enableAds ? adsenseAccount : '', gaId: settings.analyticsMeasurementId, consentEnabled: settings.cookieConsentEnabled }}>
+      window.__loadCarBhaiyaTags = function () {
+        if (window.__carBhaiyaTagsLoaded) return;
+        if (consentEnabled && localStorage.getItem('carbhaiya-cookie-choice') !== 'accepted') return;
+        window.__carBhaiyaTagsLoaded = true;
+        if (adsenseAccount) {
+          const s = document.createElement('script');
+          s.async = true; s.crossOrigin = 'anonymous';
+          s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsenseAccount;
+          document.head.appendChild(s);
+        }
+        if (gaId) {
+          const s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+          document.head.appendChild(s);
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          window.gtag('js', new Date());
+          window.gtag('config', gaId);
+        }
+      };
+      window.__loadCarBhaiyaTags();
+    </script>
+  )}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -169,7 +192,7 @@ const year = new Date().getFullYear();
     });
     const banner = document.getElementById('cookie-consent');
     if (banner && !localStorage.getItem('carbhaiya-cookie-choice')) banner.hidden = false;
-    document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; });
+    document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; window.__loadCarBhaiyaTags?.(); });
     document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'rejected'); banner.hidden = true; });
     document.getElementById('cookie-settings')?.addEventListener('click', () => { if (banner) banner.hidden = false; });
   </script>

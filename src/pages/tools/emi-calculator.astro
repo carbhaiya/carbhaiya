@@ -43,8 +43,8 @@ function calc() {
   const price = Math.max(0, +el('price').value || 0);
   const down = Math.min(price, Math.max(0, +el('down').value || 0));
   const loan = price - down;
-  const r = Math.max(0, +el('rate').value || 0) / 1200;
-  const n = Math.max(1, Math.round((+el('years').value || 0) * 12));
+  const r = Math.min(30, Math.max(0, +el('rate').value || 0)) / 1200;
+  const n = Math.min(120, Math.max(6, Math.round((+el('years').value || 0) * 12)));
   const emi = loan === 0 ? 0 : (r === 0 ? loan / n : loan * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1));
   el('result').textContent = 'Monthly EMI: ' + fmt(emi);
   el('breakdown').innerHTML =

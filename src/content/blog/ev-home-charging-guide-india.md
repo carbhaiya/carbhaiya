@@ -46,7 +46,7 @@ There are two costs: one-time installation and daily electricity.
 
 **Installation:** If a charger is included with the car, you may still pay for extra cable length, civil work, or load upgrade. If it is not included, the charger unit and installation are extra. Costs vary widely by building and wiring distance, so take a written estimate after a site visit.
 
-**Electricity:** As an illustrative example, if your car travels about 6 km per unit (kWh) and your home electricity costs ₹8 per unit, your running cost is roughly ₹1.30 per km. At 1,000 km a month, that is about ₹1,300 in electricity. Your real figure depends on your tariff slab, driving style, and the car's efficiency.
+**Electricity:** As an illustrative example, if your car travels about 6 km per unit (kWh) and your home electricity costs ₹8 per unit, your running cost is roughly ₹1.33 per km. At 1,000 km a month, that is about ₹1,333 in electricity. Your real figure depends on your tariff slab, driving style, and the car's efficiency.
 
 ## Society permission: how to approach it
 

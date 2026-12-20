@@ -44,4 +44,4 @@ You may contact us to ask what information we hold about you (for example, an em
 
 ## Changes to this policy
 
-We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page with its update date in the page history of this site.
+We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page. Last updated: 20 December 2026.

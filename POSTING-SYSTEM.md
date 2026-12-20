@@ -9,7 +9,7 @@ Goal: one useful, original English post per day for Google Search and Google Dis
 4. Verify facts from official manufacturer, government or primary sources first. Label expected prices/dates clearly.
 
 ## Writing standard
-- Human, simple English for Indian buyers; direct answer near the start.
+- Human, plain English for Indian buyers; direct answer near the start.
 - Original analysis: who should buy, who should skip, total cost, practical trade-offs and a clear verdict.
 - No fixed word count (Kendall confirmed 2026-12-20; Google has no preferred word count). Kendall's preferred working range is **300-600 words** for a normal post; go longer only when the topic genuinely needs it to fully answer the buyer question (complex comparison/guide), and shorter only for complete verified news. Length follows search intent. Never pad to reach a number, and never publish thin content that leaves the reader needing to search again. Follow current Google guidance: people-first helpful content, E-E-A-T/trust, original analysis and calculations, entity/topic clarity, freshness only when genuinely updated, and Search Console feedback over superstition.
 - Natural headings, tables/checklists where useful, no keyword stuffing or repeated AI phrases.
