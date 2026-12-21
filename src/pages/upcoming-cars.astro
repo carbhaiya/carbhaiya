@@ -49,12 +49,21 @@ const schema = {
 ---
 <BaseLayout title="Upcoming Cars in India 2027: Launch Dates, Expected Prices | Car Bhaiya"
   description="Upcoming cars in India in January–March 2027: Mahindra Beacon, Tata Safari EV, Hyundai Ioniq P, Renault Bigster and more, with expected prices, launch timing and EMI."
+  image="/images/upcoming-cars-2027.jpg"
+  imageAlt="New car launches in India in 2027 — upcoming SUVs expected in January to March 2027"
   breadcrumbs={breadcrumbs}>
 <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
   <h1 class="hub-title">Upcoming Cars in India: January–March 2027</h1>
   <p class="hub-meta">By <a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a> · Updated {updated} · {allCars.length} cars</p>
+  <figure class="hub-hero">
+    <img src="/images/upcoming-cars-2027.jpg"
+      srcset="/images/upcoming-cars-2027-480.webp 480w, /images/upcoming-cars-2027-800.webp 800w, /images/upcoming-cars-2027-1200.webp 1200w"
+      sizes="(max-width: 760px) 100vw, 760px" width="1200" height="675" fetchpriority="high"
+      alt="New car launches in India in 2027 — upcoming SUVs expected in January to March 2027" />
+    <figcaption>Representative image. Expected launches, January–March 2027.</figcaption>
+  </figure>
   <p class="hub-intro">The first three months of 2027 will be busy. The Mahindra Beacon electric SUV is unveiled on 11 January, the Tata Safari EV is expected the same month, and budget buyers get the Hyundai Ioniq P electric SUV and the next-generation Tata Nexon. Below is every big expected launch from January to March 2027, with the expected price and what the EMI could look like. All prices and dates are <strong>expected</strong>, not final — makers confirm them only at launch.</p>
   <p class="hub-note">Prices are expected ex-showroom unless said otherwise. On-road price in your city will be higher after RTO and insurance — check with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a>. EMI is estimated with 20% down payment, 5 years, 9% interest on the starting expected price; try your own numbers in the <a href="/tools/emi-calculator/">EMI calculator</a>.</p>
 
@@ -92,5 +101,8 @@ const schema = {
   .hub-price,.hub-launch,.hub-emi{margin:2px 0;font-size:15px;color:var(--ink)}
   .hub-emi span{color:var(--muted);font-size:13px}
   .hub-q{margin:22px 0 6px;color:var(--ink)}
+  .hub-hero{margin:0 0 20px;max-width:820px}
+  .hub-hero img{width:100%;height:auto;border-radius:14px;display:block}
+  .hub-hero figcaption{color:var(--muted);font-size:13px;margin-top:6px}
 </style>
 </BaseLayout>
