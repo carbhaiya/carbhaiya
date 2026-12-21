@@ -63,3 +63,8 @@ Each of the 3 daily posts is built to work in three places together — Google S
 ## Algorithm update watch (checked 2026-12-21)
 - December 2026 core update completed 2026-12-18 (longer/complex questions, relevant content, personalised results); December 2026 spam update ran 2026-12-08/09.
 - January 2027 core update pre-announced 2026-12-16: content evaluation including freshness, especially for longer, more complex questions. So every post must answer the full question with follow-ups, and freshness must be real (new verified price/date/news) — never change a date without a real update. See GOOGLE-ALGORITHM-NOTES.md.
+
+## IndexNow ping (21 Dec 2026 se)
+Har post live verify hone ke baad nayi post ka URL IndexNow ko bhejo (Bing/Yandex tez indexing, free):
+`curl -s "https://api.indexnow.org/indexnow?url=<POST_URL>&key=a57aa3f8bc32462abfcaa65d37f26abc"`
+Key file site root par hai. 200/202 matlab accept ho gaya. Fail ho to post roko mat, bas log mein note karo.
