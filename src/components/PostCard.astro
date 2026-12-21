@@ -1,13 +1,18 @@
 ---
 import { fmtDateShort, readingTime } from '../lib/site';
-const { post } = Astro.props;
+import { webpSrcset } from '../lib/images';
+const { post, eager = false } = Astro.props;
+const srcset = webpSrcset(post.data.image);
 ---
 <article class="card">
-  <a href={`/blog/${post.id}/`} aria-label={post.data.title}>
-    <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" loading="lazy" decoding="async" />
+  <a class="card-media" href={`/blog/${post.id}/`} aria-label={post.data.title}>
+    <picture>
+      {srcset && <source type="image/webp" srcset={srcset} sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 380px" />}
+      <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" />
+    </picture>
+    <span class="card-chip">{post.data.category}</span>
   </a>
   <div class="card-body">
-    <div class="eyebrow">{post.data.category}</div>
     <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
     <p>{post.data.description}</p>
     <p class="meta"><time datetime={post.data.pubDate.toISOString()}>{fmtDateShort(post.data.pubDate)}</time> · {readingTime(post.body)} min read</p>

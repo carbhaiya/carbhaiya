@@ -4,6 +4,7 @@ import PostCard from '../../components/PostCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection, render } from 'astro:content';
 import { categorySlug, fmtDate, readingTime } from '../../lib/site';
+import { webpSrcset } from '../../lib/images';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -27,6 +28,10 @@ const breadcrumbs = [
 ];
 const shareUrl = encodeURIComponent(`https://carbhaiya.in/blog/${post.id}/`);
 const shareTitle = encodeURIComponent(post.data.title);
+const heroSrcset = webpSrcset(post.data.image);
+const idx = all.findIndex((p) => p.id === post.id);
+const newer = idx > 0 ? all[idx - 1] : null;
+const older = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
 ---
 <BaseLayout
   title={`${post.data.title} | Car Bhaiya`}
@@ -39,6 +44,7 @@ const shareTitle = encodeURIComponent(post.data.title);
   author={post.data.author}
   category={post.data.category}
   breadcrumbs={breadcrumbs}
+  preloadImage={post.data.image}
 >
 <article class="article">
   <Breadcrumbs items={breadcrumbs} />
@@ -46,12 +52,19 @@ const shareTitle = encodeURIComponent(post.data.title);
   <h1>{post.data.title}</h1>
   <p class="lede">{post.data.description}</p>
   <div class="byline">
+    <img class="byline-avatar" src="/images/logo.png" alt="" width="40" height="40" loading="lazy" />
     <span>By <a href="/author/car-bhaiya-editorial-team/" rel="author">{post.data.author}</a></span>
     <span>Published <time datetime={post.data.pubDate.toISOString()}>{fmtDate(post.data.pubDate)}</time></span>
     {showUpdated && <span>Updated <time datetime={updated.toISOString()}>{fmtDate(updated)}</time></span>}
     <span>{minutes} min read</span>
   </div>
-  <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" fetchpriority="high" decoding="async" />
+  <figure class="article-hero">
+    <picture>
+      {heroSrcset && <source type="image/webp" srcset={heroSrcset} sizes="(max-width: 832px) 100vw, 800px" />}
+      <img src={post.data.image} alt={post.data.imageAlt} width="1200" height="675" fetchpriority="high" decoding="async" />
+    </picture>
+    <figcaption>{post.data.imageAlt}</figcaption>
+  </figure>
   {toc.length >= 3 && (
     <nav class="toc" aria-label="Table of contents">
       <p>In this guide</p>
@@ -75,6 +88,12 @@ const shareTitle = encodeURIComponent(post.data.title);
       <p>We research and write practical car-buying guides for India — prices, running costs, loans and ownership — with verified facts and honest numbers. Read our <a href="/editorial-policy/">Editorial Policy</a>.</p>
     </div>
   </aside>
+  {(newer || older) && (
+    <nav class="prev-next" aria-label="More articles">
+      {older ? <a href={`/blog/${older.id}/`}><span>← Older article</span><strong>{older.data.title}</strong></a> : <span></span>}
+      {newer && <a class="pn-next" href={`/blog/${newer.id}/`}><span>Newer article →</span><strong>{newer.data.title}</strong></a>}
+    </nav>
+  )}
 </article>
 {related.length > 0 && (
   <section class="section soft"><div class="wrap">

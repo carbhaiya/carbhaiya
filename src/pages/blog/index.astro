@@ -11,9 +11,9 @@ const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Latest Posts', url: '/
 <BaseLayout title="Latest Car News & Guides in India | Car Bhaiya" description="Latest India car news, upcoming cars, electric car guides, buying guides and ownership tips from Car Bhaiya." breadcrumbs={breadcrumbs}>
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
-  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">Latest posts</h1>
+  <h1 class="page-title">Latest posts</h1>
   <p class="sub">Car news, buying guides and ownership advice for India.</p>
   <p>{CATEGORIES.map((c) => <a class="pill" href={`/category/${categorySlug(c)}/`}>{c}</a>)}</p>
-  <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+  <div class="grid">{posts.map((post, i) => <PostCard post={post} eager={i < 3} />)}</div>
 </div></section>
 </BaseLayout>

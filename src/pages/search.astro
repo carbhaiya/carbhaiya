@@ -13,7 +13,7 @@ const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Search', url: '/search
 <BaseLayout title="Search Car Guides | Car Bhaiya" description="Search Car Bhaiya for car news, buying guides, EV guides and ownership tips." breadcrumbs={breadcrumbs} noindex={true}>
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
-  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">Search</h1>
+  <h1 class="page-title">Search</h1>
   <p class="sub">Find guides by car, topic or question.</p>
   <div class="tool">
     <label for="q">Enter a car, topic or question</label>
@@ -31,8 +31,8 @@ function render() {
   const found = posts.filter((p) => !term || [p.title, p.description, p.category, ...p.tags].join(' ').toLowerCase().includes(term));
   count.textContent = term ? found.length + ' result(s) for "' + q.value.trim() + '"' : 'Showing all ' + found.length + ' guides';
   box.innerHTML = found.length ? found.map((p) =>
-    '<article class="card"><a href="' + p.url + '"><img src="' + p.image + '" alt="' + esc(p.imageAlt) + '" width="1200" height="675" loading="lazy"></a>' +
-    '<div class="card-body"><div class="eyebrow">' + esc(p.category) + '</div><h3><a href="' + p.url + '">' + esc(p.title) + '</a></h3><p>' + esc(p.description) + '</p></div></article>'
+    '<article class="card"><a class="card-media" href="' + p.url + '"><img src="' + p.image + '" alt="' + esc(p.imageAlt) + '" width="1200" height="675" loading="lazy"><span class="card-chip">' + esc(p.category) + '</span></a>' +
+    '<div class="card-body"><h3><a href="' + p.url + '">' + esc(p.title) + '</a></h3><p>' + esc(p.description) + '</p></div></article>'
   ).join('') : '<p>No posts found. Please try another keyword, or browse the <a href="/blog/">latest posts</a>.</p>';
 }
 const initial = new URLSearchParams(location.search).get('q');

@@ -2,46 +2,98 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
-import { CATEGORIES, categorySlug } from '../lib/site';
+import { CATEGORIES, categorySlug, fmtDateShort, readingTime } from '../lib/site';
+import { webpSrcset } from '../lib/images';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const lead = posts.find((p) => p.data.featured) ?? posts[0];
+const rail = posts.filter((p) => p.id !== lead.id).slice(0, 4);
+const latest = posts.filter((p) => p.id !== lead.id).slice(0, 6);
 const featured = posts.filter((p) => p.data.featured);
-const latest = posts.slice(0, 6);
+const byCategory = (c: string) => posts.filter((p) => p.data.category === c).slice(0, 3);
+const leadSrcset = webpSrcset(lead.data.image);
+const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 ---
-<BaseLayout>
-  <section class="hero"><div class="wrap">
-    <div class="eyebrow" style="color:var(--accent)">India car guide</div>
-    <h1>Ask Bhaiya before you buy a car.</h1>
-    <p>Upcoming cars, electric cars, price updates and practical buying guides with honest numbers — not showroom pressure.</p>
-    <a class="btn" href="/blog/">Read the latest posts</a>
-    <a class="btn secondary" href="/tools/">Free car calculators</a>
+<BaseLayout preloadImage={lead.data.image}>
+  <section class="frontpage"><div class="wrap">
+    <div class="fp-head">
+      <h1>Ask Bhaiya before you buy a car.</h1>
+      <p class="fp-date">{today} · India car news, prices and buying guides with honest numbers — not showroom pressure.</p>
+    </div>
+    <div class="fp-grid">
+      <article class="lead-story">
+        <a class="lead-media" href={`/blog/${lead.id}/`} aria-label={lead.data.title}>
+          <picture>
+            {leadSrcset && <source type="image/webp" srcset={leadSrcset} sizes="(max-width: 900px) 100vw, 760px" />}
+            <img src={lead.data.image} alt={lead.data.imageAlt} width="1200" height="675" fetchpriority="high" decoding="async" />
+          </picture>
+          <span class="card-chip">{lead.data.category}</span>
+        </a>
+        <div class="lead-body">
+          <p class="eyebrow">Top story</p>
+          <h2><a href={`/blog/${lead.id}/`}>{lead.data.title}</a></h2>
+          <p>{lead.data.description}</p>
+          <p class="meta">By <a href="/author/car-bhaiya-editorial-team/">{lead.data.author}</a> · <time datetime={lead.data.pubDate.toISOString()}>{fmtDateShort(lead.data.pubDate)}</time> · {readingTime(lead.body)} min read</p>
+        </div>
+      </article>
+      <aside class="rail" aria-label="More top stories">
+        <h2 class="rail-head">Latest updates</h2>
+        <ol class="rail-list">
+          {rail.map((post, i) => (
+            <li>
+              <span class="rail-num" aria-hidden="true">{i + 1}</span>
+              <div>
+                <p class="eyebrow">{post.data.category}</p>
+                <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+                <p class="meta"><time datetime={post.data.pubDate.toISOString()}>{fmtDateShort(post.data.pubDate)}</time> · {readingTime(post.body)} min read</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <a class="rail-more" href="/blog/">All latest posts →</a>
+      </aside>
+    </div>
   </div></section>
 
   <section class="section"><div class="wrap">
-    <h2>Latest car updates</h2>
+    <div class="section-head"><h2>Latest car updates</h2><a href="/blog/">View all →</a></div>
     <p class="sub">Fresh guides and explainers for car buyers in India.</p>
     <div class="grid">{latest.map((post) => <PostCard post={post} />)}</div>
-    <p style="margin-top:24px"><a class="btn" href="/blog/">View all posts</a></p>
   </div></section>
+
+  <section class="tools-band"><div class="wrap">
+    <div class="section-head light"><h2>Free car calculators</h2><a href="/tools/">All tools →</a></div>
+    <p class="sub light">Quick estimates with your own numbers — no sign-up.</p>
+    <div class="grid">
+      <article class="tool-card"><p class="eyebrow">Calculator</p><h3><a href="/tools/emi-calculator/">Car Loan EMI Calculator</a></h3><p>Enter the price, down payment, interest rate and tenure to estimate your monthly EMI and total interest.</p><a class="tool-cta" href="/tools/emi-calculator/">Calculate EMI →</a></article>
+      <article class="tool-card"><p class="eyebrow">Calculator</p><h3><a href="/tools/on-road-price-calculator/">On-Road Price Estimator</a></h3><p>Estimate RTO, insurance and other charges over the ex-showroom price for your state.</p><a class="tool-cta" href="/tools/on-road-price-calculator/">Estimate price →</a></article>
+      <article class="tool-card"><p class="eyebrow">Calculator</p><h3><a href="/tools/petrol-vs-ev-calculator/">Petrol vs Electric Car Cost</a></h3><p>Compare monthly running costs based on how much you actually drive.</p><a class="tool-cta" href="/tools/petrol-vs-ev-calculator/">Compare costs →</a></article>
+    </div>
+  </div></section>
+
+  {['Electric Cars', 'Buying Guide', 'Car Tips'].map((category) => byCategory(category).length > 0 && (
+    <section class="section cat-section"><div class="wrap">
+      <div class="section-head"><h2>{category}</h2><a href={`/category/${categorySlug(category)}/`}>More {category} →</a></div>
+      <div class="grid">{byCategory(category).map((post) => <PostCard post={post} />)}</div>
+    </div></section>
+  ))}
 
   {featured.length > 0 && (
     <section class="section soft"><div class="wrap">
-      <h2>Start here: buyer essentials</h2>
+      <div class="section-head"><h2>Start here: buyer essentials</h2></div>
       <p class="sub">The guides every first-time buyer should read before booking.</p>
       <div class="grid">{featured.slice(0, 3).map((post) => <PostCard post={post} />)}</div>
     </div></section>
   )}
 
   <section class="section"><div class="wrap">
-    <h2>Choose a topic</h2>
+    <div class="section-head"><h2>Choose a topic</h2></div>
     <p class="sub">Browse by what you need right now.</p>
     <p>{CATEGORIES.map((c) => <a class="pill" href={`/category/${categorySlug(c)}/`}>{c}</a>)}</p>
-    <h2 style="margin-top:40px">Free car tools</h2>
-    <p class="sub">Quick estimates with your own numbers — no sign-up.</p>
-    <div class="grid">
-      <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/emi-calculator/">Car Loan EMI Calculator</a></h3><p>Enter the price, down payment, interest rate and tenure to estimate your monthly EMI and total interest.</p></div></article>
-      <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/on-road-price-calculator/">On-Road Price Estimator</a></h3><p>Estimate RTO, insurance and other charges over the ex-showroom price for your state.</p></div></article>
-      <article class="card"><div class="card-body"><div class="eyebrow">Calculator</div><h3><a href="/tools/petrol-vs-ev-calculator/">Petrol vs Electric Car Cost</a></h3><p>Compare monthly running costs based on how much you actually drive.</p></div></article>
+    <div class="trust-strip">
+      <div><h3>Verified facts first</h3><p>Prices, dates and specifications are checked against official sources, and expected figures are labelled as expected.</p></div>
+      <div><h3>Clear verdicts</h3><p>Every guide says who should buy, who should skip, and what the car will really cost to own.</p></div>
+      <div><h3>Corrections welcome</h3><p>Spotted an error? Our <a href="/corrections-policy/">Corrections Policy</a> and <a href="/editorial-policy/">Editorial Policy</a> explain how we fix it.</p></div>
     </div>
   </div></section>
 </BaseLayout>

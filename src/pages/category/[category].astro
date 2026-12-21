@@ -23,11 +23,11 @@ const breadcrumbs = [{ name: 'Home', url: '/' }, { name: category, url: `/catego
 >
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
-  <h1 style="font-size:38px;letter-spacing:-.03em;margin:14px 0 6px">{category}</h1>
+  <h1 class="page-title">{category}</h1>
   <p class="sub">{CATEGORY_INFO[category]}</p>
   <p>{CATEGORIES.filter((c) => c !== category).map((c) => <a class="pill" href={`/category/${categorySlug(c)}/`}>{c}</a>)}</p>
   {posts.length
-    ? <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+    ? <div class="grid">{posts.map((post, i) => <PostCard post={post} eager={i < 3} />)}</div>
     : <p>New guides in this category are being prepared. Meanwhile, browse our <a href="/blog/" style="color:var(--brand);text-decoration:underline">latest posts</a>.</p>}
 </div></section>
 </BaseLayout>

@@ -1,14 +1,27 @@
 ---
 import '../styles/global.css';
 import settings from '../data/site-settings.json';
+import { webpSrcset } from '../lib/images';
 const {
   title = 'Car Bhaiya — India Car News, Prices & Buying Guides',
   description = 'India car news, upcoming cars, electric car guides, prices and practical buying advice with honest numbers.',
   image = '/images/default-cover.jpg',
   imageAlt = 'Car Bhaiya — Ask Bhaiya before you buy a car',
   type = 'website', pubDate, updatedDate, author = 'Car Bhaiya Editorial Team',
-  category, breadcrumbs = [], noindex = false,
+  category, breadcrumbs = [], noindex = false, preloadImage,
 } = Astro.props;
+const preloadSrcset = preloadImage ? webpSrcset(preloadImage) : undefined;
+const path = Astro.url.pathname;
+const navItems = [
+  { href: '/blog/', label: 'Latest' },
+  { href: '/category/car-news/', label: 'Car News' },
+  { href: '/category/upcoming-cars/', label: 'Upcoming' },
+  { href: '/category/electric-cars/', label: 'Electric Cars' },
+  { href: '/category/buying-guide/', label: 'Buying Guide' },
+  { href: '/category/car-tips/', label: 'Car Tips' },
+  { href: '/tools/', label: 'Tools' },
+];
+const buildDate = new Date().toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
 const site = Astro.site ?? new URL('https://carbhaiya.in');
 const canonical = new URL(Astro.url.pathname, site);
 const imageUrl = new URL(image, site);
@@ -88,6 +101,9 @@ const year = new Date().getFullYear();
   <link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#0b1220" />
   <link rel="alternate" type="application/rss+xml" title="Car Bhaiya RSS" href="/rss.xml" />
+  {preloadImage && (preloadSrcset
+    ? <link rel="preload" as="image" type="image/webp" imagesrcset={preloadSrcset} imagesizes="(max-width: 900px) 100vw, 800px" fetchpriority="high" />
+    : <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />)}
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   {settings.searchConsoleVerification && <meta name="google-site-verification" content={settings.searchConsoleVerification} />}
   {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
@@ -120,21 +136,26 @@ const year = new Date().getFullYear();
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="utility-bar"><div class="wrap">
+    <span>{buildDate} · India</span>
+    <span class="utility-links"><a href="/about/">About</a><a href="/editorial-policy/">Editorial Policy</a><a href="/rss.xml">RSS</a></span>
+  </div></div>
   <header class="topbar"><div class="wrap">
     <a class="brand" href="/" aria-label="Car Bhaiya home">
       <span class="logo">Car <span>Bhaiya</span></span>
       <span class="tagline">Ask Bhaiya before you buy a car</span>
     </a>
-    <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <div class="header-actions">
+      <a class="search-btn" href="/search/" aria-label="Search Car Bhaiya">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <span>Search</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
     <nav id="main-nav" aria-label="Main">
-      <a href="/blog/">Latest</a>
-      <a href="/category/car-news/">Car News</a>
-      <a href="/category/upcoming-cars/">Upcoming</a>
-      <a href="/category/electric-cars/">Electric Cars</a>
-      <a href="/category/buying-guide/">Buying Guide</a>
-      <a href="/category/car-tips/">Car Tips</a>
-      <a href="/tools/">Tools</a>
-      <a href="/search/">Search</a>
+      {navItems.map((item) => (
+        <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined} class={path.startsWith(item.href) ? 'active' : undefined}>{item.label}</a>
+      ))}
     </nav>
   </div></header>
   <main id="main"><slot /></main>
