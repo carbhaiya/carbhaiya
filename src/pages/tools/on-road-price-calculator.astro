@@ -55,10 +55,10 @@ const breadcrumbs = [
 const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const el = (id) => document.getElementById(id);
 function calc() {
-  const ex = Math.max(0, +el('exshowroom').value || 0);
+  const ex = Math.min(100000000, Math.max(0, +el('exshowroom').value || 0));
   const rto = ex * Math.min(25, Math.max(0, +el('rto').value || 0)) / 100;
-  const insurance = Math.max(0, +el('insurance').value || 0);
-  const extras = Math.max(0, +el('extras').value || 0);
+  const insurance = Math.min(10000000, Math.max(0, +el('insurance').value || 0));
+  const extras = Math.min(10000000, Math.max(0, +el('extras').value || 0));
   const tcs = ex > 1000000 ? ex * 0.01 : 0;
   const total = ex + rto + insurance + extras + tcs;
   el('result').textContent = 'Estimated on-road price: ' + fmt(total);

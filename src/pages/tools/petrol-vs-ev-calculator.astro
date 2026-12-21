@@ -35,11 +35,11 @@ const breadcrumbs = [
 const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
 const el = (id) => document.getElementById(id);
 function calc() {
-  const km = Math.max(0, +el('km').value || 0);
+  const km = Math.min(100000, Math.max(0, +el('km').value || 0));
   const mileage = Math.min(60, Math.max(1, +el('mileage').value || 1));
   const eff = Math.min(20, Math.max(1, +el('eff').value || 1));
-  const petrolCost = km / mileage * Math.max(0, +el('petrol').value || 0);
-  const evCost = km / eff * Math.max(0, +el('power').value || 0);
+  const petrolCost = km / mileage * Math.min(1000, Math.max(0, +el('petrol').value || 0));
+  const evCost = km / eff * Math.min(1000, Math.max(0, +el('power').value || 0));
   const saving = petrolCost - evCost;
   el('result').textContent = saving >= 0
     ? 'Monthly saving with EV: ' + fmt(saving)
