@@ -1,18 +1,14 @@
 // Car Bhaiya contact form endpoint (Cloudflare Pages Function).
 //
-// The form on /contact/ posts here. This function validates the message and
-// forwards it server-side to the free FormSubmit form-to-email service, so
-// the destination inbox address never appears in the website HTML, JS or
-// this repository.
+// The form on /contact/ posts here. Valid messages are stored in a private
+// Cloudflare KV namespace bound as CONTACT_MESSAGES and read by Kendall in
+// the admin Messages page (/admin/messages/). No email address is used or
+// published anywhere, and messages are never committed to the public repo.
 //
-// One-time setup (Cloudflare dashboard, not in code):
-//   Pages project "carbhaiya" -> Settings -> Variables and Secrets ->
-//   add CONTACT_DESTINATION_EMAIL (secret) for Production, then redeploy.
-//   The first submission triggers a FormSubmit activation email to that
-//   inbox; the owner clicks the activation link once and delivery starts.
-//
-// Until the variable is set (or activation is pending) visitors get an
-// honest "form is being set up" error instead of a fake success.
+// One-time setup (Cloudflare dashboard): create a KV namespace and bind it
+// to the Pages project "carbhaiya" as CONTACT_MESSAGES (Production), then
+// redeploy. See CONTACT-FORM-SETUP.md. Until the binding exists, visitors
+// get an honest "form is being set up" error instead of a fake success.
 
 const TOPICS = {
   correction: 'Correction in an article',
@@ -78,6 +74,13 @@ export async function onRequestPost(context) {
     wantsHtml
       ? htmlResponse('Message not sent', message, status)
       : jsonResponse({ ok: false, error: message }, status);
+  const succeed = () =>
+    wantsHtml
+      ? htmlResponse(
+          'Message sent',
+          'Thank you. Your message has reached the Car Bhaiya Editorial Team. We reply to genuine messages as soon as we can.',
+        )
+      : jsonResponse({ ok: true });
 
   let data;
   try {
@@ -92,11 +95,7 @@ export async function onRequestPost(context) {
   }
 
   // Honeypot: real visitors never see or fill this field.
-  if (data.website) {
-    return wantsHtml
-      ? htmlResponse('Message sent', 'Thank you. We read every genuine message.')
-      : jsonResponse({ ok: true });
-  }
+  if (data.website) return succeed();
 
   // Bots usually submit instantly; humans need a moment to type.
   const startedAt = Number(data.startedAt);
@@ -126,63 +125,32 @@ export async function onRequestPost(context) {
     return fail(429, 'Too many messages from your connection. Please try again after some time.');
   }
 
-  const destination = (env.CONTACT_DESTINATION_EMAIL || '').trim();
-  if (!destination) {
+  if (!env.CONTACT_MESSAGES) {
     return fail(
       503,
       'Our contact form is being set up right now, so your message could not be sent. Please try again later.',
     );
   }
 
-  let upstream;
+  const createdAt = new Date().toISOString();
+  const key = `msg:${createdAt}:${crypto.randomUUID()}`;
   try {
-    upstream = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(destination)}`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-        Origin: 'https://carbhaiya.in',
-        Referer: 'https://carbhaiya.in/contact/',
-      },
-      body: JSON.stringify({
+    await env.CONTACT_MESSAGES.put(
+      key,
+      JSON.stringify({
         name,
         email,
         topic: TOPICS[topic],
         message,
-        _subject: `Car Bhaiya contact: ${TOPICS[topic]} — from ${name}`,
-        _template: 'table',
-        _captcha: 'false',
-        _honey: '',
+        createdAt,
+        read: false,
       }),
-    });
+    );
   } catch {
     return fail(502, 'Your message could not be sent right now. Please try again in a few minutes.');
   }
 
-  let result = {};
-  try {
-    result = await upstream.json();
-  } catch {
-    // Non-JSON upstream response: treat as failure below.
-  }
-
-  if (upstream.ok && String(result.success) === 'true') {
-    return wantsHtml
-      ? htmlResponse(
-          'Message sent',
-          'Thank you. Your message has reached the Car Bhaiya Editorial Team. We reply to genuine messages as soon as we can.',
-        )
-      : jsonResponse({ ok: true });
-  }
-
-  const upstreamMessage = String(result.message || '');
-  if (/activat/i.test(upstreamMessage)) {
-    return fail(
-      503,
-      'Our contact form is being set up right now, so your message could not be sent. Please try again later.',
-    );
-  }
-  return fail(502, 'Your message could not be sent right now. Please try again in a few minutes.');
+  return succeed();
 }
 
 export function onRequestGet() {

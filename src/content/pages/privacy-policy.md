@@ -11,7 +11,7 @@ This Privacy Policy explains what information Car Bhaiya collects when you visit
 
 - **Usage data:** If analytics is enabled, tools such as Google Analytics may collect pages visited, approximate location (city level), device and browser type, and the website that referred you. We use this in aggregate to understand which guides readers find useful.
 - **Cookie choice:** When you accept or reject cookies in our banner, we store that choice in your browser so we do not ask on every visit.
-- **Messages you send us:** If you use our [contact form](/contact/), we receive your name, email address, the topic you choose and your message. A form-delivery service (FormSubmit) processes the submission only to deliver it to our inbox. We use your details only to read and reply to your message. We do not sell them, add you to a mailing list, or use them for advertising. Please do not include Aadhaar, PAN, bank details, OTPs or passwords in your message.
+- **Messages you send us:** If you use our [contact form](/contact/), we receive your name, email address, the topic you choose and your message. The message is stored in a private database that only the Car Bhaiya Editorial Team can open with an admin login; it is not published anywhere. We use your details only to read and reply to your message. We do not sell them, add you to a mailing list, or use them for advertising. Please do not include Aadhaar, PAN, bank details, OTPs or passwords in your message.
 
 We do not ask for your Aadhaar, PAN, bank details or passwords on this website. Never share such details with anyone claiming to represent Car Bhaiya.
 

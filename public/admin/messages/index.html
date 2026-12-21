@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Messages — Car Bhaiya Admin</title>
+  <style>
+    :root{--ink:#0f172a;--body:#1e293b;--muted:#5b6b7f;--brand:#d90400;--brand-dark:#a50300;--accent:#ffb800;--soft:#f4f6f9;--line:#e2e8f0}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--body);background:var(--soft);line-height:1.6}
+    .wrap{width:min(860px,calc(100% - 32px));margin:0 auto;padding:28px 0 60px}
+    h1{color:var(--ink);letter-spacing:-.02em;margin:8px 0 4px}
+    .sub{color:var(--muted);margin:0 0 20px}
+    a{color:var(--brand-dark);font-weight:700}
+    .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px rgba(15,23,42,.07);margin-bottom:16px}
+    label{display:block;font-weight:800;color:var(--ink);margin-bottom:6px}
+    input[type=password]{width:100%;padding:12px 14px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
+    button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:11px 24px;font:inherit;font-weight:900;cursor:pointer}
+    button:hover{background:var(--brand-dark)}
+    button.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);padding:7px 16px;font-size:14px}
+    button:disabled{opacity:.6;cursor:wait}
+    .status{font-weight:700;margin:12px 0 0;min-height:1.4em}
+    .status.error{color:var(--brand-dark)}
+    .msg.unread{border-left:5px solid var(--accent)}
+    .msg h2{margin:0 0 2px;font-size:19px;color:var(--ink)}
+    .meta{color:var(--muted);font-size:14px;margin:0 0 10px}
+    .topic{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:800;color:var(--ink)}
+    .body{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+    .empty{text-align:center;color:var(--muted);padding:36px 20px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p style="margin:0"><a href="/admin/">← Back to Admin Panel</a></p>
+    <div class="top">
+      <div>
+        <h1>Messages</h1>
+        <p class="sub">Messages from the website contact form. Only you can see them.</p>
+      </div>
+      <button id="refresh" class="ghost" hidden>Refresh</button>
+    </div>
+
+    <div class="card" id="login-card">
+      <label for="token">GitHub token (same one you use for the admin panel)</label>
+      <input id="token" type="password" autocomplete="off" placeholder="Paste your GitHub token" />
+      <p style="margin:14px 0 0"><button id="load">Show messages</button></p>
+      <p class="status" id="login-status" role="status" aria-live="polite"></p>
+      <p style="color:var(--muted);font-size:14px;margin:10px 0 0">The token stays in this browser tab and is checked on the server. It is never saved on the website.</p>
+    </div>
+
+    <div id="list"></div>
+  </div>
+
+  <script>
+    (function () {
+      var tokenInput = document.getElementById('token');
+      var loginStatus = document.getElementById('login-status');
+      var list = document.getElementById('list');
+      var refreshBtn = document.getElementById('refresh');
+
+      // Reuse the token from the Sveltia admin login if it is in this browser.
+      try {
+        var saved = sessionStorage.getItem('cb-admin-token');
+        if (!saved) {
+          ['sveltia-cms.user', 'netlify-cms-user'].forEach(function (key) {
+            if (saved) return;
+            var raw = localStorage.getItem(key);
+            if (!raw) return;
+            try { var user = JSON.parse(raw); if (user && user.token) saved = user.token; } catch (e) {}
+          });
+        }
+        if (saved) tokenInput.value = saved;
+      } catch (e) {}
+
+      function esc(text) {
+        return String(text == null ? '' : text)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function api(method, body) {
+        return fetch('/api/messages', {
+          method: method,
+          headers: {
+            Authorization: 'Bearer ' + tokenInput.value.trim(),
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: body ? JSON.stringify(body) : undefined,
+        }).then(function (res) {
+          return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+        });
+      }
+
+      function render(messages) {
+        if (!messages.length) {
+          list.innerHTML = '<div class="card empty">No messages yet. When a visitor sends the contact form, it will appear here.</div>';
+          return;
+        }
+        list.innerHTML = messages.map(function (m) {
+          var date = m.createdAt ? new Date(m.createdAt).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) : '';
+          var reply = 'mailto:' + encodeURIComponent(m.email) +
+            '?subject=' + encodeURIComponent('Re: ' + (m.topic || 'Your message to Car Bhaiya'));
+          return '<article class="card msg' + (m.read ? '' : ' unread') + '">' +
+            '<h2>' + esc(m.name) + (m.read ? '' : ' <span class="topic">New</span>') + '</h2>' +
+            '<p class="meta"><a href="' + reply + '">' + esc(m.email) + '</a> · ' + esc(date) + '</p>' +
+            '<p style="margin:0 0 10px"><span class="topic">' + esc(m.topic) + '</span></p>' +
+            '<p class="body">' + esc(m.message) + '</p>' +
+            '<div class="actions">' +
+              '<a href="' + reply + '"><button type="button">Reply by email</button></a>' +
+              '<button type="button" class="ghost" data-action="' + (m.read ? 'unread' : 'read') + '" data-key="' + esc(m.key) + '">' + (m.read ? 'Mark as new' : 'Mark as read') + '</button>' +
+              '<button type="button" class="ghost" data-action="delete" data-key="' + esc(m.key) + '">Delete</button>' +
+            '</div></article>';
+        }).join('');
+      }
+
+      function load() {
+        if (!tokenInput.value.trim()) {
+          loginStatus.textContent = 'Paste your GitHub token first.';
+          loginStatus.className = 'status error';
+          return;
+        }
+        loginStatus.textContent = 'Loading…';
+        loginStatus.className = 'status';
+        api('GET').then(function (result) {
+          if (result.ok && result.data.ok) {
+            try { sessionStorage.setItem('cb-admin-token', tokenInput.value.trim()); } catch (e) {}
+            loginStatus.textContent = '';
+            refreshBtn.hidden = false;
+            render(result.data.messages || []);
+          } else {
+            loginStatus.textContent = (result.data && result.data.error) || 'Could not load messages.';
+            loginStatus.className = 'status error';
+          }
+        }).catch(function () {
+          loginStatus.textContent = 'Could not load messages. Check your connection and try again.';
+          loginStatus.className = 'status error';
+        });
+      }
+
+      document.getElementById('load').addEventListener('click', load);
+      refreshBtn.addEventListener('click', load);
+      list.addEventListener('click', function (event) {
+        var button = event.target.closest('button[data-action]');
+        if (!button) return;
+        if (button.dataset.action === 'delete' && !confirm('Delete this message?')) return;
+        button.disabled = true;
+        api('POST', { action: button.dataset.action, key: button.dataset.key })
+          .then(load)
+          .catch(load);
+      });
+
+      if (tokenInput.value) load();
+    })();
+  </script>
+</body>
+</html>
