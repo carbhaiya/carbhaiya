@@ -12,14 +12,10 @@ const latest = posts.filter((p) => p.id !== lead.id).slice(0, 6);
 const featured = posts.filter((p) => p.data.featured);
 const byCategory = (c: string) => posts.filter((p) => p.data.category === c).slice(0, 3);
 const leadSrcset = webpSrcset(lead.data.image);
-const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 ---
 <BaseLayout preloadImage={lead.data.image}>
   <section class="frontpage"><div class="wrap">
-    <div class="fp-head">
-      <h1>Ask Bhaiya before you buy a car.</h1>
-      <p class="fp-date">{today} · India car news, prices and buying guides with honest numbers — not showroom pressure.</p>
-    </div>
+    <h1 class="visually-hidden">Car Bhaiya — India Car News, Prices &amp; Buying Guides</h1>
     <div class="fp-grid">
       <article class="lead-story">
         <a class="lead-media" href={`/blog/${lead.id}/`} aria-label={lead.data.title}>

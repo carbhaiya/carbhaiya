@@ -46,9 +46,7 @@ picture{display:block}
 
 /* Front page */
 .frontpage{background:linear-gradient(180deg,var(--soft),#fff);border-bottom:1px solid var(--line);padding:30px 0 36px}
-.fp-head{border-bottom:3px solid var(--ink);padding-bottom:14px;margin-bottom:24px}
-.fp-head h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-.04em;margin:0;color:var(--ink)}
-.fp-date{color:var(--muted);margin:8px 0 0;font-size:15.5px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .fp-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
 .lead-story{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
 .lead-media,.card-media{position:relative;display:block;overflow:hidden;background:var(--navy)}
