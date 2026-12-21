@@ -1,22 +1,46 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import settings from '../data/site-settings.json';
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Contact', url: '/contact/' }];
 ---
-<BaseLayout title="Contact Car Bhaiya — Corrections, Suggestions & Business" description="Contact the Car Bhaiya Editorial Team for corrections, suggestions and business enquiries." breadcrumbs={breadcrumbs}>
+<BaseLayout title="Contact Car Bhaiya — Corrections, Suggestions & Business" description="Contact the Car Bhaiya Editorial Team for corrections, suggestions and business enquiries using our contact form." breadcrumbs={breadcrumbs}>
   <article class="article">
     <Breadcrumbs items={breadcrumbs} />
     <h1 style="margin-top:14px">Contact Car Bhaiya</h1>
-    <p class="lede">Corrections, suggestions, topic requests and business enquiries — we read every genuine message.</p>
-    {settings.contactEmail ? (
-      <>
-        <p>Email us at:</p>
-        <p style="font-size:21px"><a href={`mailto:${settings.contactEmail}`}><strong>{settings.contactEmail}</strong></a></p>
-      </>
-    ) : (
-      <div class="notice"><strong>Our public contact email will be published on this page.</strong> Until then, please use the corrections process below for factual errors.</div>
-    )}
+    <p class="lede">Corrections, suggestions, topic requests and business enquiries — we read every genuine message. Use the form below and we will reply to your email.</p>
+
+    <form id="contact-form" class="contact-form" method="post" action="/api/contact" novalidate>
+      <div class="field">
+        <label for="cf-name">Your name</label>
+        <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required />
+      </div>
+      <div class="field">
+        <label for="cf-email">Your email <span class="hint">(only so we can reply)</span></label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+      </div>
+      <div class="field">
+        <label for="cf-topic">What is this about?</label>
+        <select id="cf-topic" name="topic" required>
+          <option value="correction">Correction in an article</option>
+          <option value="question">Question or suggestion</option>
+          <option value="business">Business or advertising</option>
+          <option value="other">Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cf-message">Your message</label>
+        <textarea id="cf-message" name="message" rows="7" minlength="10" maxlength="4000" required
+          placeholder="For a correction, please add the article link and the correct information with a source if you have one."></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label>Leave this field empty <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+      </div>
+      <input type="hidden" name="startedAt" id="cf-started" value="" />
+      <button type="submit" id="cf-submit">Send message</button>
+      <p id="cf-status" class="cf-status" role="status" aria-live="polite"></p>
+      <p class="cf-note">We use your name, email and message only to reply to you. Please do not send Aadhaar, PAN, bank details, OTPs or passwords — we will never ask for them. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+    </form>
+
     <h2>Reporting a correction</h2>
     <p>Please include the article link, the figure or sentence you believe is wrong, and the correct information with a source if you have one. How we handle corrections is explained in our <a href="/corrections-policy/">Corrections Policy</a>.</p>
     <h2>Business and advertising</h2>
@@ -24,4 +48,67 @@ const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Contact', url: '/conta
     <h2>Stay safe</h2>
     <p>Car Bhaiya will never ask for your Aadhaar, PAN, bank details, OTP or password. If anyone claiming to represent us asks for these, it is a scam — do not share them.</p>
   </article>
+
+  <style>
+    .contact-form{margin:26px 0 8px;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--soft);box-shadow:var(--shadow)}
+    .contact-form .field{margin-bottom:16px}
+    .contact-form label{display:block;font-weight:800;color:var(--ink);margin-bottom:6px}
+    .contact-form .hint{font-weight:600;color:var(--muted);font-size:14px}
+    .contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px 14px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:var(--body);font:inherit;font-size:16px}
+    .contact-form textarea{resize:vertical;min-height:140px}
+    .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--brand);outline:3px solid var(--accent);outline-offset:1px}
+    .contact-form button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:13px 28px;font:inherit;font-weight:900;cursor:pointer}
+    .contact-form button:hover{background:var(--brand-dark)}
+    .contact-form button:disabled{opacity:.6;cursor:wait}
+    .contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+    .cf-status{margin:14px 0 0;font-weight:700;min-height:1.4em}
+    .cf-status.ok{color:#166534}
+    .cf-status.error{color:var(--brand-dark)}
+    .cf-note{color:var(--muted);font-size:14.5px;margin:10px 0 0}
+    .cf-note a{font-weight:700;color:var(--ink);text-decoration:underline}
+    @media(max-width:600px){.contact-form{padding:18px 16px}.contact-form button{width:100%}}
+  </style>
+
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('cf-status');
+      var button = document.getElementById('cf-submit');
+      document.getElementById('cf-started').value = String(Date.now());
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        var data = Object.fromEntries(new FormData(form).entries());
+        button.disabled = true;
+        button.textContent = 'Sending…';
+        status.textContent = '';
+        status.className = 'cf-status';
+        fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data),
+        })
+          .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
+          .then(function (result) {
+            if (result.ok && result.body.ok) {
+              form.reset();
+              document.getElementById('cf-started').value = String(Date.now());
+              status.textContent = 'Message sent. Thank you — we reply to genuine messages as soon as we can.';
+              status.className = 'cf-status ok';
+            } else {
+              status.textContent = (result.body && result.body.error) || 'Your message could not be sent. Please try again.';
+              status.className = 'cf-status error';
+            }
+          })
+          .catch(function () {
+            status.textContent = 'Your message could not be sent. Please check your connection and try again.';
+            status.className = 'cf-status error';
+          })
+          .finally(function () {
+            button.disabled = false;
+            button.textContent = 'Send message';
+          });
+      });
+    })();
+  </script>
 </BaseLayout>
