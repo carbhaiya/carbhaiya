@@ -32,3 +32,13 @@ Last checked: 2026-12-21 (Google Search Status Dashboard). Kendall asked Laadla 
 4. 300-600 words normally; direct answer first; table/checklist if useful; internal links to posts/calculators.
 5. Large legal cover image + alt; honest title; author/date clear. Model-specific posts use a real photo of that exact car (manufacturer press/media-kit editorial images first, with credit; then licensed/CC; never competitor/Google Images copies, never AI or another model passed off as that car), edited by us to 1200x675. General guides may use photorealistic generic Indian-setting scenes. Visually verify before publishing.
 6. Publish, verify live page/sitemap/RSS; later improve from Search Console data (impressions, CTR, position, Discover, AI Overview report).
+
+## Discover algorithm — 21 Dec 2026 check (Kendall ke kehne par)
+- Discover search nahi, personal feed hai: user ke interests (Web/App Activity) se topic match. Indexed page + Discover policy pass = eligible, guarantee nahi. Koi special tag/submission nahi.
+- Feb 2026 Discover core update: clickbait/sensational kam, apne desh ki site ko zyada, in-depth original timely content expertise wali site se zyada.
+- Gates: indexed hona, misleading preview nahi (title/image jo vaada kare wahi mile), transparency (author/date/contact), E-E-A-T, phir quality + badi image se click.
+- Image: kam se kam 1200px wide, 16:9, max-image-preview:large (hamare paas hai), og/schema se main image. Text bhari image avoid — saaf car photo ya ek chhota bold banner.
+- Freshness: pehle 48-72 ghante sabse bada window. Isiliye roz 3 fresh post + news sitemap.
+- Entity/topic: specific brand/model title aur pehle paragraph mein; ek niche par lagatar posts se Google site ko us topic se jodta hai. Topic drift nuksan.
+- Engagement: click ke baad reader ruke (dwell), turant wapas na jaye — isiliye seedha jawab upar, table/FAQ, aasan writing, tez page.
+- India car pattern (Kendall screenshots): upcoming launch posts, saaf badi car image, title "[Model] Launch Date, Expected Price, Specs" / "Upcoming [Brand] launches and debuts in [Year]".
