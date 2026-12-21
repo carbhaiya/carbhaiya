@@ -1,6 +1,6 @@
 # Car Bhaiya posting system
 
-Goal: one useful, original English post per day for Google Search and Google Discover. No copied, thin or mass-produced articles.
+Goal: three useful, original English posts per day (Kendall chose this on 2026-12-21) for Google Search, Discover, Top Stories and AI Overviews. Slots: morning fresh car news (Discover/Google News pattern), afternoon Search guide/comparison, evening price/variant/EV/EMI buyer post linked to calculators. Quality over quantity: never publish a thin or repeat post just to fill a slot; if a slot has no genuine topic, publish the strongest Search guide instead of clickbait. No copied, thin or mass-produced articles. Record every published post with its slot in POSTING-LOG.md and check the log before publishing so a slot is never duplicated.
 
 ## Before writing
 1. Check Search Console queries, impressions, CTR and pages close to ranking.
