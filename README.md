@@ -1,5 +1,12 @@
 # Car Bhaiya — India Car Website
 
+**Live website: [carbhaiya.in](https://carbhaiya.in)** — India car news, prices, electric car guides and practical buying advice. Ask Bhaiya before you buy a car.
+
+Free tools for car buyers in India:
+- [Car Loan EMI Calculator](https://carbhaiya.in/tools/emi-calculator/)
+- [Petrol vs Electric Car Calculator](https://carbhaiya.in/tools/petrol-vs-ev-calculator/)
+- [On-Road Price Calculator](https://carbhaiya.in/tools/on-road-price-calculator/)
+
 Fast, serverless-style static website for Indian car buyers.
 
 ## Stack
