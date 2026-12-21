@@ -1,6 +1,12 @@
 # Google algorithm notes for Car Bhaiya
 
-Last checked: 2026-12-20. Kendall asked Laadla to remember and follow Google's current algorithm guidance for every post. Re-check Google Search Central guidance regularly; do not rely on old SEO myths.
+Last checked: 2026-12-21 (Google Search Status Dashboard). Kendall asked Laadla to remember and follow Google's current algorithm guidance for every post. Re-check Google Search Central guidance regularly; do not rely on old SEO myths.
+
+## Latest ranking updates (checked 2026-12-21)
+- December 2026 core update: released 2026-12-02, rollout complete 2026-12-18. Focus: how Google understands and ranks relevant content, including longer and more complex questions, plus personalised results. All locations/languages.
+- December 2026 spam update: 2026-12-08 to 2026-12-09, global. No change to our approach: no scaled/thin/copied content, no paid links, no fake traffic.
+- January 2027 core update: pre-announced 2026-12-16, scheduled for January 2027 (exact dates not announced). Focus: how Google's systems evaluate content, including freshness, especially for longer, more complex questions.
+- What this means for Car Bhaiya: keep posts genuinely fresh (update dates/prices only when something really changed — never fake freshness), answer the full buyer question including follow-ups (price + on-road + EMI + who should buy/skip in one post), and do not judge traffic movement until at least a week after a rollout completes. Our site only connected its domain on 2026-12-20, so early Search Console numbers are a baseline, not a verdict.
 
 ## Core principle
 - People-first, helpful, reliable content. Google's ranking systems aim to prioritise helpful, reliable information created to benefit people, not content made mainly to manipulate rankings.
