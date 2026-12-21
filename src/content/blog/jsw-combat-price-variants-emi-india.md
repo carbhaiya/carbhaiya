@@ -1,7 +1,7 @@
 ---
 title: "JSW Combat Test Drives Begin at ₹40.99 Lakh: JX5 vs JX7, EMI, Specs"
 description: "JSW Combat test drives started on 21 December 2026. JX5 and JX7 prices, EMI, 89 km electric range, specs and which variant makes sense — explained clearly."
-pubDate: 2026-12-21
+pubDate: 2026-12-21T20:16:00+05:30
 updatedDate: 2026-12-21
 category: Car News
 tags: [jsw combat, jsw motors, plug-in hybrid suv, car price india, car emi, upcoming cars]

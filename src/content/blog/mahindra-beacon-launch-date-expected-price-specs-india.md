@@ -1,7 +1,7 @@
 ---
 title: "Mahindra Beacon Launch Date, Expected Price, Specs"
 description: "Mahindra Beacon (BE.07) will be unveiled on 11 January 2027 in Udaipur. Expected price, battery, range, EMI and whether you should wait — explained clearly."
-pubDate: 2026-12-21
+pubDate: 2026-12-21T15:14:00+05:30
 updatedDate: 2026-12-21
 category: Upcoming Cars
 tags: [mahindra beacon, mahindra be 07, upcoming cars, electric suv, 7 seater ev, car launch india]

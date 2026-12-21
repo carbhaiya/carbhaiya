@@ -6,7 +6,7 @@ import { CATEGORIES, categorySlug, fmtDateShort, readingTime } from '../lib/site
 import { webpSrcset } from '../lib/images';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const lead = posts.find((p) => p.data.featured) ?? posts[0];
+const lead = posts[0]; // Top story = sabse nayi post, hamesha
 const rail = posts.filter((p) => p.id !== lead.id).slice(0, 4);
 const latest = posts.filter((p) => p.id !== lead.id).slice(0, 6);
 const featured = posts.filter((p) => p.data.featured);

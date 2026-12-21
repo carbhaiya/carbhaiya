@@ -113,3 +113,7 @@ Sach: trend pakadna andaz hai, guarantee nahi. Isiliye har post Search + News me
 - @carbhaiya (https://x.com/carbhaiya) — Kendall ke purane account ko rebrand kiya, unki haan se. Bio/website/location set.
 - Roz ki teeno posts website par live hote hi X par share karo: title + ek line hook + post link + image. Hashtags 2-3 relevant (#UpcomingCars #CarNewsIndia type), spam nahi, ek hi post baar-baar nahi.
 - X post fail ho to website post mat roko, log mein note karo aur Kendall ko report mein batao.
+
+## Top Story rule (21 Dec 2026, Kendall)
+- Homepage ki Top Story hamesha sabse nayi post hogi (auto, code mein set).
+- Iske liye har post ke pubDate mein time bhi likho IST ke saath, jaise `pubDate: 2026-12-22T07:30:00+05:30` — sirf date likhne se ek din ki 3 posts ka order galat ho sakta hai.

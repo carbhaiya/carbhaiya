@@ -1,7 +1,7 @@
 ---
 title: "Car Prices Rise From January 2027: Maruti, Hyundai, Tata Hikes Up to ₹35,000"
 description: "Maruti, Hyundai and Tata have announced January 2027 price hikes of up to ₹35,000. Here is what it means for your on-road price, EMI and December booking decision."
-pubDate: 2026-12-21
+pubDate: 2026-12-21T08:00:00+05:30
 updatedDate: 2026-12-21
 category: Car News
 tags: [car price hike, january 2027, maruti suzuki, hyundai, tata motors, car news india]
