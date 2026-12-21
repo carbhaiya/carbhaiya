@@ -20,7 +20,8 @@ const related = [...sameCategory, ...others].slice(0, 3);
 const toc = headings.filter((h) => h.depth === 2);
 const minutes = readingTime(post.body);
 const updated = post.data.updatedDate;
-const showUpdated = updated && updated.valueOf() !== post.data.pubDate.valueOf();
+const istDay = (d) => d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+const showUpdated = updated && istDay(updated) !== istDay(post.data.pubDate);
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: post.data.category, url: `/category/${categorySlug(post.data.category)}/` },
