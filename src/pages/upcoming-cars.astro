@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Upcoming Cars', url: '/upcoming-cars/' }];
+const updated = '21 December 2026';
+// All prices/dates are expected estimates from manufacturer statements and
+// industry reports checked on 21 Dec 2026. EMI = 20% down, 5 years, 9% on the
+// starting expected ex-showroom price, calculated by Car Bhaiya.
+const groups = [
+  { month: 'January 2027 (expected)', cars: [
+    { name: 'Mahindra Beacon (BE 07)', segment: 'Electric SUV, 7 seats', fuel: 'Electric', price: '₹20–30 lakh', launch: 'Unveil 11 Jan 2027; launch in first half of 2027', emi: '₹33,213', line: 'Mahindra has named its BE 07 flagship EV the Beacon. It sits above the BE 6 and will take on the Tata Harrier EV.' },
+    { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: 'January 2027 / Q1 2027', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV.' },
+    { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: 'Q1 2027', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected.' },
+    { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027', emi: '₹18,267', line: 'A factory CNG version of Hyundai\'s upcoming Bayon SUV for buyers who want low running cost.' },
+    { name: 'Kia Carnival Hybrid', segment: 'Premium MPV, 7 seats', fuel: 'Strong hybrid', price: 'Around ₹65 lakh', launch: 'Early 2027; pre-bookings reported open', emi: '₹1,07,943', line: 'A 1.6-litre turbo-petrol strong hybrid joins the Carnival diesel, in the same top Limousine+ trim.' },
+  ]},
+  { month: 'February 2027 (expected)', cars: [
+    { name: 'Renault Bigster', segment: 'SUV, 7 seats', fuel: 'Petrol / strong hybrid', price: '₹14–18 lakh', launch: 'February–March 2027', emi: '₹23,249', line: 'A bigger, three-row version of the new Duster. A strong hybrid version is expected, which rivals do not offer yet.' },
+    { name: 'Audi A5', segment: 'Premium sedan', fuel: 'Petrol', price: 'Around ₹70 lakh', launch: 'February 2027', emi: '₹1,16,247', line: 'Audi\'s new A5 sedan is expected around the Bharat Mobility Expo window in February.' },
+    { name: 'MG IM6', segment: 'Premium electric SUV', fuel: 'Electric', price: '₹55–60 lakh', launch: 'Q1 2027', emi: '₹91,337', line: 'MG\'s premium Select range gets a new electric SUV with a 100kWh battery expected.' },
+  ]},
+  { month: 'March 2027 / Q1 2027 (expected)', cars: [
+    { name: 'Next-gen Tata Nexon', segment: 'Compact SUV', fuel: 'Petrol / diesel / CNG', price: '₹8–17 lakh', launch: 'Q1 2027', emi: '₹13,285', line: 'A full generation change after ten years: new design, twin screens and ADAS expected. Rivals: Venue, Sonet, Kylaq.' },
+    { name: 'Next-gen Kia Sonet', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹8.5–17 lakh', launch: 'Q1 2027', emi: '₹14,116', line: 'Kia\'s best-selling compact SUV gets a ground-up second generation in early 2027.' },
+    { name: 'Mahindra Vision S SUV', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹9–15 lakh', launch: 'Q1 2027', emi: '₹14,946', line: 'A new Mahindra compact SUV that will sit above the XUV 3XO.' },
+    { name: 'Maruti Grand Vitara facelift', segment: 'Mid-size SUV', fuel: 'Petrol / hybrid', price: '₹10–20 lakh', launch: 'Q1 2027', emi: '₹16,607', line: 'A big update with Level 2 ADAS expected, to fight the Creta and Seltos better.' },
+    { name: 'Maruti Jimny update', segment: 'Off-road SUV', fuel: 'Petrol', price: '₹13–16 lakh', launch: 'Q1 2027', emi: '₹21,589', line: 'A small update with ADAS expected, based on the Jimny Nomade sold in Japan.' },
+    { name: 'MG Windsor facelift', segment: 'Electric crossover', fuel: 'Electric', price: '₹15–20 lakh', launch: 'Q1 2027', emi: '₹24,910', line: 'India\'s top-selling EV gets fresh styling and a bigger 61kWh long-range battery option.' },
+    { name: 'MG Comet facelift', segment: 'City electric car', fuel: 'Electric', price: '₹8–10 lakh', launch: 'Q1 2027', emi: '₹13,285', line: 'The tiny city EV is expected to get a bigger 24kWh battery, so it can go further than city runs.' },
+    { name: 'VinFast VF5', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹15–17 lakh', launch: 'Q1 2027', emi: '₹24,910', line: 'VinFast adds a smaller electric SUV below the VF6 and VF7.' },
+  ]},
+];
+const allCars = groups.flatMap((g) => g.cars);
+const faqs = [
+  { q: 'Which car launches first in 2027 in India?', a: 'The Mahindra Beacon (BE 07) is set to be unveiled on 11 January 2027, and the Tata Safari EV is expected in January 2027. Most launch dates here are expected, not officially confirmed, so they can move.' },
+  { q: 'What is the cheapest upcoming car in early 2027?', a: 'The MG Comet facelift (expected ₹8–10 lakh) and the next-gen Tata Nexon (expected ₹8–17 lakh) are among the most affordable. The Hyundai Ioniq P, expected from ₹9.79 lakh, could be the cheapest new electric SUV from a big brand.' },
+  { q: 'Which electric cars are launching in January–March 2027?', a: 'Expected EV launches include the Tata Safari EV, Hyundai Ioniq P, MG Windsor facelift, MG Comet facelift, VinFast VF5 and MG IM6. The Mahindra Beacon EV will be unveiled in January, with launch expected in the first half of 2027.' },
+  { q: 'Are these prices and launch dates final?', a: 'No. Every price and date on this page is an expected estimate based on manufacturer statements and industry reports. Final prices are announced only at launch, and on-road price will be higher after RTO and insurance. Use our on-road price calculator to estimate your city price.' },
+  { q: 'Should I wait for an upcoming car or buy now?', a: 'Wait only if the upcoming car fixes something you truly need, like a third row, CNG or a bigger EV battery, and you can wait 2–3 months past the expected launch. If you need a car now, buy now: launch dates slip often, and January 2027 price hikes make waiting costlier.' },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'ItemList', name: 'Upcoming Cars in India: January–March 2027', numberOfItems: allCars.length,
+      itemListElement: allCars.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name })) },
+    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
+---
+<BaseLayout title="Upcoming Cars in India 2027: Launch Dates, Expected Prices | Car Bhaiya"
+  description="Upcoming cars in India in January–March 2027: Mahindra Beacon, Tata Safari EV, Hyundai Ioniq P, Renault Bigster and more, with expected prices, launch timing and EMI."
+  breadcrumbs={breadcrumbs}>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+<section class="section"><div class="wrap">
+  <Breadcrumbs items={breadcrumbs} />
+  <h1 class="hub-title">Upcoming Cars in India: January–March 2027</h1>
+  <p class="hub-meta">By <a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a> · Updated {updated} · {allCars.length} cars</p>
+  <p class="hub-intro">The first three months of 2027 will be busy. The Mahindra Beacon electric SUV is unveiled on 11 January, the Tata Safari EV is expected the same month, and budget buyers get the Hyundai Ioniq P electric SUV and the next-generation Tata Nexon. Below is every big expected launch from January to March 2027, with the expected price and what the EMI could look like. All prices and dates are <strong>expected</strong>, not final — makers confirm them only at launch.</p>
+  <p class="hub-note">Prices are expected ex-showroom unless said otherwise. On-road price in your city will be higher after RTO and insurance — check with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a>. EMI is estimated with 20% down payment, 5 years, 9% interest on the starting expected price; try your own numbers in the <a href="/tools/emi-calculator/">EMI calculator</a>.</p>
+
+  {groups.map((g) => (
+    <>
+      <div class="section-head hub-head"><h2>{g.month}</h2></div>
+      <div class="grid">
+        {g.cars.map((c) => (
+          <article class="card"><div class="card-body">
+            <p class="eyebrow">{c.segment} · {c.fuel}</p>
+            <h3>{c.name}</h3>
+            <p class="hub-price">Expected price: <strong>{c.price}</strong> ex-showroom</p>
+            <p class="hub-launch">Expected launch: <strong>{c.launch}</strong></p>
+            <p class="hub-emi">EMI from <strong>{c.emi}/month</strong> <span>(20% down, 5 years, 9%)</span></p>
+            <p>{c.line}</p>
+          </div></article>
+        ))}
+      </div>
+    </>
+  ))}
+
+  <div class="section-head hub-head"><h2>Wait or buy now?</h2></div>
+  <p class="hub-intro">Wait if you want a three-row EV (Safari EV), a strong-hybrid seven-seater (Bigster, Carnival Hybrid) or a budget electric SUV (Ioniq P) — these bring something today's cars do not. Buy now if you need a car this month: expected dates slip often, and most brands are raising prices from January 2027, so waiting can cost more. Read our <a href="/blog/car-price-hike-january-2027-india/">January 2027 price hike guide</a> and the <a href="/blog/upcoming-car-launch-guide-india/">upcoming car launch guide</a> before you decide. More launch posts are in our <a href="/category/upcoming-cars/">Upcoming Cars</a> section, and EV buyers should also see <a href="/category/electric-cars/">Electric Cars</a>.</p>
+
+  <div class="section-head hub-head"><h2>Upcoming cars: common questions</h2></div>
+  {faqs.map((f) => (<><h3 class="hub-q">{f.q}</h3><p class="hub-intro">{f.a}</p></>))}
+  <p class="hub-note">Last updated {updated}. Expected prices and launch timing are based on manufacturer statements and industry reports and may change. We update this page when makers confirm details.</p>
+</div></section>
+<style>
+  .hub-title{font-size:clamp(28px,4.5vw,42px);letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+  .hub-meta{color:var(--muted);font-size:14px;margin:0 0 16px}
+  .hub-intro{font-size:17px;line-height:1.65;color:var(--ink);max-width:820px}
+  .hub-note{color:var(--muted);font-size:14.5px;line-height:1.6;max-width:820px}
+  .hub-head{margin-top:38px}
+  .hub-price,.hub-launch,.hub-emi{margin:2px 0;font-size:15px;color:var(--ink)}
+  .hub-emi span{color:var(--muted);font-size:13px}
+  .hub-q{margin:22px 0 6px;color:var(--ink)}
+</style>
+</BaseLayout>
