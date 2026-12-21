@@ -4,3 +4,5 @@ Allow: /
 Disallow: /admin/
 
 Sitemap: https://carbhaiya.in/sitemap-index.xml
+
+Sitemap: https://carbhaiya.in/news-sitemap.xml
