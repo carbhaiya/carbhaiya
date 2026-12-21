@@ -68,3 +68,11 @@ Each of the 3 daily posts is built to work in three places together — Google S
 Har post live verify hone ke baad nayi post ka URL IndexNow ko bhejo (Bing/Yandex tez indexing, free):
 `curl -s "https://api.indexnow.org/indexnow?url=<POST_URL>&key=a57aa3f8bc32462abfcaa65d37f26abc"`
 Key file site root par hai. 200/202 matlab accept ho gaya. Fail ho to post roko mat, bas log mein note karo.
+
+## Discover pattern — Kendall ke screenshots se (21 Dec 2026)
+Kendall ne apne Discover feed ke screenshots bheje. Car posts ka chalta pattern:
+- **Image:** Saaf, badi, asli car ki photo — front ya front-3/4 angle, chamkeela rang (peeli Sierra, kaali Creta, laal/neeli Hyundai), halka background. Ya to bilkul text nahi, ya upar ek saaf bold banner: "NEW HYUNDAI LAUNCHES IN 2027" / "NEW MG LAUNCHES IN 2027" (kaale akshar, safed patti). Do car aamne-saamne wala composition bhi chalta hai. Bheed-bhaad, chhota text, showroom family scene NAHI.
+- **Title formula 1 (model):** "[Brand Model] Launch Date, Expected Price, Specs" — jaise "Tata Sierra 7-seater Launch Date, Expected Price, Specs", "Hyundai Creta 2027 Launch Date, Expected Price, Specs".
+- **Title formula 2 (brand launches):** "Upcoming [Brand] launches and debuts in [Year]" — jaise Autocar ke Hyundai/MG 2027 wale.
+- Matlab: upcoming launch topics Discover mein sabse zyada chalte hain. Har hafte kam se kam 3-4 posts upcoming launch pattern par rakho (alag-alag brand/model, duplicate nahi), image upar wale style mein, title in formulas ke aas-paas lekin apne shabdon mein, andar buyer jawab (expected price range, kiske liye, wait karein ya abhi lein) aur table/FAQ lazmi — sirf khabar nahi.
+- Dhyan: dusri site ki image/title copy nahi. Specific car = manufacturer official press photo edit karke credit ke saath (purana rule). Expected price/date hamesha "expected" label ke saath, source check karke.
