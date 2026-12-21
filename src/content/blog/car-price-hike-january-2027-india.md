@@ -12,28 +12,68 @@ draft: false
 featured: true
 ---
 
-If you were planning to buy a car in the new year, your budget just changed. Maruti Suzuki, Hyundai and Tata Motors have all announced price hikes from January 2027, with the biggest increase capped at ₹35,000. The short answer: if your car and variant are already final and the dealer can invoice it in December, buying now can save you real money. If you are still deciding, do not rush into the wrong car just to beat a ₹30,000 hike.
+Planning to buy a car in the new year? Read this first. Your budget may go up.
 
-## Which brands are raising prices, and by how much?
+Maruti Suzuki, Hyundai and Tata Motors will raise car prices from January 2027. The biggest rise is up to ₹35,000.
 
-| Brand | Announced hike from January 2027 | What is covered |
+The short answer is this. If you have already picked your car, buying in December can save you money. But if you are still confused between two cars, do not hurry. The wrong car will cost you much more than ₹30,000.
+
+## Which company is raising prices?
+
+| Company | Price rise from January 2027 | Which cars? |
 |---|---|---|
-| Tata Motors | Up to ₹35,000 | Entire range, petrol, diesel and electric |
-| Maruti Suzuki | Up to ₹30,000 | Select models, not yet named |
-| Hyundai | Up to ₹30,000 | Entire line-up |
+| Tata Motors | Up to ₹35,000 | All cars — petrol, diesel and electric |
+| Maruti Suzuki | Up to ₹30,000 | Some models. Names not out yet |
+| Hyundai | Up to ₹30,000 | All cars |
 
-Tata's increase is the largest and covers everything from the Tiago to the Harrier and Safari, including EVs. Maruti Suzuki has not named its affected models yet, while Hyundai's hike covers its full line-up. All three blame rising input costs, and none has published model-wise prices yet — so treat ₹30,000–₹35,000 as the ceiling, not a flat increase on every car. You can read the announcements in [Autocar India's January 2027 price hike list](https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626) and [Business Standard's report on Tata's hike](https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html).
+Tata's rise is the biggest. It covers small cars like the Tiago and big SUVs like the Harrier and Safari. Electric cars are also included.
 
-## What ₹35,000 really costs you on-road
+Maruti has not told us which models will cost more. Hyundai's rise covers all its cars.
 
-The hike is on the ex-showroom price, so your on-road increase will be higher. Road tax is charged as a percentage of the ex-showroom price in most states. At a 10% road tax rate, a ₹35,000 ex-showroom hike becomes roughly ₹38,500 extra on-road, before any small change in insurance. If you finance that extra amount over five years at 9% interest, it adds about ₹727 to your monthly EMI. Run your own numbers with our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/) before you decide.
+One thing to note: "up to ₹35,000" does not mean every car will cost ₹35,000 more. Some cars may rise by less. The full price list is not out yet.
 
-## Should you book in December or wait?
+You can read the news in [Autocar India's price hike list](https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626) and [Business Standard's report on Tata](https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html).
 
-**Book now if** your model, variant and colour are final, the dealer confirms December invoicing in writing, and you are not giving up a December discount bigger than the hike. Year-end offers on 2026 stock can sometimes beat the January increase.
+## How much extra will you really pay?
 
-**Wait if** you are still torn between two cars, the variant you want has a long waiting period, or the dealer cannot promise which price will apply. A booking made in December does not automatically lock today's price — in most cases, the price at the time of invoicing or delivery applies. Ask the dealer one direct question and get the answer in writing: "If my car is invoiced in January, which price will I pay?"
+The price rise is on the ex-showroom price. That is the price of the car alone, before tax and insurance.
 
-Our verdict: the hike is real but not a reason to panic-buy. Saving up to ₹38,500 matters, but five years with the wrong variant costs far more. Decide the car first, then use the December deadline as a negotiating tool. Also read [how to verify car price hike news](/blog/how-to-read-car-price-hike-news-india/) and our [on-road price checklist](/blog/on-road-price-checklist-india/) before paying the booking amount.
+You pay the on-road price. That is the full price — car, road tax, insurance and registration.
 
-*Representative image. Prices and hike details are as announced by the manufacturers in December 2026; model-wise revised prices were awaited at the time of writing.*
+Road tax is a percentage of the car price. So when the car price goes up, the tax also goes up.
+
+Here is a simple example. Say the car price rises by ₹35,000. Road tax is 10% in your state. Then you pay about ₹38,500 extra in total, not ₹35,000.
+
+Taking a loan? This extra amount will add about ₹727 to your monthly EMI. That is for a 5-year loan at 9% interest.
+
+Check your own numbers with our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/).
+
+## Should you buy in December or wait?
+
+**Buy in December if:**
+
+- You have picked the car, variant and colour.
+- The dealer can bill the car in December. Get this in writing.
+- You are not losing a big December discount. Sometimes year-end offers save more than the price rise.
+
+**Wait if:**
+
+- You are still choosing between two cars.
+- Your variant has a long waiting time.
+- The dealer cannot tell you clearly which price you will pay.
+
+Important: booking in December does not always lock today's price. In most cases, you pay the price on the day the car is billed or delivered.
+
+So ask the dealer one clear question: "If my car is billed in January, which price will I pay?" Get the answer in writing.
+
+## Our verdict
+
+The price rise is real. Saving up to ₹38,500 is good money.
+
+But do not panic and buy in a hurry. You will drive this car for years. The right car matters more than a small saving.
+
+First pick the right car. Then use the December deadline to get a better deal.
+
+Also read [how to check price hike news](/blog/how-to-read-car-price-hike-news-india/) and our [on-road price checklist](/blog/on-road-price-checklist-india/) before you pay the booking amount.
+
+*Representative image. Price rise details are as announced by the companies in December 2026. Model-wise new prices were not out at the time of writing.*
