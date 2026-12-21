@@ -52,7 +52,7 @@ const older = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
   <h1>{post.data.title}</h1>
   <p class="lede">{post.data.description}</p>
   <div class="byline">
-    <img class="byline-avatar" src="/images/logo.png" alt="" width="40" height="40" loading="lazy" />
+    <img class="byline-avatar" src="/images/logo.png" alt="Car Bhaiya Editorial Team" width="40" height="40" loading="lazy" />
     <span>By <a href="/author/car-bhaiya-editorial-team/" rel="author">{post.data.author}</a></span>
     <span>Published <time datetime={post.data.pubDate.toISOString()}>{fmtDate(post.data.pubDate)}</time></span>
     {showUpdated && <span>Updated <time datetime={updated.toISOString()}>{fmtDate(updated)}</time></span>}

@@ -44,7 +44,7 @@ Road tax is a percentage of the car price. So when the car price goes up, the ta
 
 Here is a simple example. Say the car price rises by ₹35,000. Road tax is 10% in your state. Then you pay about ₹38,500 extra in total, not ₹35,000.
 
-Taking a loan? This extra amount will add about ₹727 to your monthly EMI. That is for a 5-year loan at 9% interest.
+Taking a loan? This extra amount will add about ₹799 to your monthly EMI. That is for a 5-year loan at 9% interest.
 
 Check your own numbers with our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/).
 
