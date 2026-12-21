@@ -54,3 +54,6 @@ Kendall ne kaha hai: aage se ek bhi galti nahi honi chahiye. Har post/page publi
 - Image alt image se match kare; model post mein asli car ki legal photo + credit.
 - Internal links, title/meta duplicate check, schema sahi type (News sirf news category).
 - Build pass + live page verify publish ke baad; galti mile to turant fix aur Kendall ko batao.
+
+## Every post must work on all surfaces (Kendall, 2026-12-21)
+Each of the 3 daily posts is built to work in three places together — Google Search, Google Discover and Google News/Top Stories — plus AI Overview structure. That means every post, whatever its slot, must have: (1) a fresh/timely angle checked against that day's Discover/News pattern, (2) one clear search intent with the direct answer near the top, clear headings and a table/FAQ where useful so Search and AI Overview can cite it, (3) an honest curiosity headline with a specific model/number/date, never clickbait, (4) a strong 1200x675 Discover-style image, (5) author/date transparency and NewsArticle schema via the site template, (6) original calculation/verdict and internal links. A pure evergreen guide with no fresh angle, or a pure news rewrite with no search answer, does not meet the standard — combine both in every post.
