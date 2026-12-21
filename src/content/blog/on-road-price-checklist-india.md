@@ -1,8 +1,8 @@
 ---
 title: "On-Road Price in India: Complete Checklist Before You Book a Car"
-description: "On-road price in India explained: ex-showroom, RTO, insurance, TCS and dealer charges, plus a checklist to compare dealer quotes without surprises."
+description: "On-road price is what you really pay for a car. See each charge in plain words, with a checklist to compare dealer quotes safely."
 pubDate: 2026-12-20
-updatedDate: 2026-12-20
+updatedDate: 2026-12-21
 category: Buying Guide
 tags: [on road price, ex-showroom price, rto, insurance, tcs, india]
 image: /images/on-road-price.jpg
@@ -12,45 +12,31 @@ draft: false
 featured: true
 ---
 
-The on-road price is the total amount you actually pay to take a new car home, and it is always higher than the ex-showroom price shown in advertisements. Never book on the ex-showroom figure alone; ask every dealer for a written, item-wise on-road price for your city and compare those totals.
+The on-road price is the full amount you pay to take a new car home. It is always higher than the price in ads. Never book on the ad price alone — ask every dealer for a written, item-wise on-road price for your city, and compare those totals.
 
-Registration, road tax and insurance add a large amount over the advertised price, and totals vary by state. Here is each component, an illustrative breakup, and a dealership checklist.
+## Ex-showroom vs on-road price
 
-## Ex-showroom price vs on-road price
+**Ex-showroom price** is the car itself at the shop, excluding registration, road tax and insurance. **On-road price** adds all that, plus TCS where it applies, FASTag (toll sticker), plates and agreed optional items.
 
-The **ex-showroom price** is the price of the car itself at the dealership, including taxes that apply at that stage. It does not include registration, road tax or insurance.
+So the same car costs different amounts in different cities. Compare the same variant (one version of the car), city and insurance cover.
 
-The **on-road price** adds everything needed to legally drive the car in your state: RTO registration and road tax, insurance, TCS where applicable, FASTag and number plate charges, and any optional items you agree to buy.
+## What is included?
 
-So the same car can cost different on-road amounts in different cities. Compare quotes for the same variant, city and insurance cover.
+**Ex-showroom:** base price for your exact variant and colour, in writing.
 
-## What is included in the on-road price?
+**RTO and road tax:** RTO registers vehicles; road tax is set by your state and varies by price and fuel. Usually the biggest extra — ask the exact amount.
 
-### Ex-showroom price
+**Insurance:** quotes differ by cover, insured value, period and add-ons like zero depreciation (no value cut for wear and tear, per policy terms). Cheaper may mean less cover. See our [car insurance guide](/blog/car-insurance-guide-india/).
 
-The base figure for your exact variant and colour. Confirm the variant in writing; a small variant change can alter price and features significantly.
+**TCS:** Tax Collected at Source, may apply on higher-priced cars under rules in force. Ask for a separate line and how it shows in tax records.
 
-### RTO registration and road tax
+**FASTag, plates, optional items:** small charges, shown clearly. Extended warranty, service packages, accessories and coatings are optional, though dealers may add them by default. Ask for a quote without them.
 
-Road tax is charged by the state, and rates vary by state, price and fuel type. This is usually the biggest addition, so ask for the exact amount.
+## Example breakup
 
-### Insurance
+Only an example, not any real car's price. Your state's charges will differ.
 
-Quotes differ by cover type, insured value, tenure and add-ons such as zero depreciation; a cheaper quote may include less cover. See our [car insurance guide](/blog/car-insurance-guide-india/) before accepting the dealer's policy.
-
-### TCS, where applicable
-
-Tax Collected at Source may apply on higher-priced cars under the rules in force at purchase. If it appears in your quote, ask for it as a separate line and how it will be reflected in your tax records.
-
-### FASTag, plates and optional items
-
-FASTag and high-security number plates are small charges, but they should appear clearly. Extended warranty, service packages, accessories and protection coatings are optional. Dealers sometimes add them by default; you can ask for a quote without them and decide separately.
-
-## Illustrative on-road price breakup
-
-This is an illustrative example only, not the price of any real car. Actual charges in your state will differ.
-
-| Component | Illustrative amount |
+| Item | Example amount |
 | --- | ---: |
 | Ex-showroom price | ₹11,00,000 |
 | RTO registration and road tax | ₹1,20,000 |
@@ -59,63 +45,47 @@ This is an illustrative example only, not the price of any real car. Actual char
 | FASTag and number plates | ₹1,000 |
 | **Total on-road price** | **₹12,77,000** |
 
-Here the on-road price is ₹1,77,000 above ex-showroom. Estimate your total with our [on-road price calculator](/tools/on-road-price-calculator/), then confirm the breakup in writing.
+Check the maths: 1% of ₹11,00,000 is ₹11,000, and all lines add to ₹12,77,000 — that is ₹1,77,000 above ex-showroom. Estimate yours with our [on-road price calculator](/tools/on-road-price-calculator/), then confirm in writing.
 
-## Why two dealer quotes can differ
+## Why two dealer quotes differ
 
-Two dealers may quote different totals for the same car because of different insurance cover, accessories bundled into one quote, an extended warranty included in one and not the other, different discounts, or vague handling charges.
+Insurance, accessories, warranty, discounts and handling charges can differ. Ask both dealers for the same format — every charge, optional items, discount, final amount — and compare line by line. A discount on unwanted accessories is worth less than a smaller one on the final amount.
 
-The quotes are simply not comparable yet. Ask both dealers for the same format: ex-showroom, RTO, insurance details, TCS, other charges, optional items, discount and final payable amount. Compare line by line, then the final total. A discount on unwanted accessories is worth less than a smaller discount on the final amount.
+## Questions to ask before booking
 
-## Checklist: questions to ask before you book
+- Is this the final on-road price for my city and state?
+- Can I get the full breakup in writing, line by line?
+- Which exact variant, colour and model year is this for?
+- What insurance is included, for how long, with which add-ons?
+- Can I buy insurance myself if I find a better quote?
+- Are accessories or extended warranty included, and optional?
+- Are there handling charges? What for?
+- Booking amount, and is it refundable on what terms?
+- Expected delivery time; can price change if delayed?
+- Final amount payable after all discounts?
 
-- Is this the final on-road price for registration in my city and state?
-- Can I get the complete breakup in writing, line by line?
-- Which exact variant, colour and model year is this quote for?
-- What insurance cover is included, for how long, with which add-ons?
-- Can I buy insurance separately if I find a better quote?
-- Are accessories, extended warranty or service packages included, and are they optional?
-- Are there handling or incidental charges? What are they for?
-- How much is the booking amount, and is it refundable, under what conditions?
-- What is the expected delivery time, and can the price change if it is delayed?
-- What is the final amount payable, after all discounts, before delivery?
-
-If this is your first car, read our [first car buying guide](/blog/first-car-buying-guide-india/) first, so your budget includes running costs and not just the purchase price.
+First car? Read our [first car buying guide](/blog/first-car-buying-guide-india/) so your budget covers running costs too.
 
 ## Plan the loan on the on-road price
 
-Your loan amount is the on-road price minus your down payment, not the advertised price. Budgeting on ex-showroom often means borrowing more or stretching tenure.
+Loan = on-road price minus down payment (your upfront money). Planning on ex-showroom means borrowing more or stretching the period, raising interest. Work out EMI (fixed monthly bank payment) with our [EMI calculator](/tools/emi-calculator/) and [car loan guide](/blog/car-loan-emi-down-payment-guide-india/). Petrol vs electric? See our [running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) and [calculator](/tools/petrol-vs-ev-calculator/).
 
-Work out the EMI before booking with our [EMI calculator](/tools/emi-calculator/), and read our [car loan EMI and down payment guide](/blog/car-loan-emi-down-payment-guide-india/) to see how tenure affects total interest. Comparing petrol with electric? Also check running costs in our [petrol vs electric car guide](/blog/petrol-vs-electric-car-india-running-cost/) and the [petrol vs EV calculator](/tools/petrol-vs-ev-calculator/).
+## Slow down, or proceed?
 
-## Who should slow down, and who can proceed
+**Slow down** if a dealer will not give a written breakup, optional items are hidden in the total, insurance is unexplained, or you are pushed to book today for a discount not in writing. Get a second quote.
 
-**Slow down and recheck if** a dealer will not give a written breakup, optional items are mixed into the total without labels, insurance cover is not explained, or you are pressed to book today for a discount not shown in writing. Get a second quote.
+**Proceed** if every line is clear, extras are your choice, booking and refund terms are clear, and the final amount plus EMI fit your budget. Considering used? Compare with our [used car buying checklist](/blog/used-car-buying-checklist-india/).
 
-**Proceed with confidence if** you have an item-wise quote, understand every line, optional items are your choice, booking and refund terms are clear, and the final amount fits your budget including the EMI. Also considering a used car? Compare total cost using our [used car buying checklist](/blog/used-car-buying-checklist-india/).
+## Common questions
 
-## Frequently asked questions
+### Why higher than ads? Does state matter?
 
-### Why is the on-road price higher than advertised prices?
+Ads show ex-showroom; registration, tax and insurance are added. Yes, states set those charges, so totals differ by state.
 
-Advertisements usually show the ex-showroom price. Registration, road tax, insurance and other charges are added to reach the on-road price, which is what you actually pay.
+### Refuse extras? Dealer insurance?
 
-### Does the on-road price change from state to state?
-
-Yes. Road tax and registration charges are set by states, so the same car can cost different on-road amounts in different states at the same ex-showroom price.
-
-### Can I refuse accessories or extended warranty in the quote?
-
-Optional items are your choice. Ask the dealer to remove anything you do not want and issue a revised written quote before you pay the booking amount.
-
-### Should I buy insurance from the dealer?
-
-Compare first. Dealer insurance is convenient, but check the cover, add-ons and premium against outside quotes for the same cover.
-
-### What should I compare between two dealers?
-
-The final payable on-road amount for the same variant with the same insurance cover, plus each line of the breakup so optional items do not hide the real difference.
+Yes, extras are your choice — get a fresh written quote without them. Compare dealer insurance with outside quotes for the same cover.
 
 ## Verdict
 
-The ex-showroom price is only the starting point. Your real budget is the on-road price: ex-showroom plus RTO charges, insurance, TCS where applicable, and only the optional items you genuinely want. Get quotes in writing, compare line by line, check the EMI on the final total, and book only when no charge is unexplained.
+Ex-showroom is only the starting point. Your real budget is on-road: car price plus RTO, insurance, TCS where it applies, and only extras you truly want. Get quotes in writing, compare line by line, check EMI on the final total, and book only when no charge is unexplained.
