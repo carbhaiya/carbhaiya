@@ -1,3 +1,4 @@
 # Car Bhaiya posting log
 
 - 2026-12-21: Published "Car Prices Rise From January 2027: Maruti, Hyundai, Tata Hikes Up to ₹35,000" (/blog/car-price-hike-january-2027-india/) at Kendall's request in the morning. This is the morning (news) slot post for 2026-12-21. Kendall switched to 3 posts/day on 2026-12-21: the afternoon Search-guide slot and evening buyer-post slot still publish today; the morning cron must not duplicate this slot.
+- 2026-12-21 afternoon: Published "Mahindra Beacon Launch Date, Expected Price, Specs" (https://carbhaiya.in/blog/mahindra-beacon-launch-date-expected-price-specs-india/) — Format A model post, Discover-first (name revealed 18 Dec, unveil 11 Jan 2027 Udaipur confirmed by Mahindra official release; expected ₹25–32 lakh, EMI ₹41,517). Representative banner image (no official full photos yet, labelled). Hub price synced to ₹25–32 lakh. Live verified, RSS/sitemap/news-sitemap checked, IndexNow pinged.
