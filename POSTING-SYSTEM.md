@@ -76,3 +76,23 @@ Kendall ne apne Discover feed ke screenshots bheje. Car posts ka chalta pattern:
 - **Title formula 2 (brand launches):** "Upcoming [Brand] launches and debuts in [Year]" — jaise Autocar ke Hyundai/MG 2027 wale.
 - Matlab: upcoming launch topics Discover mein sabse zyada chalte hain. Har hafte kam se kam 3-4 posts upcoming launch pattern par rakho (alag-alag brand/model, duplicate nahi), image upar wale style mein, title in formulas ke aas-paas lekin apne shabdon mein, andar buyer jawab (expected price range, kiske liye, wait karein ya abhi lein) aur table/FAQ lazmi — sirf khabar nahi.
 - Dhyan: dusri site ki image/title copy nahi. Specific car = manufacturer official press photo edit karke credit ke saath (purana rule). Expected price/date hamesha "expected" label ke saath, source check karke.
+
+## Discover post FORMAT — MotorOctane + Autocar analysis (21 Dec 2026, Kendall)
+Kendall ka rule: yahi format use karo, aur content badi websites se PEHLE dalo (subah jaldi slot, taaki fresh window pehle mile).
+
+### Format A — Model post (MotorOctane style)
+Title: "[Brand Model] Launch Date, Expected Price, Specs"
+Upar box: Approx on-road price | Expected launch | Body style | Fuel | Seats | EMI from Rs X/month (20% down, 5 years, 9%)
+Phir: Expected launch timeline (bullet dates) → Exterior → Interior → Specifications table → Performance (engine wise power/torque/gearbox/mileage) → Dimensions → Verdict (worth waiting for / buy now, likely good, watch out) → Rivals (naam + price range + 2 line) → FAQ (launch kab, price kya, fuel options, wait ya buy, rivals) → updated date + expected disclaimer.
+Hamara farq: aasan English, EMI/on-road asal hisaab, calculator links, official press photo credit.
+
+### Format B — Brand/segment series (Autocar style)
+Title: "Upcoming [Brand] launches and debuts in [Year]" ya "Upcoming [segment] launches in [Year]"
+Intro 3-4 line: pichhle saal kya hua, is saal kitni nayi cars/updates.
+Har car: ## Model naam → ### Est. price: Rs X-Y lakh; Launch: Q_/Month Year; Engine/Battery: ... → image (representation note) → 4-6 line detail (platform, design, features, engine, rivals).
+Hamara farq: har car ke baad ek line "kiske liye / wait karein ya nahi", aasan English, expected label.
+
+### Timing rule
+- Subah ki post badi websites ke din ke cycle se pehle: subah jaldi publish, taaki Discover ka 48-72h fresh window aur din bhar ka feed pehle mile.
+- Saal ke end / mahine ki shuruaat par "next year / next month launches" series pehle se taiyaar rakho (Autocar December mein 2027 series chalata hai).
+- Launch/price news aate hi usi din post, agle din nahi.
