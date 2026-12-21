@@ -108,3 +108,8 @@ Trend signals jo har post se pehle check honge:
 - Rival ki post aayi matlab topic garam hai — wahi topic apne format mein usi din, lekin copy nahi; agla angle pehle pakdo
 Timing: subah 7:30 pehli post (badi sites se pehle), dopahar/shaam fresh update. Jo topic trend pakadne wala hai uski post pehle se likhi rakho, khabar aate hi update karke aage karo.
 Sach: trend pakadna andaz hai, guarantee nahi. Isiliye har post Search + News mein bhi kaam kare, taaki Discover na bhi aaye to post bekaar na jaye.
+
+## X account (21 Dec 2026)
+- @carbhaiya (https://x.com/carbhaiya) — Kendall ke purane account ko rebrand kiya, unki haan se. Bio/website/location set.
+- Roz ki teeno posts website par live hote hi X par share karo: title + ek line hook + post link + image. Hashtags 2-3 relevant (#UpcomingCars #CarNewsIndia type), spam nahi, ek hi post baar-baar nahi.
+- X post fail ho to website post mat roko, log mein note karo aur Kendall ko report mein batao.
