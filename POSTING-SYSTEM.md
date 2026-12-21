@@ -96,3 +96,15 @@ Hamara farq: har car ke baad ek line "kiske liye / wait karein ya nahi", aasan E
 - Subah ki post badi websites ke din ke cycle se pehle: subah jaldi publish, taaki Discover ka 48-72h fresh window aur din bhar ka feed pehle mile.
 - Saal ke end / mahine ki shuruaat par "next year / next month launches" series pehle se taiyaar rakho (Autocar December mein 2027 series chalata hai).
 - Launch/price news aate hi usi din post, agle din nahi.
+
+## Trend se pehle dalo (Kendall, 21 Dec 2026)
+Rule: content sabse pehle dalo, ye dekh kar ki ye trend karega hi. Matlab khabar ke baad nahi, khabar se pehle taiyaar.
+Trend signals jo har post se pehle check honge:
+- Launch calendar: agle 30-90 din ki expected launches (brand series aur model post pehle se)
+- Price hike pattern: December mein January hike, mahine ki shuruaat par price/variant change
+- Spied testing / trademark filing / official teaser — model trend hone se pehle page taiyaar
+- Search badhti query: Search Console impressions + Google Trends par car model/segment ki badhat
+- Season: saal ke end par "next year launches", budget season par price/EV policy, tyohar par discount/EMI
+- Rival ki post aayi matlab topic garam hai — wahi topic apne format mein usi din, lekin copy nahi; agla angle pehle pakdo
+Timing: subah 7:30 pehli post (badi sites se pehle), dopahar/shaam fresh update. Jo topic trend pakadne wala hai uski post pehle se likhi rakho, khabar aate hi update karke aage karo.
+Sach: trend pakadna andaz hai, guarantee nahi. Isiliye har post Search + News mein bhi kaam kare, taaki Discover na bhi aaye to post bekaar na jaye.
