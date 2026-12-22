@@ -158,3 +158,40 @@ Seekh: title mein model + pakki date/price/power number; image saaf badi car, ak
 - Post wahi dalo jo abhi chal raha ho aur jo kisi ne nahi dala ho. Publish se pehle check karo: badi sites (Autocar/MotorOctane/RushLane/carandbike/CarToq) ne ye topic aaj dala hai kya?
 - Agar sabne dal diya hai to wahi khabar mat dohrao — ya to bilkul naya angle lo jo kisi ne nahi diya (EMI/on-road hisaab, wait-vs-buy, variant salah), ya topic badal kar woh uthao jo abhi kisi ne nahi dala (Trends rising + launch calendar + spied/teaser se).
 - Raat ki taiyaari mein kal ke 3 topic isi hisaab se tay karo taaki subah 7:30 par hum sabse pehle hon.
+
+## Sabse fast rehne ka system (22 Dec 2026)
+Kendall: "apni puri knowledge laga kar dekho aur kya kar sakte hain jis se ham sab se fast aur tej rahen." Tez matlab sirf jaldi post nahi — taiyaar post, sahi topic, aur purani post ko bhi upar dhakelna.
+
+### Raat ki taiyaari checklist (shaam ki post ke baad, 15-20 minute)
+- [ ] Kal ke 3 topic tay: subah (fresh launch/news), dopahar (guide/comparison/fresh keyword), shaam (price/variant/EV/EMI)
+- [ ] Har topic par check: badi sites ne ye dala hai kya? Dala hai to naya angle tay, nahi dala to hum pehle
+- [ ] Subah ki post ka title (model + pakka number + buyer fayda), Highlights box ke 3 bullet aur EMI/on-road hisaab pehle se calculate
+- [ ] Image plan tay: kaun si asli car ki official press photo / banner style, alt text socha hua
+- [ ] Facts ke source link note kiye (official release/price list) taaki subah sirf verify karna pade
+- [ ] Purani guide post tay jo kal ki nayi post se link hogi (position 8-20 wali pehle)
+
+### Subah 7:30 publish checklist — 15 minute mein live
+1. (2 min) Raat wala topic fresh check: raat bhar badi khabar aayi to topic badlo, nahi to wahi rakho
+2. (5 min) Post likho taiyaar title/Highlights/hisaab se — sochna nahi, bharna hai
+3. (3 min) Image 1200x675 + WebP variants + alt text, khud dekh kar verify
+4. (2 min) Number/date/EMI dobara check, internal links (calculator + purani guide + hub)
+5. (3 min) Build, push, live verify (post 200 + homepage Top Story), IndexNow ping, POSTING-LOG entry, X share
+CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se.
+
+### Teen signal milana — Trends + Discover + launch calendar
+- **Launch calendar (30-90 din):** kaun si car kab aane wali hai — topic pehle se taiyaar rakho
+- **Google Trends (India, 24h/7d):** kis car/brand ki search badh rahi hai, rising queries kya hain
+- **Discover pattern (Kendall screenshots + badi sites ki aaj ki posts):** kaun sa format/title/image chal raha hai
+- Teeno mein jo topic common ho wahi sabse garam — wahi pehle. Sirf ek signal ho to angle mazboot karo (EMI/verdict) ya topic badlo.
+- Hafte mein 3-4 fresh-keyword posts (Trends rising, kam competition), baaki Discover/news format.
+
+### Purani post upar dhakelna (hafte mein ek din)
+- Search Console mein position 8-20 par impression laane wali post chuno — ye pehle page ke sabse paas hai
+- Usmein Highlights box, logon ke asal sawal wale FAQ, taaza example/number aur nayi posts ke internal links jodo; updatedDate tabhi badlo jab asal update ho
+- 22 Dec 2026 ko aise hi 4 guide posts update hui (automatic-vs-manual ~9, used-car checklist ~11, price-hike guide ~9.3, petrol-vs-electric ~5.5 position par thi)
+- Title/meta tabhi badlo jab CTR kamzor ho; slug kabhi mat badlo
+
+### Har nayi post se purani guide ko link
+- Har nayi launch/news post mein kam se kam ek purani guide post ka link (EMI, on-road, automatic vs manual, petrol vs EV, used car) aur ek calculator link
+- Isse nayi post ki taakat purani guide ko milti hai aur guide Search mein upar jaati hai; reader ko agla kadam bhi milta hai
+- Link ka shabd natural rakho (jaise "EMI Calculator", "used car buying checklist"), keyword bharna nahi

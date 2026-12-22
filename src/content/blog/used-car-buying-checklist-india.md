@@ -1,8 +1,8 @@
 ---
 title: "Used Car Buying Checklist in India: Inspection, Papers and Price"
-description: "Buying a used car in India? Check the car's condition, service history, RC papers and fair price with this checklist before you pay any advance."
+description: "Used car buying checklist for India: inspect the car, verify RC and loan papers, check service history and judge a fair price — before you pay any advance."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 category: Buying Guide
 tags: [used car, second hand car, checklist, rc transfer, india]
 image: /images/used-car-checklist.jpg
@@ -13,6 +13,12 @@ featured: false
 ---
 
 Buy a used car with three checks, in order: inspect the car, verify the papers, then negotiate price. Most bad purchases reverse this — price first, advance paid, problems found later.
+
+**Highlights**
+
+- Three checks, in this order: **inspect the car, verify the papers, then negotiate price.** Never pay an advance before all three.
+- A mechanic's inspection fee is small next to one hidden repair — tyres, battery, clutch or AC work can add tens of thousands.
+- Example: a ₹4.5 lakh used car with 20% down payment means a ₹3.6 lakh loan; over 5 years at an example 11% rate, EMI is about **₹7,827 a month**. Used-car loan rates are usually higher than new-car rates — check yours in our [EMI Calculator](/tools/emi-calculator/).
 
 ## Inspection matters more than asking price
 
@@ -91,6 +97,20 @@ Age alone does not decide: a well-kept older car with records can beat a newer a
 ### Insurance expired? RC transfer timing?
 
 Count a fresh policy in your offer; arrange cover before driving at all. Transfer RC as soon as possible after purchase; confirm timeline, forms and fees with your RTO.
+
+### What is the used car buying checklist in short?
+
+Inspect in daylight with a mechanic, cold-start the engine, drive 15–20 minutes, match service history with the odometer, verify original RC, insurance, PUC and loan clearance, confirm the seller is the RC owner, compare prices of similar cars, and pay by traceable transfer with a written receipt.
+
+### How do I check a used car's history in India?
+
+Ask for service records and match dates and kilometres with the odometer. Check the RC for owner details and any bank loan (hypothecation), confirm insurance and PUC validity, and ask directly about accidents and major parts replaced. Vague answers are a warning sign.
+
+### What documents are needed to buy a used car?
+
+Generally the original RC, valid insurance, PUC certificate, seller ID matching the RC owner, and signed transfer forms with buyer ID and address proof. Exact forms, fees and timeline vary by state — confirm with your local RTO before paying.
+
+New car prices are rising from January 2027 (see our [price hike news](/blog/car-price-hike-january-2027-india/)), which can push used prices up too — but do not rush. If you are open to a new car instead, compare the [Upcoming Cars hub](/upcoming-cars/) and our [first car buying guide](/blog/first-car-buying-guide-india/) before deciding.
 
 ## Verdict
 

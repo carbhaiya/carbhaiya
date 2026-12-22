@@ -1,8 +1,8 @@
 ---
 title: "Petrol vs Electric Car in India: Monthly Running Cost Compared"
-description: "Petrol or electric car — which costs less to run in India? See monthly cost examples, break-even time, and who should buy which car."
+description: "Petrol vs electric car running cost in India: about ₹6.25 per km for petrol vs ₹1.33 per km for home-charged EV in our example. Monthly cost, saving and break-even compared."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 category: Electric Cars
 tags: [electric car, petrol vs ev, running cost, india, ev charging]
 image: /images/petrol-vs-ev.jpg
@@ -13,6 +13,12 @@ featured: true
 ---
 
 If you drive 1,000 to 1,500 km a month and can charge at home, an electric car costs much less to run than a petrol car. Drive very little, or cannot charge where you park? Then petrol is easier.
+
+**Highlights**
+
+- In our example, petrol costs about **₹6.25 per km** and a home-charged electric car about **₹1.33 per km**.
+- At 1,200 km a month, that is **₹7,500 vs ₹1,600** — a saving of about **₹5,900 a month**, or ₹70,800 a year.
+- The saving only repays a higher EV price if you drive enough and can charge at home. Run your numbers in our [Petrol vs EV Calculator](/tools/petrol-vs-ev-calculator/).
 
 
 ## How to calculate running cost
@@ -96,6 +102,20 @@ In our 1,200 km example: about ₹5,900 with home charging, ₹3,900 with public
 ### Should I buy electric only for the saving?
 
 No. Range, charging access, price and service must fit your life too. A cheap-to-run car that fights your routine will trouble you weekly. If your electricity rate is above ₹8, use your bill's real rate and calculate — do not assume.
+
+### Which is cheaper to run, a petrol or an electric car in India?
+
+Per kilometre, the electric car — especially with home charging (about ₹1.33/km vs ₹6.25/km for petrol in our example). Total cost also includes buying price, insurance and resale, so a very low-running buyer may still spend less overall with petrol.
+
+### Is an electric car good for 1,000 km a month?
+
+Yes, if you can charge at home. At 1,000 km a month the example saving is roughly ₹4,900 a month against petrol, which repays a ₹2 lakh higher price in about 41 months. Without home charging, the saving shrinks a lot.
+
+### What is the running cost per km of an EV vs petrol car?
+
+Divide fuel price by mileage: petrol at ₹100/litre and 16 km/litre is about ₹6.25/km. Electricity at ₹8/unit and 6 km/unit is about ₹1.33/km. Your real figures depend on your car's mileage, your electricity rate and where you charge.
+
+New electric options are coming in 2027 — see the [Mahindra Beacon](/blog/mahindra-beacon-launch-date-expected-price-specs-india/), [new Tata cars coming in 2027](/blog/upcoming-tata-cars-2027-launch-dates-expected-prices-india/) and the full [Upcoming Cars hub](/upcoming-cars/) with expected prices and EMI.
 
 ## Verdict
 

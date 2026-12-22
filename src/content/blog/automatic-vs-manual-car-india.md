@@ -1,8 +1,8 @@
 ---
 title: "Automatic vs Manual Car in India: Mileage, Cost and City Driving"
-description: "Automatic or manual car — which is better for you in India? We compare price, mileage, city driving, service cost and resale in easy words."
+description: "Does an automatic car give less mileage? Automatic vs manual in India compared on price, mileage, maintenance cost and city driving — and which one you should buy."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 category: Car Tips
 tags: [automatic car, manual car, gearbox, car buying guide, india]
 image: /images/automatic-vs-manual.jpg
@@ -13,6 +13,12 @@ featured: false
 ---
 
 Heavy city traffic daily? Buy an automatic — it is much easier to drive. Tight budget? Buy a manual — it costs less. There is no one winner; it depends on where you drive and what you can spend.
+
+**Highlights**
+
+- Daily city traffic? Buy an automatic. Tight budget or mostly highway? Buy a manual.
+- New automatics give mileage very close to the manual version. Old automatics used clearly more fuel.
+- Example: if the automatic variant costs ₹60,000 more on-road and you finance 80% of that over 5 years at 9%, EMI rises by about **₹996 a month**. Check your exact gap in our [EMI Calculator](/tools/emi-calculator/).
 
 ## What is the basic difference?
 
@@ -99,6 +105,20 @@ An automatic is easier. But on a tight budget, a manual may allow more safety fe
 ### Can I switch from manual to automatic easily?
 
 Yes, in a few drives. Use only your right foot for both pedals.
+
+### Which car gives best mileage, automatic or manual?
+
+Usually the manual version of the same car, but the gap is now small in many new models. Compare the official mileage of the exact variants you are choosing between — gearbox type (AMT, CVT, torque converter, DCT) matters more than the automatic label alone.
+
+### Automatic vs manual maintenance cost — which is higher?
+
+A manual mainly wears its clutch, which is a known, one-time cost. Some automatics need special gearbox oil and costlier repairs if something fails. Ask the dealer for service intervals and gearbox warranty before booking, and compare both in writing.
+
+### Is an AMT car a good automatic for city use?
+
+AMT is the cheapest automatic type and works well in slow city traffic, but gear changes can feel jerky. If your budget allows, test-drive a CVT or torque converter version too before deciding.
+
+Buying in 2027? Check gearbox options on upcoming models in our [Upcoming Cars hub](/upcoming-cars/) — for example the [Mahindra Vision S](/blog/mahindra-vision-s-launch-date-expected-price-specs-india/) — and remember January 2027 price hikes are coming, covered in our [car price hike news](/blog/car-price-hike-january-2027-india/).
 
 ## Verdict
 

@@ -1,8 +1,8 @@
 ---
 title: "Car Price Hike News in India: How to Check What Actually Changed"
-description: "Saw car price hike news? Check which variant changed, from which date, and whether your booking price is safe. Here is how."
+description: "Car price hike news explained: January 2027 hikes, which variant changed, from which date, on-road and EMI impact, and whether your booking price is safe."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-22
 category: Car News
 tags: [car price hike, car news, ex-showroom price, on-road price, india]
 image: /images/car-price-news.jpg
@@ -13,6 +13,12 @@ featured: false
 ---
 
 You saw a headline that car prices have gone up. Do not panic, and do not rush to book. First check three things: which models and variants changed, from what date, and whether your booking terms protect your old price.
+
+**Highlights**
+
+- Maruti, Hyundai and Tata have announced January 2027 price hikes of up to **₹35,000** — details in our [January 2027 price hike post](/blog/car-price-hike-january-2027-india/).
+- A ₹35,000 ex-showroom hike means roughly **₹38,500 more on-road** once road tax and insurance rise with it. Financing that extra amount over 5 years at 9% adds about **₹799 a month** in EMI.
+- Your variant may rise less, or not at all. Check the exact variant price and your booking terms before rushing.
 
 A variant is one version of the same car. Many headlines sound bigger than your car's real change. Written booking terms finally matter.
 
@@ -98,6 +104,20 @@ Road tax and insurance are linked to car price, so they rise slightly too. Compa
 ### Where confirm it? Worth rushing?
 
 Official website/announcement plus a dated written dealer quote. Rush only if price is locked in writing.
+
+### Which car prices are increasing in January 2027?
+
+Tata has announced hikes of up to ₹35,000 across its range, while Maruti and Hyundai have announced hikes of up to ₹30,000. Model-wise lists decide your exact change — see our [January 2027 price hike post](/blog/car-price-hike-january-2027-india/) and confirm your variant with a written dealer quote.
+
+### Is December the best time to buy a car before a price hike?
+
+Only if your booking terms lock the old price in writing and you have already chosen the car. If the delivery-time price applies, booking early saves nothing. Also compare December discounts — a bigger discount can cancel out a January hike.
+
+### How much will the on-road price rise if ex-showroom rises by ₹35,000?
+
+Roughly ₹38,500 in a typical state, because road tax and insurance are linked to the car's price and rise slightly too. Your exact figure depends on your state and insurance — compare full written on-road quotes, not headlines.
+
+Planning a 2027 launch instead of buying now? Our [Upcoming Cars hub](/upcoming-cars/) lists expected prices and EMI for January–March 2027 launches, including the [Mahindra Vision S](/blog/mahindra-vision-s-launch-date-expected-price-specs-india/) and [new Tata cars coming in 2027](/blog/upcoming-tata-cars-2027-launch-dates-expected-prices-india/).
 
 ## Verdict
 
