@@ -28,10 +28,10 @@ You can block or delete cookies in your browser settings at any time. Some featu
 
 ## Analytics
 
-We use Google Analytics to count visitors and see which guides readers find useful. It works with Google Consent Mode, which means:
+We use Google Analytics to count visitors and see which guides readers find useful. For this counting, Google Analytics places a cookie on your device when you visit. It measures traffic in aggregate, such as pages visited, approximate city-level location, and device type. We do not use it to identify you personally.
 
-- **If you do not accept cookies** (or you press Reject), no Analytics cookie is placed on your device and no personal data is collected. Only a cookieless counting signal is sent, so we can still see roughly how many people visited.
-- **If you accept cookies** in our banner, Google Analytics places its cookie and measures traffic in aggregate, such as pages visited, approximate city-level location, and device type.
+- **If you press Reject** in our cookie banner, the Google Analytics cookie is turned off and your visit is not counted in Analytics.
+- **Advertising cookies are different:** they are used only if you press **Accept** in our banner (and only when advertising is enabled on this site). Without your Accept, no advertising cookie is placed.
 
 You can change your choice any time with the "Cookie Settings" link in the footer, and you can also opt out using the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 

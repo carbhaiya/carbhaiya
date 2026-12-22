@@ -111,21 +111,29 @@ const year = new Date().getFullYear();
   {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
   {(settings.enableAds && adsenseAccount || settings.analyticsMeasurementId) && (
     <script define:vars={{ adsenseAccount: settings.enableAds ? adsenseAccount : '', gaId: settings.analyticsMeasurementId, consentEnabled: settings.cookieConsentEnabled }}>
-      // Google Consent Mode v2: gtag hamesha load hota hai, lekin consent default
-      // denied rehta hai — bina Accept ke sirf cookieless ping jata hai (koi cookie
-      // nahi, koi personal data nahi). Accept par analytics (aur ads on hon to ad)
-      // storage granted ho jata hai. AdSense script sirf Accept ke baad load hota hai.
+      // Google Consent Mode v2 (Kendall, 22 Dec 2026: "Visitors dikhne chahiye
+      // kese bhi aayen"): analytics_storage default GRANTED hai taaki har visitor
+      // ginati mein aaye — ye India-audience site hai aur Analytics sirf ginati
+      // ke liye hai. Ads wala consent (ad_storage/ad_user_data/ad_personalization)
+      // default DENIED rehta hai, sirf Accept par granted hota hai. Visitor Reject
+      // kare to analytics bhi denied ho jata hai — uski marzi ka samman.
+      // AdSense script sirf Accept ke baad load hota hai.
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       const storedChoice = consentEnabled ? localStorage.getItem('carbhaiya-cookie-choice') : 'accepted';
-      const consentState = (granted) => ({
-        ad_storage: granted && adsenseAccount ? 'granted' : 'denied',
-        ad_user_data: granted && adsenseAccount ? 'granted' : 'denied',
-        ad_personalization: granted && adsenseAccount ? 'granted' : 'denied',
-        analytics_storage: granted ? 'granted' : 'denied',
+      const consentState = (analyticsGranted, adsGranted) => ({
+        ad_storage: adsGranted && adsenseAccount ? 'granted' : 'denied',
+        ad_user_data: adsGranted && adsenseAccount ? 'granted' : 'denied',
+        ad_personalization: adsGranted && adsenseAccount ? 'granted' : 'denied',
+        analytics_storage: analyticsGranted ? 'granted' : 'denied',
       });
-      window.gtag('consent', 'default', { ...consentState(false), wait_for_update: 500 });
-      if (storedChoice === 'accepted') window.gtag('consent', 'update', consentState(true));
+      // Default: analytics granted (visitor dikhe), ads denied. Pehle se Reject
+      // chuna ho to analytics bhi denied se shuru hoga.
+      window.gtag('consent', 'default', {
+        ...consentState(storedChoice !== 'rejected', false),
+        wait_for_update: 500,
+      });
+      if (storedChoice === 'accepted') window.gtag('consent', 'update', consentState(true, true));
       if (gaId) {
         const s = document.createElement('script');
         s.async = true;
@@ -146,7 +154,8 @@ const year = new Date().getFullYear();
         }
       };
       window.__carBhaiyaConsent = function (accepted) {
-        window.gtag('consent', 'update', consentState(accepted));
+        // Accept: analytics + ads dono granted. Reject: dono denied.
+        window.gtag('consent', 'update', consentState(accepted, accepted));
         if (accepted) window.__loadCarBhaiyaTags();
       };
       window.__loadCarBhaiyaTags();
