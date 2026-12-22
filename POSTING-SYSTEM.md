@@ -151,8 +151,8 @@ Seekh: title mein model + pakki date/price/power number; image saaf badi car, ak
 ## Fresh keyword rule (Kendall, 22 Dec 2026)
 - Kuch posts bilkul naye/fresh search keyword par dalo jo Trends se nikle: rising related queries, naye model + "launch date/price/emi/on road price" jaise combination jo badi sites ne abhi target nahi kiye.
 - Tareeka: Trends mein garam car/brand dekho, uski rising queries uthao, phir Search mein check karo ki us keyword par badi sites ke kitne page hain — kam competition + badhti search = hamara mauka.
-- Har hafte kam se kam 3-4 posts aise fresh keyword par, baaki Discover/news format par. Keyword title + pehle paragraph + ek heading + FAQ mein natural tareeke se aaye, bharna nahi.
-- Search Console mein jo query position 8-20 par impression la rahi ho, usi keyword par post ko update/expand karo — ye sabse tez click laane wala kaam hai.
+- Roz ki 3 posts mein kam se kam 1 post aise fresh keyword par (Kendall, 22 Dec 2026 — purana "hafte mein 3-4" niyam radd), baaki Discover/news format par. Keyword title + pehle paragraph + ek heading + FAQ mein natural tareeke se aaye, bharna nahi.
+- Search Console mein jo query position 5-30 par impression la rahi ho, usi keyword par post ko update/expand karo aur related keyword bhi jodo — ye sabse tez click laane wala kaam hai.
 
 ## Sabse pehle wala rule (Kendall, 22 Dec 2026)
 - Post wahi dalo jo abhi chal raha ho aur jo kisi ne nahi dala ho. Publish se pehle check karo: badi sites (Autocar/MotorOctane/RushLane/carandbike/CarToq) ne ye topic aaj dala hai kya?
@@ -183,7 +183,7 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - **Google Trends (India, 24h/7d):** kis car/brand ki search badh rahi hai, rising queries kya hain
 - **Discover pattern (Kendall screenshots + badi sites ki aaj ki posts):** kaun sa format/title/image chal raha hai
 - Teeno mein jo topic common ho wahi sabse garam — wahi pehle. Sirf ek signal ho to angle mazboot karo (EMI/verdict) ya topic badlo.
-- Hafte mein 3-4 fresh-keyword posts (Trends rising, kam competition), baaki Discover/news format.
+- Roz kam se kam 1 fresh-keyword post (Trends rising, kam competition; aam taur par dopahar/shaam slot, subah fresh news pehle), baaki Discover/news format.
 
 ### Purani post upar dhakelna (hafte mein ek din)
 - Search Console mein position 8-20 par impression laane wali post chuno — ye pehle page ke sabse paas hai
@@ -212,9 +212,9 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - Tracker mein sirf wahi hike rakho jo company ne announce kiya ho ya 2+ source se verify ho; "up to" ko maximum saaf likho, model-wise list na ho to ye bhi likho. Invent kabhi nahi.
 - Price/EMI wali post mein tracker ka internal link do.
 
-## KEYWORDS.md (22 Dec 2026)
-- Raat ki taiyaari mein kal ke topic KEYWORDS.md ki fresh keyword list se chuno (top 5 pehle), Trends se fresh-check karke.
-- Jo keyword istemal ho jaye use KEYWORDS.md mein ✅ + date + post link se mark karo, taaki duplicate na ho. Har hafte list taaza karo.
+## KEYWORDS.md — purani list, topic yahan se MAT chuno (Kendall, 22 Dec 2026)
+- Kendall ne saaf kaha: "Es list se nahi chunnna." KEYWORDS.md ki pehle se bani list se topic/keyword kabhi mat chuno — ye section purane niyam ko radd karta hai.
+- Har post ke samay usi waqt fresh check karke topic chuno (neeche "Topic chunne ka tareeka" dekho). KEYWORDS.md sirf duplicate-check ke liye reference hai: jo keyword istemal ho jaye use wahan ✅ + date + post link se mark kar sakte ho, lekin chunav hamesha taaza Trends/Discover/launch-calendar check se hoga.
 
 ## Topic chunne ka tareeka (Kendall, 22 Dec 2026)
 - Pehle se bani keyword/topic list se topic MAT chuno. Har post ke samay usi waqt fresh check karo: Google Trends India (24 ghante/7 din rising), Discover/News pattern, launch calendar — jo bilkul abhi chal raha ho, Google ko pasand aaye (fresh, asal buyer sawal, pakka number) aur jo badi sites ne abhi nahi dala, wahi sabse tez dalo.
