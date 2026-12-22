@@ -117,3 +117,18 @@ Sach: trend pakadna andaz hai, guarantee nahi. Isiliye har post Search + News me
 ## Top Story rule (21 Dec 2026, Kendall)
 - Homepage ki Top Story hamesha sabse nayi post hogi (auto, code mein set).
 - Iske liye har post ke pubDate mein time bhi likho IST ke saath, jaise `pubDate: 2026-12-22T07:30:00+05:30` — sirf date likhne se ek din ki 3 posts ka order galat ho sakta hai.
+
+## Discover pattern — Kendall screenshots 22 Dec 2026
+Aaj Discover mein chal rahe car topics (Kendall ke screenshots):
+- Honda Alpha review (Autocar, 2h) — review format, laal SUV road par
+- Nissan Patrol India Bookings Open Jan 2027 – 3.5L V6, 425 HP (RushLane) — booking + specs number title mein
+- Best Value-for-Money SUVs: Nexon, XUV 3XO, Brezza (carandbike) — list format
+- Mahindra Vision S Launch Date 12 February 2027: Small Scorpio (MotorOctane) — pakki date title mein, peeli SUV saaf background
+- Hyundai Ni1i SUV interior spied first time (Team-BHP) — spied/camo photo
+- Upcoming Honda launches and debuts in 2027 (Autocar) — do cars + "NEW HONDA LAUNCHES IN 2027" banner
+- EV dilemma: used Tiago EV or MG Comet (Team-BHP) — sawal wala title
+- Toyota Innova Hycross Facelift Competition Check (CarWale) — rivals format
+- Upcoming budget cars India 2027 under ₹10 lakh (Mint) — 5 cars collage, price limit title mein
+- India's Best Long Distance EVs Below Rs 15L–35L On-Road (CarToq) — budget-wise list, on-road shabd
+- MG Hector Tomahawk PHEV vs Mahindra Beacon (CarLelo) — vs comparison, Beacon garam topic hai
+Seekh: title mein model + pakki date/price/power number; image saaf badi car, aksar bina text ya ek bold banner; review/list/vs/spied/upcoming — ye 5 format ghoom rahe hain. Hamari dopahar/shaam posts inhi mein se garam topic uthayengi, apne shabdon mein, EMI/on-road hisaab ke saath.
