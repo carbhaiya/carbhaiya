@@ -184,6 +184,7 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'toyota', brand: 'Toyota', image: '/images/upcoming-toyota-cars-2027.jpg',
     intro: 'Toyota has four launches and updates expected in India in 2027, from a Taisor facelift under ₹8 lakh to the next-generation Fortuner. Below is every expected Toyota launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Toyota has announced none of them officially.',
     highlights: [
+      'Just launched on 22 December 2026: Innova HyCross LIMO for fleet buyers at ₹19.99 lakh; EMI from ₹33,197/month.',
       'Toyota Taisor facelift expected in the first half of 2027 at ₹7.5–13 lakh; EMI from ₹12,455/month.',
       'Toyota Hyryder facelift expected in 2027 at ₹11–20 lakh; EMI from ₹18,267/month, flex-fuel version reported.',
       'Next-generation Toyota Fortuner expected in the second half of 2027 from ₹40 lakh; EMI from ₹66,427/month.',
