@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Car Price Hike January 2027 Tracker', url: '/car-price-hike-january-2027/' }];
+const updated = '22 December 2026';
+// Hike figures checked on 22 Dec 2026 against Autocar India's January 2027
+// price-hike list (20 Dec 2026) and company announcements as reported by
+// Business Standard, Telegraph India and PTI. "Up to" is the maximum rise;
+// the exact rise varies by model and variant. Model-wise January price
+// lists were not out at the time of writing.
+const rows = [
+  { brand: 'Tata Motors', hub: '/upcoming-tata-cars/', hike: 'Up to ₹35,000', from: 'January 2027', models: 'All cars — petrol, diesel and electric', status: 'Confirmed' },
+  { brand: 'Maruti Suzuki', hub: '/upcoming-maruti-cars/', hike: 'Up to ₹30,000', from: 'January 2027', models: 'Select models (names not out yet)', status: 'Confirmed' },
+  { brand: 'Hyundai', hub: '/upcoming-hyundai-cars/', hike: 'Up to ₹30,000', from: '1 January 2027', models: 'Entire line-up', status: 'Confirmed' },
+  { brand: 'Skoda', hub: '/upcoming-skoda-cars/', hike: 'Up to ₹30,000 (up to 3%, about 1% on average)', from: '1 January 2027', models: 'Select models', status: 'Confirmed' },
+  { brand: 'JSW MG Motor', hub: '/upcoming-mg-cars/', hike: 'Up to 5%', from: '1 January 2027', models: 'Entire range', status: 'Confirmed' },
+  { brand: 'Mahindra', hub: '/upcoming-mahindra-cars/', hike: 'Up to 3.5% (about 1.5% on average)', from: '1 January 2027', models: 'SUVs and electric SUVs', status: 'Confirmed' },
+  { brand: 'Renault', hub: '/upcoming-renault-cars/', hike: 'Up to 3.5% (about 1.5% on average)', from: 'January 2027', models: 'Entire range', status: 'Confirmed' },
+  { brand: 'Kia', hub: '/upcoming-kia-cars/', hike: 'Up to 2%', from: '1 January 2027', models: 'Entire line-up', status: 'Confirmed' },
+  { brand: 'Nissan', hub: '/upcoming-nissan-cars/', hike: '1% to 3% indicated', from: 'January 2027', models: 'Not final yet', status: 'Expected' },
+  { brand: 'Honda', hub: '/upcoming-honda-cars/', hike: 'Amount not announced yet', from: '1 January 2027', models: 'Amaze, City, Elevate reported', status: 'Announced' },
+  { brand: 'Toyota', hub: '/upcoming-toyota-cars/', hike: 'Not announced yet', from: '—', models: '—', status: 'Not announced yet' },
+  { brand: 'Volkswagen', hub: '/upcoming-volkswagen-cars/', hike: 'Not announced yet', from: '—', models: '—', status: 'Not announced yet' },
+];
+// On-road extra assumes 10% road tax on the ex-showroom rise.
+// EMI extra assumes the full on-road extra is added to a 5-year loan at 9%.
+const examples = [
+  { label: '₹30,000 hike (Maruti / Hyundai / Skoda maximum)', ex: '₹30,000', onroad: '₹33,000', emi: '₹685/month' },
+  { label: '₹35,000 hike (Tata maximum)', ex: '₹35,000', onroad: '₹38,500', emi: '₹799/month' },
+  { label: '1.5% on a ₹10 lakh car (Mahindra / Renault average)', ex: '₹15,000', onroad: '₹16,500', emi: '₹343/month' },
+  { label: '2% on a ₹10 lakh car (Kia maximum)', ex: '₹20,000', onroad: '₹22,000', emi: '₹457/month' },
+  { label: '3.5% on a ₹10 lakh car (Mahindra / Renault maximum)', ex: '₹35,000', onroad: '₹38,500', emi: '₹799/month' },
+  { label: '5% on a ₹10 lakh car (MG maximum)', ex: '₹50,000', onroad: '₹55,000', emi: '₹1,142/month' },
+];
+const faqs = [
+  { q: 'Which car company has announced the biggest price hike for January 2027?', a: 'In rupees, Tata Motors is the biggest at up to ₹35,000 across its petrol, diesel and electric cars. In percentage, JSW MG Motor is the biggest at up to 5% across its range. On a ₹10 lakh car, a full 5% rise means ₹50,000 more ex-showroom.' },
+  { q: 'From when will the new car prices apply?', a: 'Most hikes apply from 1 January 2027. The exact rise varies by model and variant, and model-wise January price lists were not out when this tracker was last updated. Ask your dealer for the January price of your exact variant in writing.' },
+  { q: 'Does booking in December lock the old price?', a: 'Not always. In most cases you pay the price on the day the car is billed or delivered, not the booking day. Before paying the booking amount, ask the dealer one clear question: "If my car is billed in January, which price will I pay?" Get the answer in writing.' },
+  { q: 'How much extra will I pay on-road and in EMI?', a: 'Road tax is a percentage of the car price, so the on-road rise is bigger than the ex-showroom rise. With 10% road tax, a ₹35,000 hike becomes about ₹38,500 on-road. If that extra goes into a 5-year loan at 9% interest, the EMI rises by about ₹799 a month. Use our on-road price and EMI calculators for your own numbers.' },
+  { q: 'Which brands have not announced a January 2027 price hike?', a: 'As of 22 December 2026, Toyota and Volkswagen had not announced a January 2027 hike. Honda has said prices will be revised from 1 January but has not shared the amount, and Nissan has indicated a 1% to 3% revision that is not final yet. We update this tracker when companies confirm.' },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'ItemList', name: 'Car Price Hike January 2027 Tracker', numberOfItems: rows.length,
+      itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: `${r.brand}: ${r.hike}` })) },
+    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
+---
+<BaseLayout title="Car Price Hike January 2027: Maruti, Hyundai, Tata, Mahindra Price Rise Tracker | Car Bhaiya"
+  description="January 2027 car price hike tracker: Tata up to ₹35,000, Maruti, Hyundai and Skoda up to ₹30,000, MG up to 5%, Mahindra up to 3.5%. Brand-wise list with on-road and EMI impact."
+  image="/images/car-price-hike-january-2027-tracker.jpg"
+  imageAlt="Car prices rise from January 2027 — brand-wise price hike tracker for India"
+  breadcrumbs={breadcrumbs}>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+<section class="section"><div class="wrap">
+  <Breadcrumbs items={breadcrumbs} />
+  <h1 class="hub-title">Car Price Hike January 2027: Maruti, Hyundai, Tata, Mahindra Price Rise Tracker</h1>
+  <p class="hub-meta">By <a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a> · Updated {updated}</p>
+  <figure class="hub-hero">
+    <img src="/images/car-price-hike-january-2027-tracker.jpg"
+      srcset="/images/car-price-hike-january-2027-tracker-480.webp 480w, /images/car-price-hike-january-2027-tracker-800.webp 800w, /images/car-price-hike-january-2027-tracker-1200.webp 1200w"
+      sizes="(max-width: 760px) 100vw, 760px" width="1200" height="675" fetchpriority="high"
+      alt="Car prices rise from January 2027 — brand-wise price hike tracker for India" />
+    <figcaption>Representative image. January 2027 price hikes, brand by brand.</figcaption>
+  </figure>
+  <p class="hub-intro">Almost every big car company in India is raising prices from January 2027. The biggest rise in rupees is <strong>Tata, up to ₹35,000</strong>. The biggest rise in percentage is <strong>MG, up to 5%</strong>. Maruti, Hyundai and Skoda go up by up to ₹30,000, Mahindra and Renault by up to 3.5%, and Kia by up to 2%. This tracker keeps every brand's announced hike in one place, with what it means for your on-road price and EMI. We update it whenever a company confirms new details.</p>
+  <div class="hub-highlights">
+    <h2>Highlights</h2>
+    <ul>
+      <li>Biggest hike: Tata up to <strong>₹35,000</strong> (all petrol, diesel and electric cars); MG up to <strong>5%</strong> across its range.</li>
+      <li>Most hikes apply from <strong>1 January 2027</strong>. "Up to" is the maximum — your model may rise by less.</li>
+      <li>A ₹35,000 hike means about <strong>₹38,500 extra on-road</strong> and about <strong>₹799/month more EMI</strong> (5-year loan, 9%).</li>
+      <li>Toyota and Volkswagen had <strong>not announced</strong> a January hike as of {updated}.</li>
+    </ul>
+  </div>
+
+  <div class="section-head hub-head"><h2>January 2027 price hike: brand-wise list</h2></div>
+  <div class="tracker-table-wrap">
+    <table class="tracker-table">
+      <thead><tr><th>Brand</th><th>Price hike</th><th>From</th><th>Which models</th><th>Status</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><a href={r.hub}>{r.brand}</a></td>
+            <td><strong>{r.hike}</strong></td>
+            <td>{r.from}</td>
+            <td>{r.models}</td>
+            <td>{r.status}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="hub-note">Premium brands are also raising prices from January 2027: Citroën up to 3%, BMW and Mini up to 3%, Mercedes-Benz up to 2.5% on locally made models, Jeep and Audi up to 2%, and BYD up to 5% on the Sealion 7 Dynamic variant only. Sources checked on {updated}: <a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626" rel="noopener">Autocar India's January 2027 price-hike list</a>, <a href="https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html" rel="noopener">Business Standard's report on Tata</a> and company announcements as reported in December 2026. Model-wise January price lists were not out at the time of writing, so confirm your variant's new price with the dealer.</p>
+
+  <div class="section-head hub-head"><h2>What the hike really costs you</h2></div>
+  <p class="hub-intro">The hike is on the ex-showroom price — the price of the car alone, before tax and insurance. You pay the on-road price, and road tax is a percentage of the car price, so your total rise is bigger than the headline number. Here is the real maths, assuming 10% road tax and the extra amount added to a 5-year loan at 9% interest:</p>
+  <div class="tracker-table-wrap">
+    <table class="tracker-table">
+      <thead><tr><th>Example</th><th>Extra ex-showroom</th><th>Extra on-road (10% road tax)</th><th>Extra EMI (5 years, 9%)</th></tr></thead>
+      <tbody>
+        {examples.map((e) => (
+          <tr><td>{e.label}</td><td>{e.ex}</td><td><strong>{e.onroad}</strong></td><td><strong>{e.emi}</strong></td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="hub-note">Check your own numbers with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a> and <a href="/tools/emi-calculator/">EMI calculator</a>. Road tax differs by state, so your on-road rise may be a little more or less.</p>
+
+  <div class="section-head hub-head"><h2>Book in December or wait till January?</h2></div>
+  <p class="hub-intro"><strong>Book in December if</strong> you have picked the car, variant and colour, the dealer can bill the car in December, and you are not losing a bigger December discount. Year-end offers sometimes save more than the January hike. <strong>Wait if</strong> you are still choosing between two cars, your variant has a long waiting time, or your brand has not announced a hike yet. Remember: booking in December does not always lock today's price — in most cases you pay the price on the billing or delivery day. Get the dealer's answer in writing. Read our <a href="/blog/car-price-hike-january-2027-india/">January 2027 price hike post</a> and <a href="/blog/how-to-read-car-price-hike-news-india/">how to check price hike news</a> before you pay the booking amount.</p>
+  <p class="hub-intro">Planning to wait for a new launch instead? See <a href="/upcoming-cars/">upcoming cars in January–March 2027</a> with expected prices and EMI, or browse by brand: <a href="/upcoming-mahindra-cars/">Mahindra</a> · <a href="/upcoming-tata-cars/">Tata</a> · <a href="/upcoming-hyundai-cars/">Hyundai</a> · <a href="/upcoming-maruti-cars/">Maruti Suzuki</a> · <a href="/upcoming-kia-cars/">Kia</a> · <a href="/upcoming-mg-cars/">MG</a> · <a href="/upcoming-honda-cars/">Honda</a> · <a href="/upcoming-toyota-cars/">Toyota</a> · <a href="/upcoming-renault-cars/">Renault</a> · <a href="/upcoming-nissan-cars/">Nissan</a> · <a href="/upcoming-skoda-cars/">Skoda</a> · <a href="/upcoming-volkswagen-cars/">Volkswagen</a>.</p>
+
+  <div class="section-head hub-head"><h2>January 2027 price hike: common questions</h2></div>
+  {faqs.map((f) => (<><h3 class="hub-q">{f.q}</h3><p class="hub-intro">{f.a}</p></>))}
+  <p class="hub-note">Last updated {updated}. Hike figures are as announced by the companies in December 2026 and may change by model and variant. We update this tracker when makers confirm model-wise prices.</p>
+</div></section>
+<style>
+  .hub-title{font-size:clamp(28px,4.5vw,42px);letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+  .hub-meta{color:var(--muted);font-size:14px;margin:0 0 16px}
+  .hub-intro{font-size:17px;line-height:1.65;color:var(--ink);max-width:820px}
+  .hub-note{color:var(--muted);font-size:14.5px;line-height:1.6;max-width:820px}
+  .hub-head{margin-top:38px}
+  .hub-q{margin:22px 0 6px;color:var(--ink)}
+  .hub-hero{margin:0 0 20px;max-width:820px}
+  .hub-hero img{width:100%;height:auto;border-radius:14px;display:block}
+  .hub-hero figcaption{color:var(--muted);font-size:13px;margin-top:6px}
+  .hub-highlights{background:var(--surface,#f6f7f9);border:1px solid var(--border,#e3e6ea);border-radius:14px;padding:16px 20px;max-width:820px;margin:18px 0}
+  .hub-highlights h2{margin:0 0 8px;font-size:18px;color:var(--ink)}
+  .hub-highlights ul{margin:0;padding-left:20px;line-height:1.65;color:var(--ink)}
+  .tracker-table-wrap{overflow-x:auto;max-width:820px;border:1px solid var(--border,#e3e6ea);border-radius:12px;margin:14px 0}
+  .tracker-table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+  .tracker-table th,.tracker-table td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border,#e3e6ea);color:var(--ink);vertical-align:top}
+  .tracker-table thead th{background:var(--surface,#f6f7f9);font-size:13.5px}
+  .tracker-table tbody tr:last-child td{border-bottom:none}
+</style>
+</BaseLayout>

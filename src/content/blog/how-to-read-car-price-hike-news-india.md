@@ -107,7 +107,7 @@ Official website/announcement plus a dated written dealer quote. Rush only if pr
 
 ### Which car prices are increasing in January 2027?
 
-Tata has announced hikes of up to ₹35,000 across its range, while Maruti and Hyundai have announced hikes of up to ₹30,000. Model-wise lists decide your exact change — see our [January 2027 price hike post](/blog/car-price-hike-january-2027-india/) and confirm your variant with a written dealer quote.
+Tata has announced hikes of up to ₹35,000 across its range, while Maruti and Hyundai have announced hikes of up to ₹30,000. Model-wise lists decide your exact change — see our [January 2027 price hike post](/blog/car-price-hike-january-2027-india/) and [brand-wise price hike tracker](/car-price-hike-january-2027/), and confirm your variant with a written dealer quote.
 
 ### Is December the best time to buy a car before a price hike?
 

@@ -74,6 +74,6 @@ But do not panic and buy in a hurry. You will drive this car for years. The righ
 
 First pick the right car. Then use the December deadline to get a better deal.
 
-Also read [how to check price hike news](/blog/how-to-read-car-price-hike-news-india/) and our [on-road price checklist](/blog/on-road-price-checklist-india/) before you pay the booking amount.
+Track every brand in our [January 2027 car price hike tracker](/car-price-hike-january-2027/), updated as companies confirm. Also read [how to check price hike news](/blog/how-to-read-car-price-hike-news-india/) and our [on-road price checklist](/blog/on-road-price-checklist-india/) before you pay the booking amount.
 
 *Representative image. Price rise details are as announced by the companies in December 2026. Model-wise new prices were not out at the time of writing.*

@@ -205,3 +205,9 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - Har brand/post ki image alag hogi — rang, car, background sab alag. Ek hi image par sirf banner text badal kar dobara kabhi mat lagao.
 - Brand hub pages ki image bhi brand ke hisaab se alag scene/rang mein hogi.
 - Image badlo to file naam bhi badlo (v2/v3 jod kar), warna reader ke phone/CDN cache se purani image dikhegi — 22 Dec 2026 ko brand hub images mein yahi hua, Kendall ke phone par sirf MG ki nayi image dikhi.
+
+## Price tracker rule (Kendall, 22 Dec 2026)
+- January 2027 car price tracker live hai: /car-price-hike-january-2027/ (brand-wise hike, status Confirmed/Announced/Expected/Not announced yet, on-road + EMI hisaab).
+- January 2027 tak har post ke saath tracker check karo: nayi hike khabar aaye (naya brand, model-wise price list, amount confirm) to usi din tracker update karo aur page ki updated date badlo.
+- Tracker mein sirf wahi hike rakho jo company ne announce kiya ho ya 2+ source se verify ho; "up to" ko maximum saaf likho, model-wise list na ho to ye bhi likho. Invent kabhi nahi.
+- Price/EMI wali post mein tracker ka internal link do.
