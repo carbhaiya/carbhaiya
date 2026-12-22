@@ -2,9 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Upcoming Cars', url: '/upcoming-cars/' }];
-const updated = '21 December 2026';
+const updated = '22 December 2026';
 // All prices/dates are expected estimates from manufacturer statements and
-// industry reports checked on 21 Dec 2026. EMI = 20% down, 5 years, 9% on the
+// industry reports checked on 22 Dec 2026. EMI = 20% down, 5 years, 9% on the
 // starting expected ex-showroom price, calculated by Car Bhaiya.
 const groups = [
   { month: 'January 2027 (expected)', cars: [
@@ -15,6 +15,7 @@ const groups = [
     { name: 'Kia Carnival Hybrid', segment: 'Premium MPV, 7 seats', fuel: 'Strong hybrid', price: 'Around ₹65 lakh', launch: 'Early 2027; pre-bookings reported open', emi: '₹1,07,943', line: 'A 1.6-litre turbo-petrol strong hybrid joins the Carnival diesel, in the same top Limousine+ trim.' },
   ]},
   { month: 'February 2027 (expected)', cars: [
+    { name: 'Mahindra Vision S (small Scorpio)', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹9–15 lakh', launch: '12 February 2027 (reported)', emi: '₹14,946', line: 'A boxy sub-4-metre SUV above the XUV 3XO, first on the new NU_IQ platform. Read our Vision S launch guide.' },
     { name: 'Renault Bigster', segment: 'SUV, 7 seats', fuel: 'Petrol / strong hybrid', price: '₹14–18 lakh', launch: 'February–March 2027', emi: '₹23,249', line: 'A bigger, three-row version of the new Duster. A strong hybrid version is expected, which rivals do not offer yet.' },
     { name: 'Audi A5', segment: 'Premium sedan', fuel: 'Petrol', price: 'Around ₹70 lakh', launch: 'February 2027', emi: '₹1,16,247', line: 'Audi\'s new A5 sedan is expected around the Bharat Mobility Expo window in February.' },
     { name: 'MG IM6', segment: 'Premium electric SUV', fuel: 'Electric', price: '₹55–60 lakh', launch: 'Q1 2027', emi: '₹91,337', line: 'MG\'s premium Select range gets a new electric SUV with a 100kWh battery expected.' },
@@ -22,7 +23,6 @@ const groups = [
   { month: 'March 2027 / Q1 2027 (expected)', cars: [
     { name: 'Next-gen Tata Nexon', segment: 'Compact SUV', fuel: 'Petrol / diesel / CNG', price: '₹8–17 lakh', launch: 'Q1 2027', emi: '₹13,285', line: 'A full generation change after ten years: new design, twin screens and ADAS expected. Rivals: Venue, Sonet, Kylaq.' },
     { name: 'Next-gen Kia Sonet', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹8.5–17 lakh', launch: 'Q1 2027', emi: '₹14,116', line: 'Kia\'s best-selling compact SUV gets a ground-up second generation in early 2027.' },
-    { name: 'Mahindra Vision S SUV', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹9–15 lakh', launch: 'Q1 2027', emi: '₹14,946', line: 'A new Mahindra compact SUV that will sit above the XUV 3XO.' },
     { name: 'Maruti Grand Vitara facelift', segment: 'Mid-size SUV', fuel: 'Petrol / hybrid', price: '₹10–20 lakh', launch: 'Q1 2027', emi: '₹16,607', line: 'A big update with Level 2 ADAS expected, to fight the Creta and Seltos better.' },
     { name: 'Maruti Jimny update', segment: 'Off-road SUV', fuel: 'Petrol', price: '₹13–16 lakh', launch: 'Q1 2027', emi: '₹21,589', line: 'A small update with ADAS expected, based on the Jimny Nomade sold in Japan.' },
     { name: 'MG Windsor facelift', segment: 'Electric crossover', fuel: 'Electric', price: '₹15–20 lakh', launch: 'Q1 2027', emi: '₹24,910', line: 'India\'s top-selling EV gets fresh styling and a bigger 61kWh long-range battery option.' },
