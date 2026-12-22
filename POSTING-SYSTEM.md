@@ -200,3 +200,7 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - Brand hub pages live hain: /upcoming-mahindra-cars/, /upcoming-tata-cars/, /upcoming-hyundai-cars/, /upcoming-maruti-cars/, /upcoming-kia-cars/, /upcoming-mg-cars/ (data: src/data/brand-hubs.ts, design: src/components/BrandHub.astro).
 - Jab bhi kisi brand ki nayi post aaye, usi din us brand ka hub page update karo: nayi car/date/price/EMI jodo ya sudharo, post ka internal link do, aur src/data/brand-hubs.ts mein UPDATED date badlo.
 - Hub par sirf expected launch rakho jo 2 source se verify ho; expected label saaf, pakki date/price invent nahi. Launch ho jaye to car ko hub se hatao ya "launched" note ke saath price update karo.
+
+## Image alag wala rule (Kendall, 22 Dec 2026)
+- Har brand/post ki image alag hogi — rang, car, background sab alag. Ek hi image par sirf banner text badal kar dobara kabhi mat lagao.
+- Brand hub pages ki image bhi brand ke hisaab se alag scene/rang mein hogi.
