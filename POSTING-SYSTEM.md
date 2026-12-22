@@ -204,3 +204,4 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 ## Image alag wala rule (Kendall, 22 Dec 2026)
 - Har brand/post ki image alag hogi — rang, car, background sab alag. Ek hi image par sirf banner text badal kar dobara kabhi mat lagao.
 - Brand hub pages ki image bhi brand ke hisaab se alag scene/rang mein hogi.
+- Image badlo to file naam bhi badlo (v2/v3 jod kar), warna reader ke phone/CDN cache se purani image dikhegi — 22 Dec 2026 ko brand hub images mein yahi hua, Kendall ke phone par sirf MG ki nayi image dikhi.

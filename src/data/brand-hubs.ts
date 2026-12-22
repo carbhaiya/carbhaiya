@@ -16,7 +16,7 @@ export interface BrandHub {
 
 export const BRAND_HUBS: BrandHub[] = [
   {
-    slug: 'mahindra', brand: 'Mahindra', image: '/images/upcoming-mahindra-cars-2027.jpg',
+    slug: 'mahindra', brand: 'Mahindra', image: '/images/upcoming-mahindra-cars-2027-v2.jpg',
     intro: 'Mahindra has a busy 2027. The Beacon electric SUV is unveiled on 11 January 2027, the Vision S small Scorpio is reported for 12 February 2027, and a Scorpio pickup follows by April. Below is every big expected Mahindra launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final — Mahindra confirms them only at launch.',
     highlights: [
       'Mahindra Beacon (BE 07) EV unveiled 11 January 2027; expected price ₹25–32 lakh, EMI from ₹41,517/month.',
@@ -41,7 +41,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
   },
   {
-    slug: 'tata', brand: 'Tata', image: '/images/upcoming-tata-cars-2027.jpg',
+    slug: 'tata', brand: 'Tata', image: '/images/upcoming-tata-cars-2027-v2.jpg',
     intro: 'Tata Motors has one of the biggest 2027 plans in India: the Safari EV and the next-generation Nexon early in the year, Harrier and Safari facelifts after that, and the first Avinya premium EV. Below is every big expected Tata launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
       'Tata Safari EV expected in Q1 2027 at ₹23–32 lakh; EMI from ₹38,195/month. Tata\'s first three-row electric SUV.',
@@ -66,7 +66,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
   },
   {
-    slug: 'hyundai', brand: 'Hyundai', image: '/images/upcoming-hyundai-cars-2027.jpg',
+    slug: 'hyundai', brand: 'Hyundai', image: '/images/upcoming-hyundai-cars-2027-v2.jpg',
     intro: 'Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. Below is every expected Hyundai launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
     highlights: [
       'Hyundai Bayon CNG confirmed for January 2027; expected ₹11–15 lakh, EMI from ₹18,267/month.',
@@ -89,7 +89,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
   },
   {
-    slug: 'maruti', brand: 'Maruti Suzuki', image: '/images/upcoming-maruti-cars-2027.jpg',
+    slug: 'maruti', brand: 'Maruti Suzuki', image: '/images/upcoming-maruti-cars-2027-v2.jpg',
     intro: 'Maruti Suzuki has six launches and updates expected in 2027, from a Wagon R facelift under ₹7 lakh to a new electric UV. The Grand Vitara facelift and Jimny update come first, early in the year. Below is every expected Maruti launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
       'Maruti Grand Vitara facelift expected in Q1 2027 at ₹10–20 lakh; EMI from ₹16,607/month, Level 2 ADAS expected.',
@@ -114,7 +114,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
   },
   {
-    slug: 'kia', brand: 'Kia', image: '/images/upcoming-kia-cars-2027.jpg',
+    slug: 'kia', brand: 'Kia', image: '/images/upcoming-kia-cars-2027-v2.jpg',
     intro: 'Kia India has three big launches expected in 2027: a new-generation Sonet, a Seltos Hybrid and the Carnival Hybrid, whose pre-bookings are already open. Below is every expected Kia launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Kia has announced none of them officially.',
     highlights: [
       'New Kia Sonet expected in Q1 2027 at ₹8.5–17 lakh; EMI from ₹14,116/month. Reports differ on timing.',
@@ -136,7 +136,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
   },
   {
-    slug: 'mg', brand: 'MG', image: '/images/upcoming-mg-cars-2027.jpg',
+    slug: 'mg', brand: 'MG', image: '/images/upcoming-mg-cars-2027-v2.jpg',
     intro: 'JSW MG Motor has four models expected in India in 2027: facelifts of its two best-selling EVs, the premium IM6 electric SUV, and a new three-row family vehicle. Three of them are expected in Q1 2027 itself. Below is every expected MG launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
       'MG Windsor facelift expected in Q1 2027 at ₹15–20 lakh; EMI from ₹24,910/month, bigger 61kWh battery expected.',
