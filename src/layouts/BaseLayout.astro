@@ -111,6 +111,29 @@ const year = new Date().getFullYear();
   {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
   {(settings.enableAds && adsenseAccount || settings.analyticsMeasurementId) && (
     <script define:vars={{ adsenseAccount: settings.enableAds ? adsenseAccount : '', gaId: settings.analyticsMeasurementId, consentEnabled: settings.cookieConsentEnabled }}>
+      // Google Consent Mode v2: gtag hamesha load hota hai, lekin consent default
+      // denied rehta hai — bina Accept ke sirf cookieless ping jata hai (koi cookie
+      // nahi, koi personal data nahi). Accept par analytics (aur ads on hon to ad)
+      // storage granted ho jata hai. AdSense script sirf Accept ke baad load hota hai.
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      const storedChoice = consentEnabled ? localStorage.getItem('carbhaiya-cookie-choice') : 'accepted';
+      const consentState = (granted) => ({
+        ad_storage: granted && adsenseAccount ? 'granted' : 'denied',
+        ad_user_data: granted && adsenseAccount ? 'granted' : 'denied',
+        ad_personalization: granted && adsenseAccount ? 'granted' : 'denied',
+        analytics_storage: granted ? 'granted' : 'denied',
+      });
+      window.gtag('consent', 'default', { ...consentState(false), wait_for_update: 500 });
+      if (storedChoice === 'accepted') window.gtag('consent', 'update', consentState(true));
+      if (gaId) {
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+        document.head.appendChild(s);
+        window.gtag('js', new Date());
+        window.gtag('config', gaId);
+      }
       window.__loadCarBhaiyaTags = function () {
         if (window.__carBhaiyaTagsLoaded) return;
         if (consentEnabled && localStorage.getItem('carbhaiya-cookie-choice') !== 'accepted') return;
@@ -121,16 +144,10 @@ const year = new Date().getFullYear();
           s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsenseAccount;
           document.head.appendChild(s);
         }
-        if (gaId) {
-          const s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
-          document.head.appendChild(s);
-          window.dataLayer = window.dataLayer || [];
-          window.gtag = function () { window.dataLayer.push(arguments); };
-          window.gtag('js', new Date());
-          window.gtag('config', gaId);
-        }
+      };
+      window.__carBhaiyaConsent = function (accepted) {
+        window.gtag('consent', 'update', consentState(accepted));
+        if (accepted) window.__loadCarBhaiyaTags();
       };
       window.__loadCarBhaiyaTags();
     </script>
@@ -215,8 +232,8 @@ const year = new Date().getFullYear();
     });
     const banner = document.getElementById('cookie-consent');
     if (banner && !localStorage.getItem('carbhaiya-cookie-choice')) banner.hidden = false;
-    document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; window.__loadCarBhaiyaTags?.(); });
-    document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'rejected'); banner.hidden = true; });
+    document.getElementById('cookie-accept')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'accepted'); banner.hidden = true; window.__carBhaiyaConsent?.(true); });
+    document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('carbhaiya-cookie-choice', 'rejected'); banner.hidden = true; window.__carBhaiyaConsent?.(false); });
     document.getElementById('cookie-settings')?.addEventListener('click', () => { if (banner) banner.hidden = false; });
   </script>
 </body>

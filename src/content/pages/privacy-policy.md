@@ -28,7 +28,12 @@ You can block or delete cookies in your browser settings at any time. Some featu
 
 ## Analytics
 
-If Google Analytics is enabled, it uses cookies to measure traffic in aggregate. You can opt out using the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
+We use Google Analytics to count visitors and see which guides readers find useful. It works with Google Consent Mode, which means:
+
+- **If you do not accept cookies** (or you press Reject), no Analytics cookie is placed on your device and no personal data is collected. Only a cookieless counting signal is sent, so we can still see roughly how many people visited.
+- **If you accept cookies** in our banner, Google Analytics places its cookie and measures traffic in aggregate, such as pages visited, approximate city-level location, and device type.
+
+You can change your choice any time with the "Cookie Settings" link in the footer, and you can also opt out using the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## External links
 
@@ -44,4 +49,4 @@ You may contact us to ask what information we hold about you (for example, an em
 
 ## Changes to this policy
 
-We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page. Last updated: 21 December 2026.
+We may update this policy when our website, analytics or advertising services change. The latest version will always be published on this page. Last updated: 22 December 2026.
