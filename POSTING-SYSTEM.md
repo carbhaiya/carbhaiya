@@ -132,3 +132,12 @@ Aaj Discover mein chal rahe car topics (Kendall ke screenshots):
 - India's Best Long Distance EVs Below Rs 15L–35L On-Road (CarToq) — budget-wise list, on-road shabd
 - MG Hector Tomahawk PHEV vs Mahindra Beacon (CarLelo) — vs comparison, Beacon garam topic hai
 Seekh: title mein model + pakki date/price/power number; image saaf badi car, aksar bina text ya ek bold banner; review/list/vs/spied/upcoming — ye 5 format ghoom rahe hain. Hamari dopahar/shaam posts inhi mein se garam topic uthayengi, apne shabdon mein, EMI/on-road hisaab ke saath.
+
+## Badi sites se tez kaam — practical rules (22 Dec 2026 study)
+- **Raat ko taiyaari:** agle din subah 7:30 ki post ka topic, title aur image formula raat ko hi tay rakho. CarToq ~7:47 par aata hai, baaki sab 8–12 baje — hamari jeet sirf jaldi nahi, taiyaar hone mein hai.
+- **Highlights box har post ke upar:** 2-3 bullet mein seedha jawab — kya hua, price/date number, buyer ke liye matlab (EMI/on-road ya wait/buy). carandbike/CarLelo/Mint ye karte hain, lekin EMI hisaab koi nahi jodta — hum jodenge.
+- **Status label saaf likho:** Confirmed / Expected / Reports differ — launch date aur price ke saath (CarToq hub pattern). Chaudi price range (jaise ₹18–35 lakh) mat do; sabse sambhav range + wajah do.
+- **Title lambai aur formula:** model naam saaf (chhupao mat), ek pakka number (price/date/power/EMI), buyer fayda ya sawal; lagbhag 50–75 character. Naam-chhupa clickbait aur 90-char model-list title dono se bacho.
+- **Discount/price news mein pura hisaab:** ex-showroom ke saath on-road asar aur EMI farak, aur saaf salah — abhi lo ya wait karo. Badi sites khabar dekar ruk jati hain, yahi hamara farq hai.
+- **Source credit line:** khabar jahan se confirm ki (official release/company statement) post mein ek line mein likho (Team-BHP trust pattern); expected cheez ko expected hi kaho.
+- **Galti-check dobara:** saal/date (2026 vs 2027), EMI number aur price range publish se pehle ek baar aur padho — bade sites yahi fisalte hain, hum nahi.
