@@ -197,7 +197,7 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - Link ka shabd natural rakho (jaise "EMI Calculator", "used car buying checklist"), keyword bharna nahi
 
 ## Brand hub pages rule (Kendall, 22 Dec 2026)
-- Brand hub pages live hain: /upcoming-mahindra-cars/, /upcoming-tata-cars/, /upcoming-hyundai-cars/, /upcoming-maruti-cars/, /upcoming-kia-cars/, /upcoming-mg-cars/ (data: src/data/brand-hubs.ts, design: src/components/BrandHub.astro).
+- Brand hub pages live hain (12 brand): /upcoming-mahindra-cars/, /upcoming-tata-cars/, /upcoming-hyundai-cars/, /upcoming-maruti-cars/, /upcoming-kia-cars/, /upcoming-mg-cars/, /upcoming-honda-cars/, /upcoming-toyota-cars/, /upcoming-renault-cars/, /upcoming-nissan-cars/, /upcoming-skoda-cars/, /upcoming-volkswagen-cars/ — hub update rule in sabhi 12 brands par lagta hai (data: src/data/brand-hubs.ts, design: src/components/BrandHub.astro).
 - Jab bhi kisi brand ki nayi post aaye, usi din us brand ka hub page update karo: nayi car/date/price/EMI jodo ya sudharo, post ka internal link do, aur src/data/brand-hubs.ts mein UPDATED date badlo.
 - Hub par sirf expected launch rakho jo 2 source se verify ho; expected label saaf, pakki date/price invent nahi. Launch ho jaye to car ko hub se hatao ya "launched" note ke saath price update karo.
 

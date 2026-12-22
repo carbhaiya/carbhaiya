@@ -1,0 +1,6 @@
+---
+import BrandHub from '../components/BrandHub.astro';
+import { BRAND_HUBS } from '../data/brand-hubs';
+const hub = BRAND_HUBS.find((h) => h.slug === 'nissan')!;
+---
+<BrandHub hub={hub} />
