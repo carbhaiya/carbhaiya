@@ -215,3 +215,7 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 ## KEYWORDS.md (22 Dec 2026)
 - Raat ki taiyaari mein kal ke topic KEYWORDS.md ki fresh keyword list se chuno (top 5 pehle), Trends se fresh-check karke.
 - Jo keyword istemal ho jaye use KEYWORDS.md mein ✅ + date + post link se mark karo, taaki duplicate na ho. Har hafte list taaza karo.
+
+## Topic chunne ka tareeka (Kendall, 22 Dec 2026)
+- Pehle se bani keyword/topic list se topic MAT chuno. Har post ke samay usi waqt fresh check karo: Google Trends India (24 ghante/7 din rising), Discover/News pattern, launch calendar — jo bilkul abhi chal raha ho, Google ko pasand aaye (fresh, asal buyer sawal, pakka number) aur jo badi sites ne abhi nahi dala, wahi sabse tez dalo.
+- Raat ki taiyaari sirf subah 7:30 ki raftaar ke liye hai; subah publish se pehle fresh check karke topic badalna pade to badal do.
