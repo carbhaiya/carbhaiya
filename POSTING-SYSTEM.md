@@ -153,3 +153,8 @@ Seekh: title mein model + pakki date/price/power number; image saaf badi car, ak
 - Tareeka: Trends mein garam car/brand dekho, uski rising queries uthao, phir Search mein check karo ki us keyword par badi sites ke kitne page hain — kam competition + badhti search = hamara mauka.
 - Har hafte kam se kam 3-4 posts aise fresh keyword par, baaki Discover/news format par. Keyword title + pehle paragraph + ek heading + FAQ mein natural tareeke se aaye, bharna nahi.
 - Search Console mein jo query position 8-20 par impression la rahi ho, usi keyword par post ko update/expand karo — ye sabse tez click laane wala kaam hai.
+
+## Sabse pehle wala rule (Kendall, 22 Dec 2026)
+- Post wahi dalo jo abhi chal raha ho aur jo kisi ne nahi dala ho. Publish se pehle check karo: badi sites (Autocar/MotorOctane/RushLane/carandbike/CarToq) ne ye topic aaj dala hai kya?
+- Agar sabne dal diya hai to wahi khabar mat dohrao — ya to bilkul naya angle lo jo kisi ne nahi diya (EMI/on-road hisaab, wait-vs-buy, variant salah), ya topic badal kar woh uthao jo abhi kisi ne nahi dala (Trends rising + launch calendar + spied/teaser se).
+- Raat ki taiyaari mein kal ke 3 topic isi hisaab se tay karo taaki subah 7:30 par hum sabse pehle hon.
