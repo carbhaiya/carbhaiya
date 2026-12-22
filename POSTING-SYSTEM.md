@@ -147,3 +147,9 @@ Seekh: title mein model + pakki date/price/power number; image saaf badi car, ak
 - Topic chunne mein Trends ka signal Discover pattern ke saath milao: jo car Trends mein upar ja rahi ho aur Discover mein bhi chal rahi ho, wahi sabse garam topic hai.
 - Title/FAQ mein wahi shabd rakho jo log Trends ki related queries mein khoj rahe hain (jaise "launch date", "price in india", "emi").
 - Trends sirf signal hai, fact nahi — price/date/specs hamesha official source se verify karo.
+
+## Fresh keyword rule (Kendall, 22 Dec 2026)
+- Kuch posts bilkul naye/fresh search keyword par dalo jo Trends se nikle: rising related queries, naye model + "launch date/price/emi/on road price" jaise combination jo badi sites ne abhi target nahi kiye.
+- Tareeka: Trends mein garam car/brand dekho, uski rising queries uthao, phir Search mein check karo ki us keyword par badi sites ke kitne page hain — kam competition + badhti search = hamara mauka.
+- Har hafte kam se kam 3-4 posts aise fresh keyword par, baaki Discover/news format par. Keyword title + pehle paragraph + ek heading + FAQ mein natural tareeke se aaye, bharna nahi.
+- Search Console mein jo query position 8-20 par impression la rahi ho, usi keyword par post ko update/expand karo — ye sabse tez click laane wala kaam hai.
