@@ -211,3 +211,7 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 - January 2027 tak har post ke saath tracker check karo: nayi hike khabar aaye (naya brand, model-wise price list, amount confirm) to usi din tracker update karo aur page ki updated date badlo.
 - Tracker mein sirf wahi hike rakho jo company ne announce kiya ho ya 2+ source se verify ho; "up to" ko maximum saaf likho, model-wise list na ho to ye bhi likho. Invent kabhi nahi.
 - Price/EMI wali post mein tracker ka internal link do.
+
+## KEYWORDS.md (22 Dec 2026)
+- Raat ki taiyaari mein kal ke topic KEYWORDS.md ki fresh keyword list se chuno (top 5 pehle), Trends se fresh-check karke.
+- Jo keyword istemal ho jaye use KEYWORDS.md mein ✅ + date + post link se mark karo, taaki duplicate na ho. Har hafte list taaza karo.
