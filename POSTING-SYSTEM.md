@@ -141,3 +141,9 @@ Seekh: title mein model + pakki date/price/power number; image saaf badi car, ak
 - **Discount/price news mein pura hisaab:** ex-showroom ke saath on-road asar aur EMI farak, aur saaf salah — abhi lo ya wait karo. Badi sites khabar dekar ruk jati hain, yahi hamara farq hai.
 - **Source credit line:** khabar jahan se confirm ki (official release/company statement) post mein ek line mein likho (Team-BHP trust pattern); expected cheez ko expected hi kaho.
 - **Galti-check dobara:** saal/date (2026 vs 2027), EMI number aur price range publish se pehle ek baar aur padho — bade sites yahi fisalte hain, hum nahi.
+
+## Google Trends rule (Kendall, 22 Dec 2026)
+- Har post se pehle Google Trends (India, last 7 days / 24 hours) check karo: kaun si car/brand ki search badh rahi hai, related queries kya hain.
+- Topic chunne mein Trends ka signal Discover pattern ke saath milao: jo car Trends mein upar ja rahi ho aur Discover mein bhi chal rahi ho, wahi sabse garam topic hai.
+- Title/FAQ mein wahi shabd rakho jo log Trends ki related queries mein khoj rahe hain (jaise "launch date", "price in india", "emi").
+- Trends sirf signal hai, fact nahi — price/date/specs hamesha official source se verify karo.
