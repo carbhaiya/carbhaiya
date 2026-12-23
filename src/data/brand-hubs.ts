@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '22 December 2026';
+export const UPDATED = '23 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -234,7 +234,7 @@ export const BRAND_HUBS: BrandHub[] = [
       'New Nissan 7-seater SUV confirmed for early 2027; expected from ₹12 lakh, EMI from ₹19,928/month. Reports differ on price.',
     ],
     cars: [
-      { name: 'Nissan Patrol', segment: 'Luxury SUV, 7 seats', fuel: '3.5L V6 twin-turbo petrol, 425hp', price: 'Around ₹1.80 crore', launch: 'Bookings Jan 2027 (reported)', emi: '₹2,98,920', line: 'Nissan\'s flagship SUV comes to India as a fully imported CBU under the 2,500-unit quota, with 425hp and 700Nm. It will rival the Toyota Land Cruiser 300 and Land Rover Defender.' },
+      { name: 'Nissan Patrol', segment: 'Luxury SUV, 7 seats', fuel: '3.5L V6 twin-turbo petrol, 425hp', price: 'Around ₹1.80 crore', launch: 'Bookings Jan 2027 (reported)', emi: '₹2,98,920', line: 'Nissan\'s flagship SUV comes to India as a fully imported CBU under the 2,500-unit quota, with 425hp and 700Nm. It will rival the Toyota Land Cruiser 300 and Land Rover Defender.', post: '/blog/nissan-patrol-india-bookings-january-2027-price-emi/', postLabel: 'Read our Patrol bookings, price and EMI guide' },
       { name: 'New Nissan 7-seater SUV', segment: 'SUV, 3 rows', fuel: 'Turbo-petrol', price: 'From ₹12 lakh (reports differ)', launch: 'Early 2027 (confirmed by Nissan)', emi: '₹19,928', line: 'Nissan has confirmed a seven-seater SUV based on the Tekton for early 2027. Reports differ widely on price — from ₹12 lakh to ₹22 lakh — so wait for the official announcement.' },
     ],
     verdict: 'Wait if you want a seven-seater SUV with Nissan\'s new design — the early-2027 launch is confirmed, only the price is not. The Patrol is for a small set of luxury buyers who want Land Cruiser size for less money. If you need a Nissan now, the Magnite, Gravite and Tekton are on sale.',
