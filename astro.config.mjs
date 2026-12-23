@@ -10,6 +10,8 @@ export default defineConfig({
       priority: 0.7,
     }),
   ],
-  build: { inlineStylesheets: 'auto' },
+  // CSS sirf ~14KB hai — HTML mein inline karne se render-blocking request
+  // khatm ho jata hai aur pehla paint turant hota hai (PageSpeed, 23 Dec 2026).
+  build: { inlineStylesheets: 'always' },
   compressHTML: true,
 });

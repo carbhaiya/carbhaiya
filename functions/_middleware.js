@@ -18,5 +18,23 @@ export async function onRequest(context) {
   if (changed) {
     return Response.redirect(url.toString(), 301);
   }
-  return context.next();
+  const response = await context.next();
+  // HTML ko Cloudflare edge par 2 minute cache karo taaki TTFB gire
+  // (PageSpeed, 23 Dec 2026). Browser hamesha revalidate karega
+  // (max-age=0), isliye nayi post zyada se zyada 2 minute der se
+  // dikhegi; stale-while-revalidate se purana page turant milta hai
+  // jab peeche fresh copy banti hai. API/admin par cache nahi.
+  const isHtmlPage =
+    (url.pathname.endsWith("/") || url.pathname.endsWith(".html")) &&
+    !url.pathname.startsWith("/api/") &&
+    !url.pathname.startsWith("/admin/");
+  if (isHtmlPage && response.status === 200 && context.request.method === "GET") {
+    const cached = new Response(response.body, response);
+    cached.headers.set(
+      "Cache-Control",
+      "public, max-age=0, s-maxage=120, stale-while-revalidate=600"
+    );
+    return cached;
+  }
+  return response;
 }
