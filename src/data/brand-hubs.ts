@@ -75,7 +75,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
     cars: [
       { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027 (confirmed by Hyundai)', emi: '₹18,267', line: 'Hyundai\'s first CNG mid-size SUV. Hyundai confirmed the January 2027 timing; the price is still an estimate.' },
-      { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: 'Q1 2027 (expected)', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected. The name is trademarked, not announced.' },
+      { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: '16 January 2027 unveil (reported)', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected. Full launch date, price and EMI guide: /blog/hyundai-ioniq-p-launch-date-expected-price-specs-india/' },
       { name: 'Third-gen Hyundai Creta', segment: 'Mid-size SUV', fuel: 'Petrol / diesel / hybrid', price: '₹11–21 lakh', launch: 'Q2 2027 (expected)', emi: '₹18,267', line: 'A bigger new-generation Creta with a strong hybrid expected to join petrol and diesel. Hyundai has given no date yet.' },
       { name: 'Next-gen Hyundai i10', segment: 'Hatchback', fuel: 'Petrol / CNG', price: '₹5.8–8.5 lakh', launch: 'Q4 2027 (expected)', emi: '₹9,632', line: 'A new small hatchback to replace the Grand i10 Nios. Hyundai has confirmed the car for India; details are still scarce.' },
     ],
