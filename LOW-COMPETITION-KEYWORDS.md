@@ -138,3 +138,88 @@ specific model + specific paisa, specific situation (exchange = down
 payment, NCB patni ke naam), specific umar/km (7-saal IDV, 1000 km/month),
 aur on-road budget (badi sites ex-showroom dikhati hain, hum on-road +
 EMI dete hain — yahi hamara sabse saaf farak hai).
+
+---
+
+## Accha volume, kam competition (23 Dec 2026, doosra hissa)
+
+Kendall ne kaha: aise keyword bhi dekho jahan accha search volume hai par
+competition nahi. ~55 aur candidate ke pehle page khud check kiye.
+**Volume pakka number nahi hai, andaza hai** — signal: kitni sites ne exact
+page banaya, Facebook/Instagram reel par wahi sawal chal raha hai ya nahi,
+model/budget kitna aam hai. Jahan badi sites bhari mili, keyword hata diya
+chahe volume bada ho. Ye bhi reference hai — post fresh check se chuni
+jayegi.
+
+### Purani list se sabse zyada volume wale (confirm kiye)
+
+| Keyword | Volume signal (andaza) | Pehle page ki kamzori | Abhi chal raha hai? |
+|---|---|---|---|
+| best family car under 10 lakh on-road price safety mileage | Zyada — sabse aam family budget | Chhoti sites, sab ex-showroom; on-road exact variant kamzor | Rising now (Dec season + Jan hike) |
+| car booked before price hike invoice after hike which price | Zyada (seasonal) | Ek TOI article, baaki chhoti sites | Rising now, time-sensitive — Jan ke baad thanda |
+| best car under 12 lakh on-road automatic 5-star safety | Zyada | Chhoti sites, ex-showroom; on-road+EMI page gayab | Stable, Dec mein halka upar |
+| best automatic car under 8 lakh on-road mileage family | Zyada-madhyam | Chhoti sites, kuch price purane | Stable evergreen |
+| first car under 8 lakh on-road EMI salary 50000 | Zyada-madhyam — HT/News18/YouTube tak bane hain | HT page 439 din purana; asli monthly kharcha ek saath kahin nahi | Stable evergreen |
+| Tata Sierra EMI 3 lakh down payment on road price | Madhyam-zyada — FB reels par buyer comments | Top 2 Facebook, CarWale par galat model (Sierra EV) | Rising now |
+| best automatic SUV under 15 lakh on-road family highway | Madhyam-zyada | Koi badi auto site nahi, ex-showroom/on-road mix | Stable |
+| 12 lakh car 2 lakh down payment EMI 5 years | Madhyam-zyada — calculator sites ne yahi example rakha hai | Sirf calculator sites, editorial jawab nahi | Stable evergreen |
+| Nexon EV resale value after 3 years battery health | Madhyam-zyada | Retention 50-55% vs 70-75% takrata hai | Rising (used EV market) |
+| CNG car extra price recovery how many km | Madhyam, badhta hua | Break-even 21,000-94,000 km tak takrata hai | Rising (CNG sales) |
+
+Dhyaan: Hyundai Bayon CNG, Virtus facelift variant, Brezza VXi vs ZXi ab
+competitive ho gaye hain (badi sites top par aa gayi) — priority neeche.
+
+### Naye: mashhoor model + down payment / salary / budget
+
+Pattern: down-payment wale sawal par Facebook/Instagram reel hi pehla page
+hai — search karne wala hai, jawab dene wali website nahi.
+
+| Keyword | Volume signal (andaza) | Pehle page ki kamzori | Abhi chal raha hai? |
+|---|---|---|---|
+| Hyundai Creta EMI 5 lakh down payment on road price | Zyada — sabse zyada bikne wali SUV, FB reels upar | 2 Facebook post + chhoti calculator sites; CarDekho par galat model | Rising now |
+| Mahindra Scorpio N EMI 5 lakh down payment on road price | Zyada | Pehla result FB reel, baaki sheher page | Rising now |
+| Mahindra Thar EMI 3 lakh down payment on road price | Zyada — reels par log EMI pooch rahe hain | Pehle 6 mein 5 social media, editorial page nahi | Rising now |
+| Maruti Ertiga EMI 2 lakh down payment on road price | Madhyam-zyada — reel par 280 comments | Instagram + sheher page, exact jawab nahi | Rising now |
+| Mahindra XUV 7XO EMI 5 lakh down payment (XUV700 naam bhi rakho) | Madhyam-zyada | Purani FB video, numbers takrate hain | Rising now |
+| Toyota Fortuner EMI 10 lakh down payment on road price | Madhyam — sapna-search zyada | Chhoti site + Facebook + sheher page | Stable |
+| how much car can I afford on 1 lakh salary India | Zyada | Jawab ₹3.5L se ₹12L tak takrata hai | Stable evergreen |
+| best car on 40000 salary EMI on road price | Zyada — pehli car ki sabse badi salary band | Chhoti sites, purane/galat price | Stable evergreen |
+| can I afford Hyundai Creta on 75000 salary | Madhyam-zyada | Exact page nahi; salary jawab ₹42k/₹60-80k/₹1.2L takrata hai | Stable |
+| best SUV under 20 lakh on road price automatic | Zyada — sabse bada upgrade budget | Sab list ex-showroom; on-road exact variant nahi | Rising now (Jan hike) |
+| Maruti Baleno Zeta vs Alpha price difference EMI | Madhyam-zyada | Price ₹7.60L vs ₹8.00L takrata hai, naya trim confusion | Stable |
+| Mahindra Scorpio N Z6 vs Z8 price difference EMI | Madhyam-zyada | Price takrata hai, Z8/Z8S confusion saaf nahi | Stable |
+
+Hata diye: Nexon/Punch/Swift/Brezza down-payment (ek chhoti site ke exact
+fresh page upar hain), Innova HyCross ₹5L down (CarWale sheher page bhare),
+XUV700 AX5 vs AX7 (CarDekho exact page), Creta/Scorpio mileage (tested
+number wale page bhare).
+
+### Naye: roz ke buyer sawal (exchange, RTO, insurance, loan, FASTag)
+
+| Keyword | Volume signal (andaza) | Pehle page ki kamzori | Abhi chal raha hai? |
+|---|---|---|---|
+| exchange bonus vs scrappage bonus which is better December | Zyada (seasonal) | Spinny ek page, baaki chhoti sites; bonus ₹10k-50k takrata hai | Rising now, time-sensitive |
+| same car on-road price difference by state road tax cheapest state | Zyada | Chhoti sites; sabse sasta state par takraav, tax ₹60k-₹1.87L ghum raha hai | Rising now |
+| 15 year old hatchback scrap value how much money India | Zyada-madhyam | Scrap dealer sites; keemat ₹5k-65k teen jawab | Stable, halka rising |
+| FASTag annual pass 3075 worth it break-even crossings | Zyada | Bade page 2025 ke purane; break-even 25-35 vs 62 crossing takrata hai | Rising (Dec travel) |
+| HSRP number plate fine old car before 2019 challan | Madhyam-zyada | Fine ₹500-10,000 takrata hai, state table nahi | Rising now (enforcement khabrein) |
+| NCB expires after 90 days policy lapse renewal | Madhyam-zyada | Chhoti guide sites, bade insurer upar nahi | Stable |
+| EV only public charging no home charger monthly cost apartment | Madhyam | Rate ₹12-25/unit takrata hai; verdict page gayab | Rising (EV sales) |
+| car loan rejected despite good CIBIL FOIR salary 60000 | Madhyam-zyada | FOIR limit 40/50/55% takrata hai, bank table nahi | Stable |
+| Hyundai Creta service cost 5 years petrol vs diesel vs EV | Zyada | 5-saal total ₹21,500-31,055 takrata hai | Stable |
+| car re-registration other state total cost road tax refund NOC | Madhyam | Refund par jawab takrate hain, worked example nahi | Stable |
+| aftermarket CNG kit vs factory fitted CNG cost warranty | Madhyam-zyada | Ek Autocar page, baaki chhoti; kit cost takrata hai | Rising (CNG) |
+| car insurance claim rejected late intimation 48 hours | Madhyam | Ek carandbike page, baaki legal-help sites | Stable |
+
+Hata diye: generic CIBIL 650 (Airtel/Bajaj authority), zero-dep claim
+ginati (PolicyBazaar exact table), fancy number plate (Cars24 state page
+bhare + niche se bahar).
+
+### Seekha pattern (doosra hissa)
+
+Sabse bada khaali ilaaka: **mashhoor model + gol rakam down payment**
+(Creta ₹5L, Thar ₹3L, Scorpio N ₹5L) — pehla page social media hai.
+Doosra: **salary wala sawal** jahan har site alag rule se alag jawab deti
+hai. Teesra: **on-road budget** (badi sites ex-showroom). Savdhani: EMI
+post ke price January hike ke baad badal jayenge — post usi din official
+price se verify ho aur hike ke baad update ho.
