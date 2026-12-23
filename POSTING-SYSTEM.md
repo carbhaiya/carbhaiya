@@ -225,3 +225,8 @@ CarToq ~7:47 par aata hai — 7:30 live matlab hum pehle, lekin sirf taiyaari se
 
 ## Analytics note (22 Dec 2026)
 - Google Analytics Consent Mode v2 par hai, lekin Kendall ke kehne par ("Visitors dikhne chahiye kese bhi aayen", 22 Dec 2026) analytics_storage default GRANTED hai — ab lagbhag har visitor Analytics mein dikhega, sirf banner par Reject karne wale nahi. Ads wala consent (ad_storage/ad_user_data/ad_personalization) default denied hai, sirf Accept par granted hota hai. Privacy Policy aur banner text isi hisaab se saaf likhe hain.
+
+## Discover pattern 23 Dec 2026 (Kendall ke 9 screenshot)
+- Garam topic: Upcoming Honda 2027 (Prelude/Avancier/compact SUV, caradvice 6h), 2 New Honda Feb 2027 7-seater+sports (India Car News), Honda Alpha 4 reasons buy/3 not (Autocar 4h), JSW Combat Review 7 Pros 7 Cons (Team-BHP 3h), New Midsize SUV Launches 2027 list (RushLane 20h), Upcoming Skoda 2027 (Autocar 5h), Scorpio Lifestyler early 2027 (GaadiWaadi 20h), Hyundai Bayon CNG+Ioniq P Jan 2027 (CarLelo 1d), Grand Vitara Facelift expected launch/price/features (MotorOctane 21h), New Sub-4m SUVs 2026 list (CarDekho 3h), HyCross LIMO launch (CarOnPhone 19h — hamari post kal ki hai, sahi samay par dali).
+- Pattern: 2027 launch list/series sabse zyada; number wala title (2 New, 4 reasons, 7 Pros 7 Cons, Top); saaf badi asli car image, aksar bina text, kabhi bold banner; pros/cons aur reasons wala format chal raha hai.
+- Hamara angle: inhi topic par price/EMI/on-road + wait-vs-buy, jo inmein se zyadatar ne nahi diya. Honda Feb 2027 aur Grand Vitara facelift par nazar rakho.
