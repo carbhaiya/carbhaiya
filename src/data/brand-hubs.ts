@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '23 December 2026';
+export const UPDATED = '24 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -273,22 +273,22 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'volkswagen', brand: 'Volkswagen', image: '/images/upcoming-volkswagen-cars-2027.jpg',
     intro: 'Volkswagen has three launches expected in India in 2027: the Virtus facelift in January, a new sub-4-metre compact SUV, and possibly the ID.4 electric SUV. Below is every expected Volkswagen launch of 2027, with the expected price and what the EMI could look like. All prices are expected unless marked confirmed.',
     highlights: [
-      'Volkswagen Virtus facelift launches in January 2027; bookings open at ₹11,000, expected ₹10.5–19 lakh, EMI from ₹17,437/month.',
+      'Volkswagen Virtus facelift deliveries start January 2027; bookings open at ₹11,000, listed ₹10.71–18.85 lakh, EMI from ₹17,784/month.',
       'New Volkswagen compact SUV confirmed for 2027; expected ₹8–13.5 lakh, EMI from ₹13,285/month.',
       'Volkswagen ID.4 electric SUV reported for mid-2027 at ₹50–60 lakh; EMI from ₹83,033/month. Not confirmed.',
     ],
     cars: [
-      { name: 'Volkswagen Virtus facelift', segment: 'Mid-size sedan', fuel: 'Petrol', price: '₹10.5–19 lakh', launch: 'January 2027; bookings open', emi: '₹17,437', line: 'The Virtus gets a light refresh with new bumpers, gloss-black details and an illuminated logo. Bookings opened in December 2026 at ₹11,000; prices are still expected.' },
+      { name: 'Volkswagen Virtus facelift', segment: 'Mid-size sedan', fuel: 'Petrol', price: '₹10.71–18.85 lakh', launch: 'Deliveries from January 2027; bookings open', emi: '₹17,784', line: 'Unveiled 11 December 2026 with a new 8-speed automatic, Level 2 ADAS on select top variants and a 360-degree camera. Bookings open at ₹11,000; confirm Tech/Sport prices with a dealer.', post: '/blog/volkswagen-virtus-facelift-price-emi-january-2027-delivery-india/', postLabel: 'Virtus facelift price and EMI' },
       { name: 'New Volkswagen compact SUV (Tera-based)', segment: 'Compact SUV (sub-4m)', fuel: '1.0L turbo-petrol', price: '₹8–13.5 lakh', launch: 'Q2 2027 (expected; confirmed for 2027)', emi: '₹13,285', line: 'Volkswagen has confirmed a sub-4-metre SUV for India on the Kylaq platform, with its own styling and an 8-speed automatic expected. The India name is not announced.' },
       { name: 'Volkswagen ID.4', segment: 'Electric SUV', fuel: 'Electric', price: '₹50–60 lakh (reports differ)', launch: 'Mid-2027 (reported, not confirmed)', emi: '₹83,033', line: 'Volkswagen\'s global electric SUV is reported for India in 2027 as a CBU import. The company has not confirmed the launch or price.' },
     ],
     verdict: 'Wait if you want Volkswagen\'s first mass-market SUV — the compact SUV is confirmed for 2027 and should undercut the Taigun by a good margin. Virtus buyers should book the facelift rather than the outgoing car. The ID.4 is too unconfirmed to plan around.',
     faqs: [
       { q: 'Which Volkswagen car launches first in 2027?', a: 'The Virtus facelift in January 2027 — bookings are already open at ₹11,000. The new compact SUV follows later in 2027.' },
-      { q: 'What is the expected price of the Volkswagen Virtus facelift?', a: 'Reports put it at ₹10.5–19 lakh ex-showroom. At ₹10.5 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹17,437/month.' },
+      { q: 'What is the price of the Volkswagen Virtus facelift?', a: 'Listed prices run from ₹10,70,900 to ₹18,84,900 ex-showroom. At ₹10.71 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹17,784/month.' },
       { q: 'What is the new Volkswagen compact SUV?', a: 'A sub-4-metre SUV confirmed by Volkswagen for India in 2027, based on the Skoda Kylaq platform with a 1.0-litre turbo-petrol engine. Expected price is ₹8–13.5 lakh; the name is not announced.' },
       { q: 'Is the Volkswagen ID.4 coming to India?', a: 'It is reported for mid-2027 at ₹50–60 lakh, but Volkswagen has not confirmed the India launch. Treat it as unconfirmed.' },
-      { q: 'Are these Volkswagen prices final?', a: 'No. Volkswagen has confirmed the compact SUV and opened Virtus facelift bookings, but no final prices. Every figure here is an expected estimate.' },
+      { q: 'Are these Volkswagen prices final?', a: 'Virtus facelift listed prices are ₹10.71–18.85 lakh; confirm Tech/Sport variant prices with a dealer. The compact SUV and ID.4 figures are expected estimates.' },
     ],
   },
 ];
