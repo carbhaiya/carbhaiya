@@ -266,3 +266,4 @@ Sach: badi sites ki ~80% Discover khabar sabke liye ek hi time public hoti hai �
 - **Shaam → 20:15 keyword post:** din ki khabar ka evergreen/search angle (safe-car list, subsidy sach, state on-road, variant guide, model+down-payment EMI) fresh keyword check ke saath.
 - **Mahina calendar:** 1 tareekh sales, 6-7 FADA, 13-15 SIAM, mahine ke end par price-hike/waiver-expiry nazar, show se 2-4 hafte pehle preview series.
 - Har claim label: Confirmed / Reported / Expected; source credit ek line; copy kabhi nahi.
+- IMAGE BANNER RULE (Kendall, 24 Dec 2026): Image ke upar safed (white) patti wali line mat rakho — woh nazar nahi aati, ye galti hai. Banner peela (yellow) rakho ya aisa rang jis par logon ki nazar jaye (bold peela/laal/kala contrast), badi websites ki tarah. Har post mein kuch naya pasand karte raho jo baki website karti hai — ek hi style dohrate mat raho; banner ka rang/text style trend ke hisaab se badlo, lekin safed patti kabhi nahi.
