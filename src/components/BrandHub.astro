@@ -21,7 +21,7 @@ const schema = {
 };
 const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
 ---
-<BaseLayout title={`${title} | Car Bhaiya`}
+<BaseLayout title={`${title}`}
   description={`Upcoming ${hub.brand} cars in India in 2027: ${hub.cars.slice(0, 3).map((c) => c.name.replace(`${hub.brand} `, '')).join(', ')} and more, with expected launch dates, expected prices and EMI.`}
   image={hub.image}
   imageAlt={`New ${hub.brand} car launches in India in 2027 — expected launch dates and prices`}

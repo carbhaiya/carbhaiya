@@ -10,7 +10,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   }));
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Search', url: '/search/' }];
 ---
-<BaseLayout title="Search Car Guides | Car Bhaiya" description="Search Car Bhaiya for car news, buying guides, EV guides and ownership tips." breadcrumbs={breadcrumbs} noindex={true}>
+<BaseLayout title="Search Car Guides" description="Search Car Bhaiya for car news, buying guides, EV guides and ownership tips." breadcrumbs={breadcrumbs} noindex={true}>
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
   <h1 class="page-title">Search</h1>

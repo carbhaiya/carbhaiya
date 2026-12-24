@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { Content, frontmatter } from '../content/pages/editorial-policy.md';
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Editorial Policy', url: '/editorial-policy/' }];
 ---
-<BaseLayout title={frontmatter.title + ' | Car Bhaiya'} description={frontmatter.description} breadcrumbs={breadcrumbs}>
+<BaseLayout title={frontmatter.title} description={frontmatter.description} breadcrumbs={breadcrumbs}>
 <article class="article">
   <Breadcrumbs items={breadcrumbs} />
   <Content />

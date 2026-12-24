@@ -10,6 +10,8 @@ const {
   type = 'website', pubDate, updatedDate, author = 'Car Bhaiya Editorial Team',
   category, breadcrumbs = [], noindex = false, preloadImage,
 } = Astro.props;
+// Title mein site naam ka suffix nahi (Kendall, 24 Dec 2026) — headline saaf rahegi
+const pageTitle = title.replace(/ \| Car Bhaiya$/, '');
 const preloadSrcset = preloadImage ? webpSrcset(preloadImage) : undefined;
 // Modified date kabhi published se pehle nahi honi chahiye (updatedDate sirf date hota hai, pubDate mein time bhi)
 const modifiedDate = pubDate && updatedDate ? (updatedDate.valueOf() > pubDate.valueOf() ? updatedDate : pubDate) : (updatedDate || pubDate);
@@ -49,7 +51,7 @@ const graph = [org, website];
 if (type === 'article') {
   graph.push({
     '@type': category === 'Car News' ? 'NewsArticle' : 'Article', '@id': canonical.href + '#article',
-    headline: title.replace(/ \| Car Bhaiya$/, ''), description,
+    headline: pageTitle, description,
     image: [{ '@type': 'ImageObject', url: imageUrl.href, width: 1200, height: 675 }],
     datePublished: pubDate?.toISOString(),
     dateModified: modifiedDate?.toISOString(),
@@ -74,7 +76,7 @@ const year = new Date().getFullYear();
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title}</title>
+  <title>{pageTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang="en-IN" href={canonical} />
@@ -83,7 +85,7 @@ const year = new Date().getFullYear();
   <meta property="og:type" content={type} />
   <meta property="og:site_name" content="Car Bhaiya" />
   <meta property="og:locale" content="en_IN" />
-  <meta property="og:title" content={title} />
+  <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={imageUrl} />
@@ -94,7 +96,7 @@ const year = new Date().getFullYear();
   {type === 'article' && modifiedDate && <meta property="article:modified_time" content={modifiedDate.toISOString()} />}
   {type === 'article' && category && <meta property="article:section" content={category} />}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content={title} />
+  <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={imageUrl} />
   <meta name="twitter:image:alt" content={imageAlt} />

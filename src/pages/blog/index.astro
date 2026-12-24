@@ -8,7 +8,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Latest Posts', url: '/blog/' }];
 ---
-<BaseLayout title="Latest Car News & Guides in India | Car Bhaiya" description="Latest India car news, upcoming cars, electric car guides, buying guides and ownership tips from Car Bhaiya." breadcrumbs={breadcrumbs}>
+<BaseLayout title="Latest Car News & Guides in India" description="Latest India car news, upcoming cars, electric car guides, buying guides and ownership tips from Car Bhaiya." breadcrumbs={breadcrumbs}>
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
   <h1 class="page-title">Latest posts</h1>

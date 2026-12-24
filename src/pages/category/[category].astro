@@ -17,7 +17,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft && data.cat
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: category, url: `/category/${categorySlug(category)}/` }];
 ---
 <BaseLayout
-  title={`${category} in India — Guides & Updates | Car Bhaiya`}
+  title={`${category} in India — Guides & Updates`}
   description={CATEGORY_INFO[category]}
   breadcrumbs={breadcrumbs}
 >
