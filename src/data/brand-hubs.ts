@@ -165,6 +165,7 @@ export const BRAND_HUBS: BrandHub[] = [
       'Honda Prelude hybrid coupe expected in Q2 2027 at ₹70–80 lakh; EMI from ₹1,16,247/month. Limited CBU import.',
       'Honda Avancier three-row hybrid SUV expected in Q3 2027 at ₹55–65 lakh; EMI from ₹91,337/month.',
       'New Honda compact SUV confirmed for India, expected in Q4 2027 at ₹9–14 lakh; EMI from ₹14,946/month.',
+      'Honda prices rise by up to ₹29,000 from 1 January 2027 (confirmed 24 December 2026); model-wise rise not out yet.',
     ],
     cars: [
       { name: 'Honda Prelude', segment: 'Hybrid coupe, 2 doors', fuel: 'Strong hybrid petrol', price: '₹70–80 lakh', launch: 'Q2 2027 (expected; reports differ)', emi: '₹1,16,247', line: 'The Prelude name returns as a sleek two-door hybrid coupe, coming to India as a CBU in limited numbers. Some reports put the price lower, at ₹50–60 lakh.' },
