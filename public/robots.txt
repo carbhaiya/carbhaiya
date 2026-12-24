@@ -1,7 +1,18 @@
 User-agent: *
 Allow: /
 
+# Admin aur API Google ke liye nahi hain.
 Disallow: /admin/
+Disallow: /api/
+
+# Purana filter pata jo site par hai hi nahi (Search Console mein dikha tha).
+Disallow: /cars
+
+# /search/ aur query-string wale pate (jaise /search/?q=, /blog/?cat=) yahan
+# jaan bujh kar band nahi kiye gaye: robots se band karne par Google page ka
+# noindex padh hi nahi pata aur pata bina content ke index ho sakta hai.
+# In paton par noindex meta + X-Robots-Tag header laga hai (functions/_middleware.js),
+# isliye ye index nahi honge. Asal post/page/calculator bina query ke hain.
 
 Sitemap: https://carbhaiya.in/sitemap-index.xml
 
