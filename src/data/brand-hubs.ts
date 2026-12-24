@@ -22,6 +22,7 @@ export const BRAND_HUBS: BrandHub[] = [
       'Mahindra Beacon (BE 07) EV unveiled 11 January 2027; expected price ₹25–32 lakh, EMI from ₹41,517/month.',
       'Mahindra Vision S (small Scorpio) reported for 12 February 2027; expected ₹9–15 lakh, EMI from ₹14,946/month.',
       'Scorpio Lifestyler pickup expected by April 2027, starting below ₹19.79 lakh (Mahindra has indicated this price).',
+      'Scorpio N EMI with ₹5 lakh down payment: Z6 diesel about ₹30,325/month before the January 2027 hike of up to 3.5% — see our Scorpio N EMI guide.',
     ],
     cars: [
       { name: 'Mahindra Beacon (BE 07)', segment: 'Electric SUV, 7 seats', fuel: 'Electric', price: '₹25–32 lakh', launch: 'Unveil 11 Jan 2027; launch in first half of 2027', emi: '₹41,517', line: 'Mahindra has named its BE 07 flagship EV the Beacon. It sits above the BE 6 and will take on the Tata Harrier EV.', post: '/blog/mahindra-beacon-launch-date-expected-price-specs-india/', postLabel: 'Read our Beacon launch guide' },

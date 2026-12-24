@@ -177,7 +177,7 @@ hai — search karne wala hai, jawab dene wali website nahi.
 | Keyword | Volume signal (andaza) | Pehle page ki kamzori | Abhi chal raha hai? |
 |---|---|---|---|
 | ✅ Hyundai Creta EMI 5 lakh down payment on road price — used 2026-12-23 evening, https://carbhaiya.in/blog/hyundai-creta-emi-5-lakh-down-payment-on-road-price-india/ | Zyada — sabse zyada bikne wali SUV, FB reels upar | 2 Facebook post + chhoti calculator sites; CarDekho par galat model | Rising now |
-| Mahindra Scorpio N EMI 5 lakh down payment on road price | Zyada | Pehla result FB reel, baaki sheher page | Rising now |
+| ✅ Mahindra Scorpio N EMI 5 lakh down payment on road price — used 2026-12-24 evening, https://carbhaiya.in/blog/mahindra-scorpio-n-emi-5-lakh-down-payment-on-road-price-india/ | Zyada | Pehla result FB reel, baaki sheher page | Rising now |
 | Mahindra Thar EMI 3 lakh down payment on road price | Zyada — reels par log EMI pooch rahe hain | Pehle 6 mein 5 social media, editorial page nahi | Rising now |
 | Maruti Ertiga EMI 2 lakh down payment on road price | Madhyam-zyada — reel par 280 comments | Instagram + sheher page, exact jawab nahi | Rising now |
 | Mahindra XUV 7XO EMI 5 lakh down payment (XUV700 naam bhi rakho) | Madhyam-zyada | Purani FB video, numbers takrate hain | Rising now |
