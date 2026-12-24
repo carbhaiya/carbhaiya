@@ -5,7 +5,7 @@ pubDate: 2026-12-23T07:30:00+05:30
 updatedDate: 2026-12-23
 category: Upcoming Cars
 tags: [nissan patrol, nissan patrol india, patrol bookings january 2027, luxury suv india, upcoming cars, land cruiser rival]
-image: /images/nissan-patrol-india-2027.jpg
+image: /images/nissan-patrol-india-2027-v2.jpg
 imageAlt: "Representative image of a large green luxury SUV with a Nissan Patrol 425 hp banner"
 author: Car Bhaiya Editorial Team
 draft: false

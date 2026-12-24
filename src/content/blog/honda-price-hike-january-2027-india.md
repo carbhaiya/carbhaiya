@@ -5,7 +5,7 @@ pubDate: 2026-12-24T15:15:00+05:30
 updatedDate: 2026-12-24
 category: Car News
 tags: [honda price hike january 2027, honda amaze price, honda city price, honda elevate price, honda emi]
-image: /images/honda-price-hike-january-2027.jpg
+image: /images/honda-price-hike-january-2027-v2.jpg
 imageAlt: "Dark Honda Elevate SUV front three-quarter view in a showroom with a Honda Prices Up To ₹29,000 banner"
 author: Car Bhaiya Editorial Team
 draft: false

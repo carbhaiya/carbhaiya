@@ -5,7 +5,7 @@ pubDate: 2026-12-23T20:16:00+05:30
 updatedDate: 2026-12-23
 category: Buying Guide
 tags: [hyundai creta emi 5 lakh down payment, hyundai creta on road price, creta emi, creta down payment, hyundai creta price india]
-image: /images/hyundai-creta-emi-5-lakh-down-payment.jpg
+image: /images/hyundai-creta-emi-5-lakh-down-payment-v2.jpg
 imageAlt: "White Hyundai Creta front three-quarter view with a Creta EMI Rs 5 lakh down payment banner"
 author: Car Bhaiya Editorial Team
 draft: false
