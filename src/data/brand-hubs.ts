@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '24 December 2026';
+export const UPDATED = '25 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -250,15 +250,17 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'skoda', brand: 'Skoda', image: '/images/upcoming-skoda-cars-2027.jpg',
-    intro: 'Skoda has four launches and updates expected in India in 2027: the Superb diesel flagship, an updated Kylaq, and the Epiq and Elroq electric SUVs. Below is every expected Skoda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed, and reports differ on the EVs.',
+    intro: 'Skoda has five launches and updates expected in India in 2027: the Superb diesel flagship, an updated Kylaq, and the Peaq, Epiq and Elroq electric SUVs. The Peaq seven-seat EV was spied in India on 24 December 2026. Below is every expected Skoda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed, and reports differ on the EVs.',
     highlights: [
       'Skoda Superb diesel confirmed for 2027, deliveries from Q2; expected ₹50–60 lakh, EMI from ₹83,033/month.',
       'Updated Skoda Kylaq expected in Q3 2027 at ₹8–13.5 lakh; EMI from ₹13,285/month, 8-speed automatic and CNG reported.',
+      'Skoda Peaq 7-seat EV spied in India on 24 Dec 2026; expected Q2 2027 at ₹60–70 lakh, up to 647km claimed range, EMI from ₹99,640/month. Launch not confirmed by Skoda.',
       'Skoda Epiq and Elroq electric SUVs reported for late 2027; prices unconfirmed, reports differ.',
     ],
     cars: [
       { name: 'Skoda Superb diesel (new generation)', segment: 'Premium sedan', fuel: '2.0L diesel, 150hp', price: '₹50–60 lakh', launch: 'Q1–Q2 2027 (confirmed by Skoda)', emi: '₹83,033', line: 'The fourth-generation Superb returns in top Laurin & Klement trim as a CBU import, marking Skoda\'s diesel comeback. Final price depends on India-EU trade duty clarity.' },
       { name: 'Updated Skoda Kylaq', segment: 'Compact SUV', fuel: 'Petrol / CNG (reported)', price: '₹8–13.5 lakh', launch: 'Q3 2027 (expected)', emi: '₹13,285', line: 'The Kylaq gets visual tweaks, a new 8-speed automatic in place of the 6-speed, and better AC cooling. A factory CNG version is being evaluated.' },
+      { name: 'Skoda Peaq', segment: 'Flagship electric SUV, 7 seats', fuel: 'Electric, 63/91kWh (global)', price: '₹60–70 lakh (reports differ)', launch: 'Q2 2027 (expected; spied in India 24 Dec 2026)', emi: '₹99,640', line: 'Skoda\'s biggest EV, spied testing in India for the first time. Global car claims up to 647km range. Skoda has not confirmed the India launch or price; one report estimates ₹70–90 lakh and late 2027.', post: '/blog/skoda-peaq-spied-india-expected-price-range-emi/', postLabel: 'Peaq spied: price, range, EMI' },
       { name: 'Skoda Epiq', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹21–26 lakh (reports differ)', launch: 'Q3 2027 (reported)', emi: '₹34,874', line: 'A compact electric SUV reported for India in late 2027. Some reports quote ₹15 lakh, others ₹21–26 lakh — Skoda has confirmed neither price nor date.' },
       { name: 'Skoda Elroq', segment: 'Mid-size electric SUV', fuel: 'Electric', price: '₹25–35 lakh (reports differ)', launch: 'Q3 2027 (reported)', emi: '₹41,517', line: 'A mid-size electric SUV reported for late 2027. Price estimates range from ₹25 lakh to ₹50 lakh across reports, so treat this as unconfirmed.' },
     ],
