@@ -2,15 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Upcoming Cars', url: '/upcoming-cars/' }];
-const updated = '22 December 2026';
+const updated = '25 December 2026';
 // All prices/dates are expected estimates from manufacturer statements and
-// industry reports checked on 22 Dec 2026. EMI = 20% down, 5 years, 9% on the
+// industry reports checked on 25 Dec 2026. EMI = 20% down, 5 years, 9% on the
 // starting expected ex-showroom price, calculated by Car Bhaiya.
 const groups = [
   { month: 'January 2027 (expected)', cars: [
     { name: 'Mahindra Beacon (BE 07)', segment: 'Electric SUV, 7 seats', fuel: 'Electric', price: '₹25–32 lakh', launch: 'Unveil 11 Jan 2027; launch in first half of 2027', emi: '₹41,517', line: 'Mahindra has named its BE 07 flagship EV the Beacon. It sits above the BE 6 and will take on the Tata Harrier EV.' },
-    { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: 'January 2027 / Q1 2027', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV.' },
-    { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: 'Q1 2027', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected.' },
+    { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: '13 January 2027 (reported, Gurugram)', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV. Launch reported for 13 January 2027 in Gurugram — read our Tata Safari EV launch guide.' },
+    { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: 'Unveil 16 January 2027 (reported)', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected.' },
     { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027', emi: '₹18,267', line: 'A factory CNG version of Hyundai\'s upcoming Bayon SUV for buyers who want low running cost.' },
     { name: 'Kia Carnival Hybrid', segment: 'Premium MPV, 7 seats', fuel: 'Strong hybrid', price: 'Around ₹65 lakh', launch: 'Early 2027; pre-bookings reported open', emi: '₹1,07,943', line: 'A 1.6-litre turbo-petrol strong hybrid joins the Carnival diesel, in the same top Limousine+ trim.' },
   ]},
@@ -32,9 +32,9 @@ const groups = [
 ];
 const allCars = groups.flatMap((g) => g.cars);
 const faqs = [
-  { q: 'Which car launches first in 2027 in India?', a: 'The Mahindra Beacon (BE 07) is set to be unveiled on 11 January 2027, and the Tata Safari EV is expected in January 2027. Most launch dates here are expected, not officially confirmed, so they can move.' },
+  { q: 'Which car launches first in 2027 in India?', a: 'The Mahindra Beacon (BE 07) is set to be unveiled on 11 January 2027, the Tata Safari EV launch is reported for 13 January 2027 in Gurugram, and the Hyundai Ioniq P unveil is reported for 16 January 2027. Most launch dates here are expected, not officially confirmed, so they can move.' },
   { q: 'What is the cheapest upcoming car in early 2027?', a: 'The MG Comet facelift (expected ₹8–10 lakh) and the next-gen Tata Nexon (expected ₹8–17 lakh) are among the most affordable. The Hyundai Ioniq P, expected from ₹9.79 lakh, could be the cheapest new electric SUV from a big brand.' },
-  { q: 'Which electric cars are launching in January–March 2027?', a: 'Expected EV launches include the Tata Safari EV, Hyundai Ioniq P, MG Windsor facelift, MG Comet facelift, VinFast VF5 and MG IM6. The Mahindra Beacon EV will be unveiled in January, with launch expected in the first half of 2027.' },
+  { q: 'Which electric cars are launching in January–March 2027?', a: 'Expected EV launches include the Tata Safari EV (reported 13 January 2027), Hyundai Ioniq P (unveil reported 16 January 2027), MG Windsor facelift, MG Comet facelift, VinFast VF5 and MG IM6. The Mahindra Beacon EV will be unveiled in January, with launch expected in the first half of 2027.' },
   { q: 'Are these prices and launch dates final?', a: 'No. Every price and date on this page is an expected estimate based on manufacturer statements and industry reports. Final prices are announced only at launch, and on-road price will be higher after RTO and insurance. Use our on-road price calculator to estimate your city price.' },
   { q: 'Should I wait for an upcoming car or buy now?', a: 'Wait only if the upcoming car fixes something you truly need, like a third row, CNG or a bigger EV battery, and you can wait 2–3 months past the expected launch. If you need a car now, buy now: launch dates slip often, and January 2027 price hikes make waiting costlier.' },
 ];
@@ -64,7 +64,7 @@ const schema = {
       alt="New car launches in India in 2027 — upcoming SUVs expected in January to March 2027" />
     <figcaption>Representative image. Expected launches, January–March 2027.</figcaption>
   </figure>
-  <p class="hub-intro">The first three months of 2027 will be busy. The Mahindra Beacon electric SUV is unveiled on 11 January, the Tata Safari EV is expected the same month, and budget buyers get the Hyundai Ioniq P electric SUV and the next-generation Tata Nexon. Below is every big expected launch from January to March 2027, with the expected price and what the EMI could look like. All prices and dates are <strong>expected</strong>, not final — makers confirm them only at launch.</p>
+  <p class="hub-intro">The first three months of 2027 will be busy. The Mahindra Beacon electric SUV is unveiled on 11 January, the <a href="/blog/tata-safari-ev-launch-date-expected-price-specs-india/">Tata Safari EV</a> launch is reported for 13 January in Gurugram, the Hyundai Ioniq P unveil is reported for 16 January, and budget buyers get the Ioniq P electric SUV and the next-generation Tata Nexon. Below is every big expected launch from January to March 2027, with the expected price and what the EMI could look like. All prices and dates are <strong>expected</strong>, not final — makers confirm them only at launch.</p>
   <p class="hub-note">Prices are expected ex-showroom unless said otherwise. On-road price in your city will be higher after RTO and insurance — check with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a>. EMI is estimated with 20% down payment, 5 years, 9% interest on the starting expected price; try your own numbers in the <a href="/tools/emi-calculator/">EMI calculator</a>.</p>
 
   {groups.map((g) => (
