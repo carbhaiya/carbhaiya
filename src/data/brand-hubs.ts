@@ -45,12 +45,12 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'tata', brand: 'Tata', image: '/images/upcoming-tata-cars-2027-v2.jpg',
     intro: 'Tata Motors has one of the biggest 2027 plans in India: the Safari EV and the next-generation Nexon early in the year, Harrier and Safari facelifts after that, and the first Avinya premium EV. Below is every big expected Tata launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
-      'Tata Safari EV expected in Q1 2027 at ₹23–32 lakh; EMI from ₹38,195/month. Tata\'s first three-row electric SUV.',
+      'Tata Safari EV launch reported 13 January 2027 in Gurugram; expected ₹23–32 lakh, EMI from ₹38,195/month. Tata\'s first three-row electric SUV.',
       'Next-gen Tata Nexon expected in Q1 2027 at ₹8–17 lakh; EMI from ₹13,285/month.',
       'Avinya X premium EV expected in Q3 2027 at ₹35–40 lakh, the first car of Tata\'s new premium EV brand.',
     ],
     cars: [
-      { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: 'Q1 2027 (expected)', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV.', post: '/blog/upcoming-tata-cars-2027-launch-dates-expected-prices-india/', postLabel: 'Read our Tata 2027 launch guide' },
+      { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: '13 Jan 2027 (reported)', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV.', post: '/blog/tata-safari-ev-launch-date-expected-price-specs-india/', postLabel: 'Read our Safari EV launch guide' },
       { name: 'Next-gen Tata Nexon', segment: 'Compact SUV', fuel: 'Petrol / diesel / CNG', price: '₹8–17 lakh', launch: 'Q1 2027 (expected)', emi: '₹13,285', line: 'A full generation change after ten years: new design, twin screens and ADAS expected. Rivals: Venue, Sonet, Kylaq.' },
       { name: 'Next-gen Tata Nexon EV', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹13–18 lakh', launch: 'Q1 2027 (expected)', emi: '₹21,589', line: 'The electric Nexon also gets a new generation, expected to sit above the Punch EV and fight the Hyundai Ioniq P.' },
       { name: 'Tata Harrier facelift', segment: 'Mid-size SUV', fuel: 'Petrol / diesel', price: '₹13.5–26 lakh', launch: 'Q2 2027 (expected)', emi: '₹22,419', line: 'A major facelift with a new cabin expected, keeping the 1.5-litre turbo-petrol and 2.0-litre diesel engines.' },
@@ -59,7 +59,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
     verdict: 'Wait if you want a three-row EV (Safari EV) or the new Nexon, which should be a big step over today\'s car. Buy now if you need a car this month — Tata has confirmed none of these dates, and January 2027 price hikes mean waiting can cost more. Our Tata 2027 guide explains each car in detail.',
     faqs: [
-      { q: 'Which Tata car launches first in 2027?', a: 'The Safari EV and the next-generation Nexon are both expected in Q1 2027 (January–March). Tata has not confirmed exact dates, so the order can change.' },
+      { q: 'Which Tata car launches first in 2027?', a: 'The Safari EV is reported to launch on 13 January 2027 in Gurugram, from Tata\'s invitation. The next-generation Nexon is expected later in Q1 2027.' },
       { q: 'What is the expected price of the Tata Safari EV?', a: 'Reports put the Safari EV at ₹23–32 lakh ex-showroom. At ₹23 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹38,195/month.' },
       { q: 'What is Avinya?', a: 'Avinya is Tata\'s new premium electric car brand. Its first model, the Avinya X SUV, is expected in Q3 2027 at ₹35–40 lakh with 65–80kWh battery options.' },
       { q: 'Are these Tata prices and launch dates final?', a: 'No. Every price and date here is an expected estimate from industry reports. Tata confirms prices only at launch, and on-road price will be higher after RTO and insurance.' },
