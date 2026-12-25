@@ -108,7 +108,7 @@ announce kar chuke — price-hike season abhi sabse garam hai, aur
 
 ### 3 candidate — click ki sambhavna ke hisaab se
 
-1. **buy car in December or wait for January** ⭐ FINAL
+1. **buy car in December or wait for January** ⭐ FINAL ✅ 2026-12-25 — https://carbhaiya.in/blog/buy-car-december-or-wait-january-2027-india/
    - Volume signal: exact volume number nahi mila (invent nahi). Signal
      majboot hai — is sawal par pichle 1-3 din mein kai fresh post aayi
      (carsidea, fuel4car, carsdig, torqly), matlab search abhi uth raha
