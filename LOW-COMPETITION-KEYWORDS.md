@@ -223,3 +223,20 @@ Doosra: **salary wala sawal** jahan har site alag rule se alag jawab deti
 hai. Teesra: **on-road budget** (badi sites ex-showroom). Savdhani: EMI
 post ke price January hike ke baad badal jayenge — post usi din official
 price se verify ho aur hike ke baad update ho.
+
+---
+
+## SUDHAAR (25 Dec 2026) — volume-first, lamba keyword band
+
+Search Console saboot: Creta/Scorpio N "5 lakh down payment EMI" post pehle
+number par hokar bhi 0 impression. Isliye:
+- ❌ "Mashhoor model + gol rakam down payment" pattern BAND — Thar ₹3L,
+  Ertiga ₹2L, Sierra ₹3L, XUV 7XO ₹5L, Fortuner ₹10L sab neeche/hatao.
+  EMI hisaab post ke andar rahega, keyword chhota asal search hoga.
+- ❌ Salary/variant-vs-variant lambe keyword bina volume-saboot ke neeche.
+- ✅ Nayi research: KEYWORD-RESEARCH-2026-12-25.md — SEMrush public data
+  ("creta price" 246,000/month, "grand vitara on road price" 201,000/month),
+  Trends record, aur Search Console ke asal query (upcoming brand cars,
+  used car buying checklist) par based top 10.
+- Is file ki Priority 1/2 list ab sirf angle-reference hai; keyword chunav
+  volume signal ke bina nahi hoga.
