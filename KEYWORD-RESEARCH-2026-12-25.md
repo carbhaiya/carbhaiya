@@ -90,3 +90,88 @@ volume signal + pehla page) ke baad hi chuni jayegi, list se seedha nahi.
 
 Backup: "car price hike January 2027" (tracker update ke saath), agar
 shaam ke fresh check mein koi badi hike khabar aa jaye.
+
+---
+
+## FINAL FAISLA — 25 Dec shaam ki keyword post (Kendall: "traffic aana start ho jaye")
+
+Upar wali "Upcoming cars in India January 2027" sifarish RADD hai — woh
+intent /upcoming-cars/ hub ka hai (55 impression, pos 51.1), dusri post
+apne page se takrayegi. Shaam wali schedule ye section padh kar yahi
+keyword use kare, fresh check mein koi isse badi khabar aaye to hi badle.
+
+Fresh check (25 Dec shaam): Trends ka seedha dashboard nahi khula, isliye
+signal taaza khabar + pehle page se hai, saaf likha hai. Honda hike
+24 Dec ko aaya (up to ₹29,000, 1 Jan se), kul 15 brand January hike
+announce kar chuke — price-hike season abhi sabse garam hai, aur
+31 December tak sirf 6 din bache hain.
+
+### 3 candidate — click ki sambhavna ke hisaab se
+
+1. **buy car in December or wait for January** ⭐ FINAL
+   - Volume signal: exact volume number nahi mila (invent nahi). Signal
+     majboot hai — is sawal par pichle 1-3 din mein kai fresh post aayi
+     (carsidea, fuel4car, carsdig, torqly), matlab search abhi uth raha
+     hai; 15 brand ki hike + December discount dono taraf ka paisa hai.
+   - Pehla page: sirf chhoti sites (carsidea.com, fuel4car.com,
+     carsdig.com, dealer site shivagroup.co) — Autocar/CarWale/CarDekho
+     upar nahi. Booking-invoice wale roop par ek TOI Auto article hai,
+     baaki chhoti sites.
+   - Jeet kyun mumkin: sawal agle 6 din sabse zyada poochha jayega;
+     hamara price-hike cluster pehle se hai (tracker + Honda post +
+     January hike post) — nayi post unse link hogi, intent alag hai
+     (faisla, list nahi) isliye takraav nahi. Hamara farak: on-road +
+     EMI ka pura hisaab aur invoice wala jaal, jo chhoti sites aadha
+     deti hain.
+   - Title/angle: "Buy Car in December or Wait for January 2027? Price
+     Hike Maths" — seedha jawab upar, December discount vs January hike
+     vs resale-year table, ₹10 lakh car ka on-road/EMI example,
+     "booking December, invoice January = naya price" heading + FAQ,
+     dealer se likhit mein kya lena hai checklist. Tracker/Honda post
+     ko link, hub ko nahi takrana.
+   - Kamzori saaf: 1 January ke baad ye post thandi pad jayegi — tab
+     update karke "January price hike ke baad" angle ya retire. Ye
+     6-din ki khidki wala keyword hai, evergreen nahi.
+
+2. **best SUV under 15 lakh on road price**
+   - Volume signal: ₹15L sweet-spot budget, SUV sabse zyada bikti hai;
+     exact number nahi mila.
+   - Pehla page: zyadaatar chhoti sites (dynobhp, carkosh, carn wheels,
+     autoscoop), ek carandbike purani (99 din, ex-showroom). Carkosh
+     ka on-road Delhi page exact hai — wahi asal competition hai.
+   - Jeet kyun mumkin: evergreen asset, Creta post se link, January
+     hike se kuch variant ₹15L ke paar jayenge — wahi taaza angle.
+   - Title/angle: "Best SUV Under ₹15 Lakh On-Road Price: Variants That
+     Fit" — exact variant + EMI + safety.
+   - Kamzori: click aane mein samay lagega, aaj raat se traffic start
+     hone ki sambhavna candidate 1 se kam. Kal/parson ki shaam ke liye
+     rakho.
+
+3. **best car under 10 lakh on road price**
+   - Volume signal: sabse aam family budget, volume teeno mein sabse
+     bada hone ka andaza; exact number nahi mila.
+   - Pehla page: Autocar India ke 2 page upar hain + kai fresh chhoti
+     exact guide (autoscoop, letspickmycar, carbachat) — teeno mein
+     sabse sakht competition.
+   - Jeet kyun mumkin: lambi race mein on-road exact variant + EMI
+     farak kaam karega, first-car guide se link milega.
+   - Title/angle: "Best Car Under ₹10 Lakh On-Road Price: December
+     Picks, EMI" — sirf woh variant jo on-road ₹10L ke andar.
+   - Kamzori: nayi site abhi position 30-60 se shuru hogi, click der
+     se. Volume bada hai par traffic start karne ke liye aaj sahi nahi.
+
+### Faisla aur wajah
+
+**Aaj shaam: "buy car in December or wait for January"** — kyunki traffic
+start hone ke liye volume akela kaafi nahi; chahiye garam samay + kamzor
+pehla page + hamari maujooda taakat. Teeno yahi milte hain: 6 din ki
+khidki, pehle page par badi site nahi, aur price-hike cluster se link.
+Guarantee nahi — sambhavna teeno mein sabse zyada yahi hai, aur agar
+click na bhi aaye to post 31 Dec tak Discover/News angle se bhi chal
+sakti hai. Saath mein lazmi: /upcoming-cars/ hub fresh karo (Safari EV
+13 Jan reported + post link, Ioniq P 16 Jan unveil reported, updated
+25 Dec) — ye schedule mein pehle se hai.
+
+Alag se yaad: sabse jaldi click ka doosra raasta nayi post nahi,
+"used car buying checklist" (pos 11) ko improve karna hai — woh kaam
+hafta-bhar ke rank-sudhaar mein rakho, aaj shaam ki post isse alag hai.
