@@ -25,3 +25,5 @@ Use Car Bhaiya to prepare and compare, then confirm the final on-road price, loa
 ## Errors
 
 If you spot an error, please report it via our [Contact page](/contact/). How we handle corrections is described in our [Corrections Policy](/corrections-policy/).
+
+How we research and check articles is described in our [Editorial Policy](/editorial-policy/).

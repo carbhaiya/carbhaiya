@@ -91,3 +91,5 @@ In a society, take written permission before fitting. Without fixed parking, hom
 ## Verdict
 
 Home charging makes an electric car easy and cheap to run. Confirm parking, get permission in writing, check power load and take a fitting estimate. If all four are sorted, charging is a simple night routine. If charging is in doubt, solve that first — the car choice will become clearer.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Charging cost, society rules and electrical load limits vary by home and state. Take written permission where needed and get installation done by a qualified electrician; confirm charger compatibility with the car manufacturer. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

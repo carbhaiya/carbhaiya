@@ -39,4 +39,4 @@ We work to keep information accurate and current, but we do not guarantee that e
 
 ## Changes to these terms
 
-We may update these terms as the website evolves. The latest version will always be published on this page.
+We may update these terms as the website evolves. The latest version will always be published on this page. Last updated: 25 December 2026.

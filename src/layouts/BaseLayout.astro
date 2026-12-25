@@ -32,14 +32,24 @@ const imageUrl = new URL(image, site);
 const adsenseId = settings.adsensePublisherId.trim();
 const adsenseAccount = adsenseId ? (adsenseId.startsWith('ca-') ? adsenseId : `ca-${adsenseId}`) : '';
 const org = {
-  '@type': 'Organization', '@id': new URL('/#organization', site).href,
-  name: 'Car Bhaiya', url: site.href,
+  '@type': 'NewsMediaOrganization', '@id': new URL('/#organization', site).href,
+  name: 'Car Bhaiya', alternateName: 'carbhaiya.in', url: site.href,
+  slogan: 'Ask Bhaiya before you buy a car',
+  foundingDate: '2026-12-20',
   logo: { '@type': 'ImageObject', url: new URL('/images/logo.png', site).href, width: 512, height: 512 },
+  image: new URL('/images/default-cover.jpg', site).href,
   description: 'Car Bhaiya helps car buyers in India understand new cars, electric cars, prices and ownership costs with honest numbers and clear verdicts.',
+  areaServed: { '@type': 'Country', name: 'India' },
+  knowsAbout: ['Car prices in India', 'Upcoming car launches in India', 'Electric cars in India', 'Car loans and EMI', 'On-road price'],
+  sameAs: ['https://x.com/carbhaiya'],
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'editorial', url: new URL('/contact/', site).href, availableLanguage: ['en-IN'] }],
+  publishingPrinciples: new URL('/editorial-policy/', site).href,
+  correctionsPolicy: new URL('/corrections-policy/', site).href,
+  masthead: new URL('/author/car-bhaiya-editorial-team/', site).href,
   ...(settings.contactEmail ? { email: settings.contactEmail } : {}),
 };
 const website = {
-  '@type': 'WebSite', '@id': new URL('/#website', site).href, name: 'Car Bhaiya',
+  '@type': 'WebSite', '@id': new URL('/#website', site).href, name: 'Car Bhaiya', alternateName: 'carbhaiya.in',
   url: site.href, inLanguage: 'en-IN', publisher: { '@id': org['@id'] },
   potentialAction: {
     '@type': 'SearchAction',
@@ -55,11 +65,19 @@ if (type === 'article') {
     image: [{ '@type': 'ImageObject', url: imageUrl.href, width: 1200, height: 675 }],
     datePublished: pubDate?.toISOString(),
     dateModified: modifiedDate?.toISOString(),
-    author: { '@type': 'Organization', name: author, url: new URL('/author/car-bhaiya-editorial-team/', site).href },
+    author: { '@type': 'Organization', '@id': new URL('/author/car-bhaiya-editorial-team/#author', site).href, name: author, url: new URL('/author/car-bhaiya-editorial-team/', site).href, sameAs: ['https://x.com/carbhaiya'] },
     publisher: { '@id': org['@id'] },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
     inLanguage: 'en-IN', isAccessibleForFree: true,
     ...(category ? { articleSection: category } : {}),
+  });
+}
+if (type !== 'article') {
+  graph.push({
+    '@type': 'WebPage', '@id': canonical.href + '#webpage', url: canonical.href,
+    name: pageTitle, description, inLanguage: 'en-IN',
+    isPartOf: { '@id': website['@id'] }, publisher: { '@id': org['@id'] },
+    ...(modifiedDate ? { dateModified: modifiedDate.toISOString() } : {}),
   });
 }
 if (breadcrumbs.length) {
@@ -96,6 +114,8 @@ const year = new Date().getFullYear();
   {type === 'article' && modifiedDate && <meta property="article:modified_time" content={modifiedDate.toISOString()} />}
   {type === 'article' && category && <meta property="article:section" content={category} />}
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@carbhaiya" />
+  <meta name="twitter:creator" content="@carbhaiya" />
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={imageUrl} />
@@ -186,7 +206,7 @@ const year = new Date().getFullYear();
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="utility-bar"><div class="wrap">
     <span>{buildDate} · India</span>
-    <span class="utility-links"><a href="/about/">About</a><a href="/editorial-policy/">Editorial Policy</a><a href="/rss.xml">RSS</a></span>
+    <span class="utility-links"><a href="/about/">About</a><a href="/editorial-policy/">Editorial Policy</a><a href="https://x.com/carbhaiya" rel="me noopener" target="_blank">X @carbhaiya</a><a href="/rss.xml">RSS</a></span>
   </div></div>
   <header class="topbar"><div class="wrap">
     <a class="brand" href="/" aria-label="Car Bhaiya home">
@@ -212,6 +232,7 @@ const year = new Date().getFullYear();
       <div>
         <p class="footer-logo">Car <span>Bhaiya</span></p>
         <p>Simple, practical guidance for car buyers in India — prices, running costs, loans and ownership, explained clearly.</p>
+        <p><a href="https://x.com/carbhaiya" rel="me noopener" target="_blank">Follow Car Bhaiya on X (@carbhaiya)</a></p>
       </div>
       <nav aria-label="Topics">
         <p class="footer-head">Topics</p>

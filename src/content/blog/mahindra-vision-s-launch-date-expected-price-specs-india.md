@@ -96,4 +96,6 @@ It is expected to join the Scorpio family as a sub-4-metre SUV, sitting above th
 ### Which engines will the Vision S get?
 A 1.2-litre turbo-petrol and a 1.5-litre diesel are expected, similar to the XUV 3XO. Hybrid and electric versions are possible later on the same platform.
 
+See all upcoming Mahindra launches on our [Upcoming Mahindra Cars](/upcoming-mahindra-cars/) page.
+
 *Representative image — Mahindra has not released full photos of the production Vision S yet; we will update this post with official images after the February event. Confirmed facts are marked as confirmed. Date, price, engines and features are expected figures from industry reports, checked on 22 December 2026.*

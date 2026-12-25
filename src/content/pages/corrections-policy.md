@@ -17,7 +17,7 @@ If you find an error in an article — a wrong price, an outdated rule, a broken
 
 ## How we respond
 
-- We review every genuine correction request.
+- We review every genuine correction request, normally within two working days.
 - If the article is wrong, we fix it promptly and update the article's "Updated" date.
 - For a significant error (for example, a wrong price or a misleading claim), we add a short correction note in the article explaining what changed.
 - Small fixes such as typos or formatting are made without a note.

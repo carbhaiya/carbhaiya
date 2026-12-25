@@ -123,3 +123,5 @@ Buying in 2027? Check gearbox options on upcoming models in our [Upcoming Cars h
 ## Verdict
 
 Pick an automatic if city traffic and comfort matter most and your budget allows it. Pick a manual if budget and highway driving matter most. Test-drive both on your daily route, compare on-road price and EMI, then decide — daily comfort beats a one-time saving.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Mileage and price differences vary by model and variant — compare the official figures for the exact variants you are choosing between, and test-drive both before deciding. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

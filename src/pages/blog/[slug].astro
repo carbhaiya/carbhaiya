@@ -73,7 +73,7 @@ const older = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
     </nav>
   )}
   <Content />
-  <div class="notice"><strong>Note:</strong> Car prices, offers and launch dates can change by city and variant. Please confirm the final on-road price with your local dealer before booking. Found an error? See our <a href="/corrections-policy/">Corrections Policy</a>.</div>
+  <div class="notice"><strong>How to trust this article:</strong> Confirmed facts are separated from expected prices and dates, and the source and image credit are stated in the article. Car prices, offers and launch dates can change by city and variant, so confirm the final on-road price with your local dealer before booking. Read our <a href="/editorial-policy/">Editorial Policy</a>, and if you find an error, tell us via the <a href="/contact/">Contact page</a> — see our <a href="/corrections-policy/">Corrections Policy</a>.</div>
   {post.data.tags.length > 0 && (
     <p class="tag-list">{post.data.tags.map((t) => <a class="pill" href={`/search/?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
   )}
@@ -86,7 +86,7 @@ const older = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
     <img src="/images/logo-144.webp" alt="Car Bhaiya logo" width="72" height="72" loading="lazy" />
     <div>
       <h3><a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a></h3>
-      <p>We research and write practical car-buying guides for India — prices, running costs, loans and ownership — with verified facts and honest numbers. Read our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+      <p>We research and write practical car-buying guides for India — prices, running costs, loans and ownership — with verified facts and honest numbers. Read our <a href="/editorial-policy/">Editorial Policy</a> or follow <a href="https://x.com/carbhaiya" rel="me noopener" target="_blank">@carbhaiya on X</a>.</p>
     </div>
   </aside>
   {(newer || older) && (

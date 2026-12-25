@@ -120,3 +120,5 @@ New electric options are coming in 2027 — see the [Mahindra Beacon](/blog/mahi
 ## Verdict
 
 High driving plus home charging: electric wins clearly on running cost. Low driving, no home charging, or frequent long trips: petrol is more practical. Run your own numbers, compare on-road prices, then decide.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Running-cost figures are worked examples using the fuel and electricity prices stated in the article. Your result will differ with local prices, driving pattern and charging mix — run your own numbers in our calculators. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

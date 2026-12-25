@@ -115,3 +115,5 @@ New car prices are rising from January 2027 (see our [price hike news](/blog/car
 ## Verdict
 
 A used car is smart when condition, papers and price all check out. Inspect in daylight, verify originals, confirm RTO steps, let repair costs shape your offer. Seller resisting checks? Walk away.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

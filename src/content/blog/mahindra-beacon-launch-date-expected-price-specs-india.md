@@ -84,4 +84,6 @@ Seven seats. Mahindra has confirmed this, along with a length of over 4.7 metres
 ### What range will the Mahindra Beacon give?
 Not confirmed yet. With an expected 79 kWh battery, the lab claim could be around 650–679 km. Real-world range will be lower.
 
+See all upcoming Mahindra launches on our [Upcoming Mahindra Cars](/upcoming-mahindra-cars/) page.
+
 *Representative image — Mahindra has not released full photos of the Beacon yet; we will update this post with official images after the 11 January unveil. Prices, battery and range above are expected figures from industry reports, checked on 21 December 2026. Confirmed facts are marked as confirmed.*

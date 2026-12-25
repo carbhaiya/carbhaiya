@@ -107,3 +107,5 @@ Fewer moving parts and no oil changes can cut routine items, but tyres, suspensi
 ## Verdict
 
 Maintenance is predictable if you budget: list yearly heads, average big expenses, save monthly. No ambush bills, a safer car, and better resale value.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Service and parts costs vary by model, city and workshop. Figures here are planning estimates, not quotes — check your car's service schedule and take a written estimate before authorising work. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
