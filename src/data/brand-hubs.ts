@@ -93,6 +93,7 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'maruti', brand: 'Maruti Suzuki', image: '/images/upcoming-maruti-cars-2027-v2.jpg',
     intro: 'Maruti Suzuki has six launches and updates expected in 2027, from a Wagon R facelift under ₹7 lakh to a new electric UV. The Grand Vitara facelift and Jimny update come first, early in the year. Below is every expected Maruti launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
+      'Brezza ZXi+ AT and Victoris ZXi+ (O) MT: book a 2027 car at 2026 prices by 29 Dec 2026, before the up to ₹30,000 January hike — read our offer check.',
       'Maruti Grand Vitara facelift expected in Q1 2027 at ₹10–20 lakh; EMI from ₹16,607/month, Level 2 ADAS expected.',
       'Maruti Jimny update expected in Q1 2027 at ₹13–16 lakh; EMI from ₹21,589/month.',
       'New Maruti electric UV (YMC) and Y43 small SUV expected in Q3 2027, from ₹18 lakh and ₹6.5 lakh.',
