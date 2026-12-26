@@ -284,3 +284,4 @@ Har nayi post mein lazmi, publish se pehle tick karo:
 - Schema/template se auto aata hai (NewsMediaOrganization, sameAs X, author, breadcrumb) — template mat todo; headline/number/image teeno ek dusre se milte hon.
 - Galti mile to Corrections Policy ke hisaab se theek karo + updated date; badi galti par correction note.
 - Sach yaad rakho: trust samay + lagatar sahi post se banta hai, koi shortcut/guarantee nahi.
+- PEOPLE ALSO ASK RULE (Kendall, 26 Dec 2026): Har article likhte waqt Google ke "People also ask" wale asal sawal utha kar post ke FAQ/heading mein lagao — jaise "What is the new Toyota coming out in 2027?", "Will there be a next generation Toyota Fortuner?", "How much is a Toyota Fortuner 2027?" Ye asal logon ke sawal hain, inka seedha jawab post mein do. Saath mein hamesha dhyan rakho: jo car trending mein hai, usi par high volume ke saath post banao — trending car + high volume keyword, dono ek saath.
