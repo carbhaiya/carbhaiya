@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '25 December 2026';
+export const UPDATED = '26 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -19,13 +19,13 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'mahindra', brand: 'Mahindra', image: '/images/upcoming-mahindra-cars-2027-v2.jpg',
     intro: 'Mahindra has a busy 2027. The Beacon electric SUV is unveiled on 11 January 2027, the Vision S small Scorpio is reported for 12 February 2027, and a Scorpio pickup follows by April. Below is every big expected Mahindra launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final — Mahindra confirms them only at launch.',
     highlights: [
-      'Mahindra Beacon (BE 07) EV unveiled 11 January 2027; expected price ₹25–32 lakh, EMI from ₹41,517/month.',
+      'Mahindra Beacon (BE 07) EV unveiled 11 January 2027; expected price ₹25–32 lakh, EMI from ₹41,517/month. Spy shots reported 25 Dec show 5 screens and digital mirrors — see our Beacon spied post.',
       'Mahindra Vision S (small Scorpio) reported for 12 February 2027; expected ₹9–15 lakh, EMI from ₹14,946/month.',
       'Scorpio Lifestyler pickup expected by April 2027, starting below ₹19.79 lakh (Mahindra has indicated this price).',
       'Scorpio N EMI with ₹5 lakh down payment: Z6 diesel about ₹30,325/month before the January 2027 hike of up to 3.5% — see our Scorpio N EMI guide.',
     ],
     cars: [
-      { name: 'Mahindra Beacon (BE 07)', segment: 'Electric SUV, 7 seats', fuel: 'Electric', price: '₹25–32 lakh', launch: 'Unveil 11 Jan 2027; launch in first half of 2027', emi: '₹41,517', line: 'Mahindra has named its BE 07 flagship EV the Beacon. It sits above the BE 6 and will take on the Tata Harrier EV.', post: '/blog/mahindra-beacon-launch-date-expected-price-specs-india/', postLabel: 'Read our Beacon launch guide' },
+      { name: 'Mahindra Beacon (BE 07)', segment: 'Electric SUV, 7 seats', fuel: 'Electric', price: '₹25–32 lakh', launch: 'Unveil 11 Jan 2027; launch in first half of 2027', emi: '₹41,517', line: 'Mahindra has named its BE 07 flagship EV the Beacon. Spy shots reported 25 Dec show 5 screens and camera-based digital mirrors (not confirmed by Mahindra).', post: '/blog/mahindra-beacon-spied-5-screens-digital-mirrors-price-emi-india/', postLabel: 'Read our Beacon spied post' },
       { name: 'Mahindra Vision S (small Scorpio)', segment: 'Compact SUV', fuel: 'Petrol / diesel', price: '₹9–15 lakh', launch: '12 February 2027 (reported)', emi: '₹14,946', line: 'A boxy sub-4-metre SUV above the XUV 3XO, first on the new NU_IQ platform, with a long 2,665mm wheelbase for its size.', post: '/blog/mahindra-vision-s-launch-date-expected-price-specs-india/', postLabel: 'Read our Vision S launch guide' },
       { name: 'Mahindra Scorpio Lifestyler', segment: 'Lifestyle pickup', fuel: 'Petrol / diesel', price: 'Below ₹19.79 lakh (start)', launch: 'By April 2027 (expected)', emi: '₹32,865', line: 'A double-cab pickup based on the Scorpio N. Mahindra has indicated it will start below ₹19.79 lakh, which no rival pickup matches.' },
       { name: 'Mahindra Scorpio N update', segment: 'SUV, 6/7 seats', fuel: 'Petrol / diesel', price: '₹14–26 lakh', launch: 'Q3 2027 (expected)', emi: '₹23,249', line: 'A mechanical update is expected, with chassis parts from the Thar Roxx. The cabin was already upgraded in the 2026 facelift.' },
