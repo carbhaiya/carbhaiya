@@ -1,12 +1,12 @@
 ---
-title: "Hyundai Ioniq P Launch Date, Expected Price, Specs"
-description: "Hyundai Ioniq P is reported to debut on 16 January 2027. Expected price ₹9.79–12.99 lakh, EMI from ₹16,258 a month, battery and wait-or-buy verdict inside."
+title: "Hyundai Ioniq P Cabin Spotted: 16 Jan Debut, ₹12–17 Lakh"
+description: "Hyundai Ioniq P cabin spotted with a big Pleos screen. Debut 16 January 2027, expected price ₹12–17 lakh, EMI from ₹19,928. Full details inside."
 pubDate: 2026-12-23T15:14:00+05:30
-updatedDate: 2026-12-23
+updatedDate: 2026-12-26
 category: Upcoming Cars
-tags: [hyundai ioniq p, hyundai ioniq p india, ioniq p launch date, compact electric suv india, upcoming cars, hyundai ev]
-image: /images/hyundai-ioniq-p-india-2027.jpg
-imageAlt: "Representative image of a teal boxy compact electric SUV with a Hyundai Ioniq P 16 January 2027 banner"
+tags: [hyundai ioniq p, hyundai ioniq p price, hyundai ioniq p cabin spotted, ioniq p launch date, compact electric suv india, upcoming cars, hyundai ev]
+image: /images/hyundai-ioniq-p-cabin-spotted-2027.jpg
+imageAlt: "Representative image of a teal boxy compact electric SUV with a red Cabin Spotted 16 Jan 2027 banner"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -14,69 +14,85 @@ featured: true
 
 **Highlights**
 
-- The **Hyundai Ioniq P** is reported to be unveiled in India on **16 January 2027**. Hyundai has confirmed a made-for-India mass-market EV for early 2027, but it has not officially announced this date or the final name yet.
-- The expected price is **₹9.79–12.99 lakh ex-showroom**. Ex-showroom means the price of the car alone, before road tax and insurance.
-- At ₹9.79 lakh, the EMI works out to about **₹16,258 a month** with 20% down payment, a 5-year loan and 9% interest. Prices may only be announced at the Bharat Mobility Global Expo in February 2027.
+- **Cabin spotted:** A camouflaged Hyundai Ioniq P test car was filmed in Delhi on 24 December, and the cabin is visible for the first time. There is a large central touchscreen and a slim digital driver display on top of the dashboard.
+- **Big screen confirmed in spirit:** The screen looks like Hyundai's new **Pleos Connect** system. Hyundai has confirmed the car will get a next-generation infotainment system and **Level 2 ADAS** — driver-help systems like auto braking and lane assist.
+- **16 January 2027 debut:** Hyundai has confirmed the compact electric SUV will debut in India on **16 January 2027**, just 21 days from now. Expected price is now **₹12–17 lakh ex-showroom**, so EMI starts at about **₹19,928 a month** with 20% down payment, a 5-year loan and 9% interest.
 
-Here is the short answer. If you want a small electric SUV and can wait till January, wait for the Ioniq P reveal — Hyundai's first sub-4-metre EV for India could undercut bigger EVs by a wide margin. If you need a car this month, buy what is on sale today, because the final price is still not confirmed.
+Here is the short answer. The Hyundai Ioniq P is no longer just a name on a launch list — its cabin has been spotted, the debut date is confirmed, and the price band buyers should plan for has moved up. If you want a small electric SUV and can wait three weeks, wait for the 16 January reveal. If you need a car this month, buy what is on sale today, because the final price is still not announced.
 
 | Hyundai Ioniq P — quick facts | Detail |
 |---|---|
-| India debut | 16 January 2027 (reported; not officially announced) |
-| Expected price | ₹9.79–12.99 lakh ex-showroom (expected) |
-| EMI from | About ₹16,258/month (20% down, 5 years, 9%, on ₹9.79 lakh) |
-| Body style | Sub-4-metre compact electric SUV, 5 seats expected |
+| India debut | 16 January 2027 (confirmed by Hyundai, reported 24 December) |
+| Cabin | Spotted 24 December in Delhi; large touchscreen, slim driver display |
+| Screen system | Pleos Connect expected; next-generation infotainment confirmed |
+| Safety help | Level 2 ADAS confirmed by Hyundai |
+| Expected price | ₹12–17 lakh ex-showroom (expected; earlier estimates were lower) |
+| EMI from | About ₹19,928/month (20% down, 5 years, 9%, on ₹12 lakh) |
+| Body style | Sub-4-metre compact electric SUV, boxy shape, roof rails |
 | Battery | Standard Range and Long Range versions reported; about 42kWh and 49kWh expected |
-| Features | Level 2 ADAS reported — ADAS means driver-help systems like auto braking and lane assist |
-| Price announcement | Possibly at the Bharat Mobility Global Expo, 4–9 February 2027 (reported) |
-| Status | Name trademarked; date, price and specs expected |
+| Status | Debut confirmed; final name, price and range not announced |
 
-## Hyundai Ioniq P launch timeline
+## Hyundai Ioniq P cabin spotted: what the video shows
 
-Hyundai has told investors it will launch a mass-market EV in India in the January–March 2027 quarter. Reports now put the unveiling on **16 January 2027**, with a public showing and possibly the price announcement at the Bharat Mobility Global Expo from 4 to 9 February 2027.
+The test car was filmed at night in Delhi, still fully covered in camouflage. Through the front window you can see a large screen in the middle of the dashboard, with a row of app icons along the bottom, and a slim digital display for the driver above it.
 
-The car, codenamed HE1i, is expected to be built at Hyundai's Sriperumbudur plant in Tamil Nadu. It will sit below the Creta Electric and become Hyundai's most affordable EV in India. The Ioniq P name has been trademarked in India, but Hyundai has not confirmed it officially, so treat the name as reported, not final.
+That layout matches **Pleos Connect**, the new system Hyundai uses on its global cars. Pleos runs on Android Automotive OS, which means the software is built into the car and does not need your phone to work. The screen is split into three parts — driving information, apps, and shortcuts at the bottom. Physical shortcut keys below the screen are expected to stay, which is good news: you will not have to tap through menus for every small thing.
 
-## Battery, range and features to expect
+Hyundai has not named the system for India yet, so treat Pleos as expected, not confirmed. What Hyundai has confirmed is a next-generation infotainment system and Level 2 ADAS. If Pleos does come, the Ioniq P could be the first Hyundai in India to get it.
 
-Reports say the Ioniq P will come in **Standard Range and Long Range** versions, with battery packs of about **42kWh and 49kWh** expected. Hyundai has not released official range figures yet, so we will not guess a kilometre number here — we will update this post when Hyundai shares certified figures.
+## Launch timeline: 16 January debut
 
-Level 2 ADAS is reported for higher variants. That usually means adaptive cruise control, lane-keep assist and automatic emergency braking. A boxy, upright SUV shape like the Exter is expected, which is good news for headroom in a small car.
+Hyundai has confirmed the debut on **16 January 2027**. The car will be Hyundai's first compact all-electric model for India and will sit below the Creta Electric. It is expected to be built at Hyundai's Sriperumbudur plant in Tamil Nadu, on a dedicated electric platform, with a boxy, upright shape and short overhangs — good news for headroom in a small car.
 
-## Expected price, on-road cost and EMI
+The Ioniq P name has been trademarked in India. Prices may follow after the debut, possibly around the Bharat Mobility Global Expo in February 2027, so do not expect a final price list on 16 January itself.
 
-The expected ex-showroom price is **₹9.79–12.99 lakh**. One honest warning: some listings put the band higher, at ₹12–17.50 lakh. Until Hyundai announces prices, plan with the higher number in mind and treat anything lower as a bonus.
+## Battery and range: what to expect
 
-For the loan maths at the lower estimate: 20% down payment on ₹9.79 lakh is **₹1,95,800**. A 5-year loan at 9% interest then gives an EMI of about **₹16,258 a month**. At the top of the expected range, ₹12.99 lakh, the down payment is ₹2,59,800 and the EMI about **₹21,572 a month**. If the price instead starts at ₹12 lakh, expect an EMI of about ₹19,928 a month on the same terms.
+Reports say the Ioniq P will come in **Standard Range and Long Range** versions, with battery packs of about **42kWh and 49kWh** expected. Hyundai India has said the battery cells will come from Svolt for the first batches and from Exide later. Official range figures are not out yet, so we will not guess a kilometre number here — we will update this post when Hyundai shares certified figures.
+
+## Hyundai Ioniq P price and EMI: plan for ₹12–17 lakh
+
+This is the biggest change for buyers. Earlier estimates put the Ioniq P at ₹9.79–12.99 lakh. Fresh reports after the cabin sighting now expect **₹12–17 lakh ex-showroom**. Ex-showroom means the price of the car alone, before road tax and insurance. Plan with the higher band in mind and treat anything lower as a bonus.
+
+The loan maths on the new band, with 20% down payment, a 5-year loan and 9% interest:
+
+- At **₹12 lakh**: down payment ₹2,40,000, EMI about **₹19,928 a month**
+- At **₹17 lakh**: down payment ₹3,40,000, EMI about **₹28,231 a month**
 
 On-road price will be higher after road tax and insurance, and the exact figure changes by state. Use our [on-road price calculator](/tools/on-road-price-calculator/) with your state's tax rate, check your loan with the [EMI calculator](/tools/emi-calculator/), and compare running costs in the [petrol vs EV calculator](/tools/petrol-vs-ev-calculator/). Our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) shows how much you save per kilometre if you can charge at home.
 
 ## Rivals: Punch EV, Nexon EV and Windsor
 
-- **Tata Punch EV:** the small EV to beat on price today. The Ioniq P is expected to be bigger and, if the ₹9.79 lakh starting estimate holds, close on price.
-- **Tata Nexon EV:** a bigger, proven compact EV, but priced above where the Ioniq P is expected to start. A new-generation Nexon EV is also expected in early 2027.
-- **MG Windsor:** strong on cabin space and value. The Ioniq P's case will rest on Hyundai's service network and final pricing.
+- **Tata Punch EV:** the small EV to beat on price today. At ₹12 lakh expected, the Ioniq P will cost more, so its bigger cabin and Hyundai service network will have to justify the gap.
+- **Tata Nexon EV:** a bigger, proven compact EV. A new-generation Nexon EV is also expected in early 2027, so January and February could get crowded.
+- **MG Windsor:** strong on cabin space and value. The Ioniq P's case will rest on its new screen, Level 2 ADAS and final pricing.
 
-You can track all of Hyundai's 2027 plans on our [upcoming Hyundai cars page](/upcoming-hyundai-cars/), and see which brands are raising prices next month in our [January 2027 price hike tracker](/car-price-hike-january-2027/).
+You can track all of Hyundai's 2027 plans on our [upcoming Hyundai cars page](/upcoming-hyundai-cars/), see every launch in one place on our [upcoming cars page](/upcoming-cars/), and check which brands are raising prices next month in our [January 2027 price hike tracker](/car-price-hike-january-2027/).
 
 ## Our verdict: wait or buy now?
 
-**Wait for the Ioniq P if** you want a compact EV, you can charge at home, and you can hold on till the 16 January reveal and February prices. Even at ₹12 lakh, it would be Hyundai's cheapest EV in India.
+**Wait for the Ioniq P if** you want a compact EV, you can charge at home, and you can hold on till the 16 January reveal. The cabin, screen and ADAS news makes it look like a serious, well-equipped car — just budget ₹12 lakh or more, not under ₹10 lakh.
 
 **Buy now if** you need a car this month, you cannot charge at home, or a December discount on a petrol SUV beats waiting for an unconfirmed price. Do not pay any booking amount until Hyundai confirms the price and delivery time in writing.
 
 ## Hyundai Ioniq P: common questions
 
+### What was spotted inside the Hyundai Ioniq P cabin?
+A large central touchscreen with app icons along the bottom and a slim digital driver display. The layout looks like Hyundai's Pleos Connect system, though Hyundai has not named the India system yet.
+
 ### When will the Hyundai Ioniq P launch in India?
-Reports say it will be unveiled on 16 January 2027, with prices possibly announced at the Bharat Mobility Global Expo in February 2027. Hyundai has confirmed an early-2027 mass-market EV but not this exact date.
+Hyundai has confirmed the debut on 16 January 2027. Prices are expected after the debut, possibly around the Bharat Mobility Global Expo in February 2027.
 
 ### What is the expected price of the Hyundai Ioniq P?
-₹9.79–12.99 lakh ex-showroom is the main estimate. Some listings put it at ₹12–17.50 lakh, so the final price could be higher than the headline estimate.
+Fresh reports expect ₹12–17 lakh ex-showroom. Earlier estimates of ₹9.79–12.99 lakh now look too low, so plan for ₹12 lakh and above.
 
 ### What is the EMI for the Hyundai Ioniq P?
-At the expected ₹9.79 lakh starting price, with 20% down payment (₹1,95,800), a 5-year loan at 9% interest gives an EMI of about ₹16,258 a month.
+At the expected ₹12 lakh starting price, with 20% down payment (₹2,40,000), a 5-year loan at 9% interest gives an EMI of about ₹19,928 a month. At ₹17 lakh it is about ₹28,231 a month.
+
+### Will the Hyundai Ioniq P get Level 2 ADAS?
+Yes — Hyundai has confirmed a Level 2 ADAS suite, which usually means adaptive cruise control, lane-keep assist and automatic emergency braking. Which variants get it is not announced yet.
 
 ### What battery will the Ioniq P get?
 Standard Range and Long Range versions are reported, with about 42kWh and 49kWh battery packs expected. Official range figures are not out yet.
 
-*Representative image — Hyundai has not released official Ioniq P photos yet; we will update this post with official images when they arrive. Debut date and price are reported and expected figures from industry sources, checked on 23 December 2026. EMI figures are our calculations with the assumptions stated above.*
+*Representative image — Hyundai has not released official Ioniq P photos yet, and spy photos are not copied here; we will update this post with official images when they arrive. Cabin and debut details are from reports published on 24 December 2026 ([Autocar India](https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682) and [CarDekho](https://www.cardekho.com/news/spy-shots/hyundai-ioniq-p-spied-in-india-with-a-big-screen-could-debut-pleos-before-the-creta-37186.htm)); price and battery figures are expected, not announced. EMI figures are our calculations with the assumptions stated above. Updated 26 December 2026.*

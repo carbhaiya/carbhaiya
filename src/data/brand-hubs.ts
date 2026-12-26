@@ -71,19 +71,19 @@ export const BRAND_HUBS: BrandHub[] = [
     intro: 'Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. Below is every expected Hyundai launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
     highlights: [
       'Hyundai Bayon CNG confirmed for January 2027; expected ₹11–15 lakh, EMI from ₹18,267/month.',
-      'Hyundai Ioniq P compact EV expected in Q1 2027 at ₹9.79–12.99 lakh; EMI from ₹16,258/month.',
+      'Hyundai Ioniq P cabin spotted in Delhi; debut 16 January 2027 confirmed, expected ₹12–17 lakh, EMI from ₹19,928/month.',
       'Third-generation Hyundai Creta expected by mid-2027 at ₹11–21 lakh, with a strong hybrid expected.',
     ],
     cars: [
       { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027 (confirmed by Hyundai)', emi: '₹18,267', line: 'Hyundai\'s first CNG mid-size SUV. Hyundai confirmed the January 2027 timing; the price is still an estimate.' },
-      { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹9.79–12.99 lakh', launch: '16 January 2027 unveil (reported)', emi: '₹16,258', line: 'Hyundai\'s made-for-India compact EV below the Creta Electric, with 42kWh and 49kWh battery options expected. Full launch date, price and EMI guide: /blog/hyundai-ioniq-p-launch-date-expected-price-specs-india/' },
+      { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹12–17 lakh', launch: '16 January 2027 debut (confirmed)', emi: '₹19,928', line: 'Cabin spotted in Delhi on 24 December with a big Pleos screen and Level 2 ADAS confirmed. Full cabin, price and EMI guide: /blog/hyundai-ioniq-p-launch-date-expected-price-specs-india/' },
       { name: 'Third-gen Hyundai Creta', segment: 'Mid-size SUV', fuel: 'Petrol / diesel / hybrid', price: '₹11–21 lakh', launch: 'Q2 2027 (expected)', emi: '₹18,267', line: 'A bigger new-generation Creta with a strong hybrid expected to join petrol and diesel. Hyundai has given no date yet.' },
       { name: 'Next-gen Hyundai i10', segment: 'Hatchback', fuel: 'Petrol / CNG', price: '₹5.8–8.5 lakh', launch: 'Q4 2027 (expected)', emi: '₹9,632', line: 'A new small hatchback to replace the Grand i10 Nios. Hyundai has confirmed the car for India; details are still scarce.' },
     ],
     verdict: 'Wait if you want low running cost — the Bayon CNG in January and the Ioniq P EV are both close. Creta buyers who can wait till mid-2027 get a bigger car with a hybrid option. Buy now if you need a car this month, because January price hikes are coming and only the Bayon CNG timing is confirmed.',
     faqs: [
       { q: 'Which Hyundai car launches first in 2027?', a: 'The Hyundai Bayon CNG, confirmed by Hyundai for January 2027. The Ioniq P electric SUV is expected in the same quarter.' },
-      { q: 'What is the expected price of the Hyundai Ioniq P?', a: 'Reports put the Ioniq P at ₹9.79–12.99 lakh ex-showroom. At ₹9.79 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹16,258/month.' },
+      { q: 'What is the expected price of the Hyundai Ioniq P?', a: 'Reports now put the Ioniq P at ₹12–17 lakh ex-showroom. At ₹12 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹19,928/month.' },
       { q: 'When is the new Hyundai Creta coming?', a: 'The third-generation Creta is expected by mid-2027 (Q2) at ₹11–21 lakh, with a strong hybrid expected. Hyundai has not confirmed the date or price.' },
       { q: 'Are these Hyundai prices final?', a: 'No. Hyundai has confirmed only the Bayon CNG timing and that a new i10 is coming. All prices here are expected estimates and final prices come at launch.' },
       { q: 'Bayon CNG or Ioniq P — which should I wait for?', a: 'Pick the Bayon CNG if you drive long distances and have CNG pumps nearby. Pick the Ioniq P if you can charge at home and mostly drive in the city — running cost will be lower.' },
