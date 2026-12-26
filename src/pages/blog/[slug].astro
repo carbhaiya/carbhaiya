@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection, render } from 'astro:content';
-import { categorySlug, fmtDate, readingTime } from '../../lib/site';
+import { categorySlug, fmtDate, fmtDateTimeIST, readingTime } from '../../lib/site';
 import { webpSrcset } from '../../lib/images';
 
 export async function getStaticPaths() {
@@ -55,7 +55,7 @@ const older = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
   <div class="byline">
     <img class="byline-avatar" src="/images/logo-144.webp" alt="Car Bhaiya Editorial Team" width="40" height="40" loading="lazy" />
     <span>By <a href="/author/car-bhaiya-editorial-team/" rel="author">{post.data.author}</a></span>
-    <span>Published <time datetime={post.data.pubDate.toISOString()}>{fmtDate(post.data.pubDate)}</time></span>
+    <span>Published <time datetime={post.data.pubDate.toISOString()}>{fmtDateTimeIST(post.data.pubDate)}</time></span>
     {showUpdated && <span>Updated <time datetime={updated.toISOString()}>{fmtDate(updated)}</time></span>}
     <span>{minutes} min read</span>
   </div>

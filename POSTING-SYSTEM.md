@@ -285,3 +285,14 @@ Har nayi post mein lazmi, publish se pehle tick karo:
 - Galti mile to Corrections Policy ke hisaab se theek karo + updated date; badi galti par correction note.
 - Sach yaad rakho: trust samay + lagatar sahi post se banta hai, koi shortcut/guarantee nahi.
 - PEOPLE ALSO ASK RULE (Kendall, 26 Dec 2026): Har article likhte waqt Google ke "People also ask" wale asal sawal utha kar post ke FAQ/heading mein lagao — jaise "What is the new Toyota coming out in 2027?", "Will there be a next generation Toyota Fortuner?", "How much is a Toyota Fortuner 2027?" Ye asal logon ke sawal hain, inka seedha jawab post mein do. Saath mein hamesha dhyan rakho: jo car trending mein hai, usi par high volume ke saath post banao — trending car + high volume keyword, dono ek saath.
+
+## DISCOVER CHECKLIST — har post se pehle lazmi (Kendall, 26 Dec 2026: "discover par thoda aur dhyan do")
+26 Dec audit: technical base sahi hai (max-image-preview:large, 1200x675 OG/schema image, NewsArticle, author/date, news sitemap, fast page). Asal kamiyan headline/image/topic ki hain. Har post publish se pehle ye 7 check pass kare, ek bhi fail to pehle theek karo:
+1. FRESH TOPIC: aaj ki khabar/launch/price-change ho, Trends mein car garam ho. 48 ghante se purani khabar Discover ke liye thandi hai — naya angle (price/EMI/verdict) lazmi.
+2. HEADLINE: 50-75 character, model ka naam + ek pakka number (price/date/range) headline mein hi, main baat chhupao mat, clickbait/sensational shabd nahi. Sirf "Launch Date, Expected Price, Specs" wala generic title kamzor hai — number jodo (badi sites: "Mahindra Beacon (BE 07): Debut 11 Jan 2027, Price ₹18-35 Lakh").
+3. IMAGE: 1200x675 (16:9) se chhoti kabhi nahi, car badi aur saaf, phone thumbnail par pehchan aaye. Banner bold rang ka (safed patti kabhi nahi) lekin text kam — 2-4 shabd/ek number, poori headline image par mat likho (Google text-heavy image se mana karta hai). WebP variants lazmi.
+4. OG/SCHEMA: og:image wahi 1200px JPG, schema image wahi, category sahi (Car News/Upcoming Cars/Electric Cars = NewsArticle auto). Live page par teeno verify karo.
+5. DATE/AUTHOR: pubDate mein IST time lazmi, byline mein date+time dikhta hai (template auto) — purani date par nayi post kabhi nahi, update ho to updatedDate sach wala.
+6. DESCRIPTION: 120-160 character, headline ki baat aage badhaye, number ke saath — yahi Discover card ke neeche dikhta hai.
+7. SPEED: hero image fetchpriority high + WebP srcset (template auto), image file ~200KB se zyada bhari nahi.
+Sach: ye sab eligibility aur presentation pakka karta hai, Discover mein jaana Google ke bharose/samay par hai — guarantee kabhi nahi. Kendall ke screenshot sirf training hain, topic unse nahi chunna.

@@ -7,7 +7,9 @@ export const CATEGORY_INFO: Record<string, string> = {
   'Buying Guide': 'Step-by-step car buying guides for India: budgets, on-road prices, loans, variants and first-car decisions.',
   'Car Tips': 'Practical car ownership tips for India — insurance, maintenance, mileage and everyday driving decisions.',
 };
-export const fmtDate = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+export const fmtDate = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
+// Discover/News freshness: byline mein date ke saath IST time bhi (26 Dec 2026 audit)
+export const fmtDateTimeIST = (d: Date) => d.toLocaleString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
 export const fmtDateShort = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 export function readingTime(body: string | undefined): number {
   const words = (body ?? '').split(/\s+/).filter(Boolean).length;
