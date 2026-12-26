@@ -296,3 +296,4 @@ Har nayi post mein lazmi, publish se pehle tick karo:
 6. DESCRIPTION: 120-160 character, headline ki baat aage badhaye, number ke saath — yahi Discover card ke neeche dikhta hai.
 7. SPEED: hero image fetchpriority high + WebP srcset (template auto), image file ~200KB se zyada bhari nahi.
 Sach: ye sab eligibility aur presentation pakka karta hai, Discover mein jaana Google ke bharose/samay par hai — guarantee kabhi nahi. Kendall ke screenshot sirf training hain, topic unse nahi chunna.
+- DISCOVER TARGET (Kendall, 26 Dec 2026): Agle 5 din (26-31 Dec 2026) ka target hai kisi bhi post ko Discover mein bhejna. Har post Discover-first: taaza trending khabar sabse pehle, headline mein pakka number, badi bold image (text kam), People Also Ask sawal, trending car + high volume. Roz Search Console mein Discover report check karo aur Kendall ko sach batao — guarantee nahi, lekin poori koshish har post par.
