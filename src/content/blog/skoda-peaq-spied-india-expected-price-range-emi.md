@@ -1,6 +1,6 @@
 ---
 title: "Skoda Peaq Spied in India: 647km Range, Expected Price, EMI"
-description: "Skoda Peaq 7-seat electric SUV spied in India for the first time. Expected price ₹60–70 lakh, up to 647km range, EMI from ₹99,640. What is confirmed and what is not."
+description: "Skoda Peaq spied in India: expected price ₹60–70 lakh, up to 647km range, EMI from ₹99,640. What is confirmed and what is still expected."
 pubDate: 2026-12-25T07:30:00+05:30
 updatedDate: 2026-12-25
 category: Car News

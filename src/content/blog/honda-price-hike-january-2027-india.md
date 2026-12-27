@@ -1,6 +1,6 @@
 ---
 title: "Honda Price Hike: Up to ₹29,000 From 1 January 2027"
-description: "Honda Cars India will raise prices by up to ₹29,000 from 1 January 2027. What it means for Amaze, City and Elevate on-road price and EMI, and whether to buy in December."
+description: "Honda price hike up to ₹29,000 from 1 January 2027. Amaze, City and Elevate on-road price, EMI impact and buy-now-or-wait verdict."
 pubDate: 2026-12-24T15:15:00+05:30
 updatedDate: 2026-12-24
 category: Car News

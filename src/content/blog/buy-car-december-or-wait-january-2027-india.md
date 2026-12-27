@@ -1,8 +1,8 @@
 ---
-title: "Buy Car in December or Wait for January 2027?"
-description: "Buy a car in December 2026 or wait for January 2027? December discounts vs the January price hike, with on-road and EMI maths on a ₹10 lakh car and the invoice trap."
+title: "Car Price Hike January 2027: December Saves ₹88,800"
+description: "Car price hike January 2027: buying in December can save ₹88,800 on a ₹10 lakh car. On-road and EMI maths, invoice trap and verdict inside."
 pubDate: 2026-12-25T20:16:00+05:30
-updatedDate: 2026-12-25
+updatedDate: 2026-12-27
 category: Buying Guide
 tags: [car price hike january 2027, buy car in december, december car offers, car on road price, car emi]
 image: /images/buy-car-december-or-wait-january-2027.jpg

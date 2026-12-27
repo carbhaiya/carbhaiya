@@ -1,6 +1,6 @@
 ---
 title: "Automatic vs Manual Car in India: Mileage, Cost and City Driving"
-description: "Does an automatic car give less mileage? Automatic vs manual in India compared on price, mileage, maintenance cost and city driving — and which one you should buy."
+description: "Automatic vs manual car in India: price, mileage, maintenance cost and city driving compared, and which gearbox suits your daily drive."
 pubDate: 2026-12-20
 updatedDate: 2026-12-22
 category: Car Tips

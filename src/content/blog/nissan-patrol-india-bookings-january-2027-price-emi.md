@@ -1,6 +1,6 @@
 ---
 title: "Nissan Patrol India Bookings Jan 2027: Price, 425hp, EMI"
-description: "Nissan Patrol India bookings are reported to open in January 2027. Expected price around ₹1.80 crore, 425hp V6, EMI about ₹2,98,920 a month. Full buyer maths inside."
+description: "Nissan Patrol India bookings reported for January 2027. Expected price around ₹1.80 crore, 425hp V6 and EMI about ₹2,98,920 a month."
 pubDate: 2026-12-23T07:30:00+05:30
 updatedDate: 2026-12-23
 category: Upcoming Cars

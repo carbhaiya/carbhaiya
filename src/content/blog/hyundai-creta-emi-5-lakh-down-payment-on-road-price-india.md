@@ -1,8 +1,8 @@
 ---
-title: "Hyundai Creta EMI With ₹5 Lakh Down Payment: On-Road Price"
-description: "Hyundai Creta EMI with ₹5 lakh down payment: S(O) petrol manual is about ₹23,613 a month and S(O) automatic ₹26,954. Variant-wise on-road price and January hike warning inside."
+title: "Creta On-Road Price: EMI ₹23,613 With ₹5 Lakh Down"
+description: "Creta on-road price and EMI: S(O) petrol manual EMI ₹23,613 a month with ₹5 lakh down. Variant-wise on-road price and January hike impact."
 pubDate: 2026-12-23T20:16:00+05:30
-updatedDate: 2026-12-23
+updatedDate: 2026-12-27
 category: Buying Guide
 tags: [hyundai creta emi 5 lakh down payment, hyundai creta on road price, creta emi, creta down payment, hyundai creta price india]
 image: /images/hyundai-creta-emi-5-lakh-down-payment-v2.jpg

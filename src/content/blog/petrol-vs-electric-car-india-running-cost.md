@@ -1,6 +1,6 @@
 ---
 title: "Petrol vs Electric Car in India: Monthly Running Cost Compared"
-description: "Petrol vs electric car running cost in India: about ₹6.25 per km for petrol vs ₹1.33 per km for home-charged EV in our example. Monthly cost, saving and break-even compared."
+description: "Petrol vs electric car running cost in India: about ₹6.25/km for petrol vs ₹1.33/km for a home-charged EV. Monthly cost and saving compared."
 pubDate: 2026-12-20
 updatedDate: 2026-12-22
 category: Electric Cars

@@ -1,8 +1,8 @@
 ---
-title: "Mahindra Vision S Launch Date, Expected Price, Specs"
+title: "Mahindra Vision S Price: 12 Feb, ₹9–15 Lakh Expected"
 description: "Mahindra Vision S (small Scorpio) is expected on 12 February 2027. Expected price ₹9–15 lakh, EMI from ₹14,946, engines, specs and whether you should wait."
 pubDate: 2026-12-22T15:14:00+05:30
-updatedDate: 2026-12-22
+updatedDate: 2026-12-27
 category: Upcoming Cars
 tags: [mahindra vision s, small scorpio, upcoming cars, compact suv, car launch india, mahindra nu iq]
 image: /images/mahindra-vision-s-2027.jpg

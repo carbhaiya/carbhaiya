@@ -59,3 +59,6 @@ Only the lower variants. The Creta EX(O) petrol manual at ₹13,19,200 ex-showro
 With 20% down payment, 5 years and 9% interest, the three picks here run from about ₹21,760 to ₹23,393 a month.
 
 *Representative image: Hyundai Creta (CARS WORLD Kannada, CC BY 3.0, via Wikimedia Commons), edited with our banner. Prices are December 2026 ex-showroom figures checked against published December lists; confirm the final on-road price with your dealer.*
+
+
+Want a bigger seven-seat SUV instead? See [Scorpio N on-road price and EMI](/blog/mahindra-scorpio-n-emi-5-lakh-down-payment-on-road-price-india/).

@@ -1,6 +1,6 @@
 ---
 title: "Volkswagen Virtus Facelift at ₹10.71 Lakh: EMI, Jan Delivery"
-description: "Volkswagen Virtus facelift price is ₹10.71–18.85 lakh, bookings open at ₹11,000 and deliveries start January 2027. Variant-wise EMI, on-road estimate and verdict inside."
+description: "Volkswagen Virtus facelift price ₹10.71–18.85 lakh, bookings ₹11,000, deliveries January 2027. Variant-wise EMI and on-road estimate inside."
 pubDate: 2026-12-24T07:30:00+05:30
 updatedDate: 2026-12-24
 category: Upcoming Cars
