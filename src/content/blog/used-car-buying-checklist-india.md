@@ -1,22 +1,23 @@
 ---
-title: "Used Car Buying Checklist in India: Inspection, Papers and Price"
-description: "Used car buying checklist for India: inspect the car, verify RC and loan papers, check service history and judge a fair price — before you pay any advance."
+title: "Used Car Buying Checklist: 12 Checks, New 1 Jan Rule"
+description: "Used car buying checklist: 12 checks before you pay, plus the new 1 January 2027 transfer rule — pending challans can block your RC transfer."
 pubDate: 2026-12-20
-updatedDate: 2026-12-22
+updatedDate: 2026-12-27
 category: Buying Guide
-tags: [used car, second hand car, checklist, rc transfer, india]
-image: /images/used-car-checklist.jpg
-imageAlt: "A buyer inspecting a used car with a mechanic before purchase in India"
+tags: [used car buying checklist, used car, second hand car, rc transfer, india]
+image: /images/used-car-checklist-v2.jpg
+imageAlt: "A buyer and mechanic inspecting a used car with the bonnet open, under a yellow 12 used-car checks banner"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false
 ---
 
-Buy a used car with three checks, in order: inspect the car, verify the papers, then negotiate price. Most bad purchases reverse this — price first, advance paid, problems found later.
+This used car buying checklist has 12 checks, in order: inspect the car, verify the papers, then negotiate price. Most bad purchases reverse this — price first, advance paid, problems found later. One check is new and urgent: from **1 January 2027**, a pending challan can block the ownership transfer itself.
 
 **Highlights**
 
-- Three checks, in this order: **inspect the car, verify the papers, then negotiate price.** Never pay an advance before all three.
+- Three steps, in this order: **inspect the car, verify the papers, then negotiate price.** Never pay an advance before all three.
+- **New from 1 January 2027:** ownership transfer cannot be completed if the car has pending challans or unpaid user fees, or if registration, insurance or PUC is not valid (MoRTH notification, 16 December 2026). Check challans before you pay — details below.
 - A mechanic's inspection fee is small next to one hidden repair — tyres, battery, clutch or AC work can add tens of thousands.
 - Example: a ₹4.5 lakh used car with 20% down payment means a ₹3.6 lakh loan; over 5 years at an example 11% rate, EMI is about **₹7,827 a month**. Used-car loan rates are usually higher than new-car rates — check yours in our [EMI Calculator](/tools/emi-calculator/).
 
@@ -50,8 +51,11 @@ See originals, not photos:
 | Insurance policy | Validity, cover type, transfer process |
 | PUC certificate | Valid for this car |
 | Loan / hypothecation | Bank loan on RC? Cleared? |
+| Pending challans | Any unpaid traffic fines on the registration number? |
 | Seller identity | ID matches RC owner |
 | Service records | Dates/kilometres match odometer |
+
+Cross-check the registration number on the Parivahan/VAHAN portal: owner name, model, fuel, registration date, insurance validity and any loan entry should match what the seller told you. Check pending challans on the Parivahan e-challan service too — from 1 January 2027 they can stop the transfer (next section).
 
 Plain words: RC is the official registration paper, PUC is the pollution certificate, hypothecation means a bank loan is recorded on the RC.
 
@@ -59,11 +63,38 @@ Transfer rules, forms and fees vary by state and change over time. Confirm the c
 
 Avoid sellers who are not the registered owner and cannot produce the owner for signatures. Any loan must be formally cleared and removed from records.
 
+## New transfer rule from 1 January 2027
+
+The Ministry of Road Transport and Highways (MoRTH) notified the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 on 16 December 2026. They take effect on **1 January 2027**. What changes for a buyer:
+
+| Rule | What it means for you |
+|---|---|
+| Pending challans or unpaid user fees | Ownership transfer cannot be completed until they are cleared |
+| Invalid registration, insurance or PUC | Transfer cannot be completed; the car also cannot be handed to an authorised dealer |
+| Car handed to an authorised dealer | Owner gets **10 days** from Form 29C to take the car back; in those 10 days it cannot be sold or moved to another dealer |
+| Dealer-to-dealer movement | Maximum **2 transfers**, each reported online on VAHAN through new Form 29CA (₹200 fee per intimation) |
+| Dealer does not sell in 6 months | If ownership is not transferred through Form 30 within **6 months** of Form 29C, ownership moves automatically to the dealer holding the car |
+
+Plain words: Form 29C is the form that tells the RTO the owner has handed the car to an authorised dealer. Form 30 is the buyer's application to transfer ownership. The 6-month and 10-day rules apply to cars sold through authorised dealers; the challan, insurance and PUC conditions matter for every transfer.
+
+Buyer action: before paying, get the seller to clear every challan and renew insurance/PUC if needed, and keep proof. A cheap car with stuck papers is not cheap.
+
 ## Judging a fair price
 
 Compare similar cars — model, variant (version with fixed features), year, fuel, transmission, kilometres, city. Asking price is a starting point; condition and history justify differences.
 
-Adjust for coming expenses: a ₹4.5 lakh car soon needing tyres, battery and major service really costs far more — reflect that in your offer. Budget for RC/insurance transfer and a full service too.
+Adjust for coming expenses: a ₹4.5 lakh car soon needing tyres, battery and major service really costs far more — reflect that in your offer. Budget for RC/insurance transfer and a full service too. Worked example (illustrative amounts, get your own quotes):
+
+| Cost | Example amount |
+|---|---:|
+| Asking price | ₹4,50,000 |
+| Four tyres due soon | ₹20,000 |
+| Battery due soon | ₹6,000 |
+| Major service | ₹10,000 |
+| RC/insurance transfer and small fixes | ₹5,000 |
+| **True first-month cost** | **₹4,91,000** |
+
+That is ₹41,000 above the asking price. Either the offer drops by roughly that much, or a slightly costlier car with these jobs already done is the better buy. Comparing with new instead? Our [best SUV under ₹15 lakh on-road price](/blog/best-suv-under-15-lakh-on-road-price-india/) list shows which new variants truly fit a budget, and the [January 2027 price hike tracker](/car-price-hike-january-2027/) shows why used prices may firm up.
 
 Financing? Compare EMI (fixed monthly bank payment) and total interest via our [EMI calculator](/tools/emi-calculator/) and [car loan guide](/blog/car-loan-emi-down-payment-guide-india/). Compare against a new car's on-road price (total with registration and insurance) using our [on-road price checklist](/blog/on-road-price-checklist-india/) — the gap is sometimes smaller than expected.
 
@@ -74,7 +105,7 @@ Financing? Compare EMI (fixed monthly bank payment) and total interest via our [
 - [ ] Tyres, battery, brakes, AC noted
 - [ ] Service history matches odometer
 - [ ] Original RC; chassis/engine numbers matched
-- [ ] Insurance and PUC valid
+- [ ] Insurance and PUC valid; pending challans checked and cleared (blocks transfer from 1 Jan 2027)
 - [ ] Loan/hypothecation cleared
 - [ ] Seller ID matches RC owner
 - [ ] Transfer process/fees confirmed with RTO
@@ -106,9 +137,21 @@ Inspect in daylight with a mechanic, cold-start the engine, drive 15–20 minute
 
 Ask for service records and match dates and kilometres with the odometer. Check the RC for owner details and any bank loan (hypothecation), confirm insurance and PUC validity, and ask directly about accidents and major parts replaced. Vague answers are a warning sign.
 
-### What documents are needed to buy a used car?
+### What documents should I check before buying a second-hand car?
 
-Generally the original RC, valid insurance, PUC certificate, seller ID matching the RC owner, and signed transfer forms with buyer ID and address proof. Exact forms, fees and timeline vary by state — confirm with your local RTO before paying.
+The original RC (owner, chassis and engine numbers matching the car), valid insurance, valid PUC, loan/hypothecation status, pending challans, service records and seller ID matching the RC owner. From 1 January 2027, pending challans or invalid registration, insurance or PUC can block the ownership transfer. Exact transfer forms, fees and timeline vary by state — confirm with your local RTO before paying.
+
+### What's the most important thing to look for when buying a used car?
+
+Papers and history first, paint last. A clean-looking car with a loan entry, pending challans or a mismatched RC can leave you paying for a car you cannot transfer. Verify documents, match service history with the odometer, then get an independent mechanic's inspection and a 15–20 minute test drive.
+
+### What is the 20-4-10 rule for buying a car?
+
+It is a budgeting rule of thumb: pay at least **20% down**, keep the loan to **4 years or less**, and keep total car costs (EMI, fuel, insurance, maintenance) under **10% of your monthly income**. On our ₹4.5 lakh example, 20% down is ₹90,000; a shorter loan raises the EMI but cuts total interest — compare both in our [EMI Calculator](/tools/emi-calculator/) before deciding.
+
+### Is 300,000 km bad for a car?
+
+300,000 km is very high for most cars. It is not automatic rejection if service records are complete and major wear items (clutch, suspension, brakes, timing parts) have been replaced, but the price must reflect near-term repairs and a mechanic must inspect engine and gearbox carefully. For most family buyers, a lower-kilometre car with records is the safer spend.
 
 New car prices are rising from January 2027 (see our [price hike news](/blog/car-price-hike-january-2027-india/)), which can push used prices up too — but do not rush. If you are open to a new car instead, compare the [Upcoming Cars hub](/upcoming-cars/) and our [first car buying guide](/blog/first-car-buying-guide-india/) before deciding.
 
@@ -116,4 +159,4 @@ New car prices are rising from January 2027 (see our [price hike news](/blog/car
 
 A used car is smart when condition, papers and price all check out. Inspect in daylight, verify originals, confirm RTO steps, let repair costs shape your offer. Seller resisting checks? Walk away.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 27 December 2026 with the MoRTH Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 (notified 16 December 2026, effective 1 January 2027). Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
