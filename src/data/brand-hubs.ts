@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '26 December 2026';
+export const UPDATED = '27 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -75,7 +75,7 @@ export const BRAND_HUBS: BrandHub[] = [
       'Third-generation Hyundai Creta expected by mid-2027 at ₹11–21 lakh, with a strong hybrid expected.',
     ],
     cars: [
-      { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027 (confirmed by Hyundai)', emi: '₹18,267', line: 'Hyundai\'s first CNG mid-size SUV. Hyundai confirmed the January 2027 timing; the price is still an estimate.' },
+      { name: 'Hyundai Bayon CNG', segment: 'Compact SUV', fuel: 'Petrol + CNG', price: '₹11–15 lakh', launch: 'January 2027 (confirmed by Hyundai)', emi: '₹18,267', line: 'Hyundai\'s first CNG mid-size SUV. Hyundai confirmed the January 2027 timing; the price is still an estimate.', post: '/blog/hyundai-bayon-cng-january-2027-expected-price-india/', postLabel: 'Bayon CNG price, EMI, running cost' },
       { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹12–17 lakh', launch: '16 January 2027 debut (confirmed)', emi: '₹19,928', line: 'Cabin spotted in Delhi on 24 December with a big Pleos screen and Level 2 ADAS confirmed.', post: '/blog/hyundai-ioniq-p-launch-date-expected-price-specs-india/', postLabel: 'Ioniq P cabin, price, EMI' },
       { name: 'Third-gen Hyundai Creta', segment: 'Mid-size SUV', fuel: 'Petrol / diesel / hybrid', price: '₹11–21 lakh', launch: 'Q2 2027 (expected)', emi: '₹18,267', line: 'A bigger new-generation Creta with a strong hybrid expected to join petrol and diesel. Hyundai has given no date yet.' },
       { name: 'Next-gen Hyundai i10', segment: 'Hatchback', fuel: 'Petrol / CNG', price: '₹5.8–8.5 lakh', launch: 'Q4 2027 (expected)', emi: '₹9,632', line: 'A new small hatchback to replace the Grand i10 Nios. Hyundai has confirmed the car for India; details are still scarce.' },
