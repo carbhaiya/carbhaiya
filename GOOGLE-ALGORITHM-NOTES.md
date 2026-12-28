@@ -1,6 +1,12 @@
 # Google algorithm notes for Car Bhaiya
 
-Last checked: 2026-12-21 (Google Search Status Dashboard). Kendall asked Laadla to remember and follow Google's current algorithm guidance for every post. Re-check Google Search Central guidance regularly; do not rely on old SEO myths.
+Last checked: 2026-12-28 (Google Search Status Dashboard + Search Central). Kendall asked Laadla to remember and follow Google's current algorithm guidance for every post. Re-check Google Search Central guidance regularly; do not rely on old SEO myths.
+
+## Weekly check 2026-12-28
+- No new ranking update in the past week: dashboard latest entries are still January 2027 core update pre-announced 2026-12-16, December 2026 spam update 8–9 Dec, December 2026 core update complete 18 Dec. No crawling/indexing/serving incidents.
+- Google Favorites (announced 1 Dec 2026, missed in the 21 Dec check): Preferred Sources (Search/Top Stories) and Discover Follow merged into one Favorites choice covering Top Stories, AI Overviews/AI Mode and Discover. Existing choices carried over. Publisher deeplink: https://www.google.com/preferences/favorites?q=carbhaiya.in — add the official button/deeplink to the site only after confirming carbhaiya.in appears in the favorites tool; eligibility is domain-level, and AI-feature badge needs inclusion in Search generative AI features in Search Console.
+- Search Console generative AI reporting (1 Dec 2026): AI clicks/CTR and query groups now reported; weekly check should read the Generative AI report beside Search results. On 28 Dec the Discover report still did not appear in our property menu — no post in Discover yet.
+- January 2027 core update prep: freshness focus for longer questions — real updates only (verified price/date/rule changes), full-question answers with follow-ups, never date-only changes.
 
 ## Latest ranking updates (checked 2026-12-21)
 - December 2026 core update: released 2026-12-02, rollout complete 2026-12-18. Focus: how Google understands and ranks relevant content, including longer and more complex questions, plus personalised results. All locations/languages.

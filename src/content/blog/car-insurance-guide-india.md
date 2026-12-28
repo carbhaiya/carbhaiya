@@ -1,8 +1,8 @@
 ---
-title: "Car Insurance in India: Comprehensive vs Third-Party, IDV and Add-Ons"
-description: "Car insurance in India in easy words: third-party vs comprehensive cover, IDV, NCB and add-ons, plus what to check before you renew."
+title: "Car Insurance in India: Third-Party From ₹2,471, Comprehensive, IDV"
+description: "Car insurance in India: third-party cover from ₹2,471 a year, comprehensive vs third-party, IDV, NCB, add-ons and the new 15 December 2026 policy format."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-28
 category: Car Tips
 tags: [car insurance, comprehensive, third party, idv, ncb, india]
 image: /images/car-insurance.jpg
@@ -14,7 +14,27 @@ featured: false
 
 Third-party insurance is the legal minimum to drive in India. Comprehensive cover costs more but also pays for damage to your own car — safer while your car has good value. Third-party-only suits very old cars you can repair yourself.
 
+**Highlights**
+
+- **Third-party price is fixed by law, same at every insurer:** ₹2,471 a year up to 1,000 cc, ₹4,031 for 1,000–1,500 cc and ₹9,318 above 1,500 cc, GST included (base rates ₹2,094 / ₹3,416 / ₹7,897 plus 18% GST, Motor Vehicles Third Party Insurance Base Premium Rules, 2022). No dealer or website can discount this part.
+- **New policy format from 15 December 2026:** private car policies are now split into four separately priced sections with a Customer Information Sheet (IRDAI circular, 2 November 2026) — check each section before you tick yes.
+- **Comprehensive = third-party + own damage.** The own-damage part is where quotes differ; compare only at the same IDV and add-ons.
+- Buying a used car? Insurance transfer is part of the deal — see our [used car buying checklist](/blog/used-car-buying-checklist-india/) before you pay.
+
 Terms differ between insurers and can change — confirm fine print before buying.
+
+## How much is third-party car insurance in India?
+
+| Private car (petrol/diesel) | Base premium a year | With 18% GST | New car, 3-year single premium (base) |
+|---|---|---|---|
+| Up to 1,000 cc | ₹2,094 | ₹2,471 | ₹6,521 |
+| 1,000–1,500 cc | ₹3,416 | ₹4,031 | ₹10,640 |
+| Above 1,500 cc | ₹7,897 | ₹9,318 | ₹24,596 |
+| Electric, up to 30 kW | ₹1,780 | ₹2,100 | ₹5,543 |
+| Electric, 30–65 kW | ₹2,904 | ₹3,427 | ₹9,044 |
+| Electric, above 65 kW | ₹6,712 | ₹7,920 | ₹20,907 |
+
+These base rates have applied since 1 June 2022 and no newer notified rate was found in December 2026 checks; confirm the figure on your quotation. That is also why the insurance line on a new-car quote looks big: a new car is sold with long-term third-party cover paid upfront, plus the first year of own-damage cover. Budget it inside the on-road price, not after it — our [on-road price checklist](/blog/on-road-price-checklist-india/) shows where it sits, and January 2027 car price hikes will lift IDV and own-damage premium too (see the [January 2027 price hike tracker](/car-price-hike-january-2027/)).
 
 ## Third-party insurance
 
@@ -104,6 +124,18 @@ For new and fairly new cars, often yes. Review as the car ages.
 ### What if my policy has expired?
 
 Renew at once; do not drive uninsured. A gap can affect NCB, and fresh comprehensive cover may need inspection.
+
+### How much does car insurance cost in India?
+
+Third-party cover is fixed by law: ₹2,471 to ₹9,318 a year with GST, by engine size (table above). Comprehensive costs more because own-damage cover is priced by the insurer on your car's IDV, city, claim history and add-ons — that part is where comparing quotes saves money.
+
+### Is comprehensive insurance worth it over third-party?
+
+While your car has meaningful value, usually yes: third-party pays nothing for your own car's accident, fire or theft loss. Third-party-only fits a very old, low-value car you could repair or replace from savings.
+
+### What changed in car insurance from 15 December 2026?
+
+Policies are now issued in four separately priced sections with standard wording and a Customer Information Sheet, under an IRDAI circular dated 2 November 2026. The third-party premium itself did not change — read each section and tick only the optional covers you want.
 
 ## Verdict
 

@@ -1,8 +1,8 @@
 ---
-title: "First Car Buying Guide in India: Budget, Fuel and Variant Explained"
-description: "Buying your first car? First fix your full budget. Then choose petrol, CNG or electric, and pick a variant without paying for extras."
+title: "First Car Buying Guide in India: ₹8 Lakh On-Road, EMI ₹13,285"
+description: "First car buying guide for India: fix the on-road budget first (₹8 lakh on-road means about ₹13,285 EMI), then fuel, variant and safety — in that order."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-28
 category: Buying Guide
 tags: [first car, buying guide, budget, variant, india]
 image: /images/first-car-guide.jpg
@@ -13,6 +13,13 @@ featured: true
 ---
 
 Buying your first car? Do it in this order: fix your total budget, choose fuel by how much you drive, then pick the variant with features you will really use. A variant is one version of the same car; higher variants cost more and give more features. Do not start with a car name and stretch your budget to fit it.
+
+**Highlights**
+
+- **Work backwards from on-road price, not ex-showroom:** an ₹8 lakh on-road car with 20% down payment (₹1.6 lakh) means a ₹6.4 lakh loan and about **₹13,285 a month EMI** over 5 years at an example 9% rate. Check your own numbers in the [EMI Calculator](/tools/emi-calculator/).
+- **December 2026 deadline:** most brands raise prices from 1 January 2027 and December offers end 31 December — see [car discounts December 2026](/blog/car-discounts-december-2026-india/) and the [January 2027 price hike tracker](/car-price-hike-january-2027/) before you book, but never let a deadline push you into the wrong car.
+- **New or used first car?** A checked used car can halve the budget; run every candidate through our [used car buying checklist](/blog/used-car-buying-checklist-india/), including the new 1 January 2027 transfer rule.
+- Shortlist under a hard ceiling? Start with the [best car under ₹10 lakh on-road](/blog/best-car-under-10-lakh-on-road-price-india/) picks, then apply the steps below.
 
 ## Step 1: Fix your real budget
 
@@ -79,6 +86,18 @@ Only what fits income easily, savings untouched. Hatchback for lower cost and ci
 ### Base variant? Petrol or electric?
 
 Base only if it has needed safety and daily features — safety kit usually cannot be added later. Petrol for ease and low driving; electric if home charging works and price fits.
+
+### Which car is best for a first-time buyer in India?
+
+The one whose on-road price, EMI and running cost fit your income without touching emergency savings — usually a petrol hatchback or compact SUV for city use. Fix the budget first (Step 1), then shortlist; our [best car under ₹10 lakh on-road](/blog/best-car-under-10-lakh-on-road-price-india/) list is a starting point, not a substitute for a test drive.
+
+### Should my first car be new or used?
+
+New gives warranty and known history; used gives a bigger or better car for the same money but needs checks. If you go used, the [used car buying checklist](/blog/used-car-buying-checklist-india/) and a mechanic's inspection are not optional, and from 1 January 2027 pending challans can block the ownership transfer itself.
+
+### How much EMI is safe on a first car?
+
+Keep EMI easy even in a bad month, with fuel, insurance and servicing on top. As a worked example, ₹8 lakh on-road with 20% down is about ₹13,285 a month over 5 years at 9% — if that number pinches, step down a variant or budget, not up the loan period.
 
 ## Verdict
 
