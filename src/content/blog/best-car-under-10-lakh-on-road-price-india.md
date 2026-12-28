@@ -39,7 +39,7 @@ Two popular variants do **not** fit, whatever the advertisements say. The Honda 
 
 **Nexon Smart+** is the SUV pick. You get a turbo-petrol engine, claimed mileage of 17.44 kmpl and a 5-star Bharat NCAP rating. The Smart+ adds the touchscreen and phone connectivity the base Smart misses. Pick it if ground clearance and highway driving matter most.
 
-**Dzire ZXi** is the family pick. It is a proper sedan with a big boot, a 5-star Bharat NCAP rating and the strongest mileage story here — the Dzire range claims up to 26.13 kmpl with the AMT. Our full [Dzire on-road price and EMI guide](/blog/maruti-dzire-on-road-price-emi-india/) has every variant.
+**Dzire ZXi** is the family pick. It is a proper sedan with a big boot, a 5-star Bharat NCAP rating and the strongest mileage story here — the Dzire range claims up to 26.13 kmpl with the AMT. Our full [Dzire on-road price and EMI guide](/blog/maruti-dzire-on-road-price-emi-india/) has every variant, and our [best mileage car guide](/blog/best-mileage-car-india-dzire-celerio-running-cost/) compares its 36.47 km/kg CNG figure with the Celerio and Swift.
 
 **Punch Accomplished** has the highest Bharat NCAP adult score in this list, 30.58/32, and claimed mileage of 20.09 kmpl. It is smaller than the Nexon inside, so pick it for city use and safety score, not rear-seat space.
 
