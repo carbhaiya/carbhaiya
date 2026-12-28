@@ -54,7 +54,7 @@ post agar usi din wahi keyword chune to extra kaam agle din par shift karo
   on-road ₹10L ke andar, EMI ke saath, January hike warning.
 - **29 Dec:** "safest car under 10 lakh" nayi post — Bharat NCAP score table
   + on-road price + EMI, variant coverage ki chetavni.
-- **30 Dec:** "best mileage car" nayi post — claimed kmpl + ₹/km running
+- **30 Dec:** "best mileage car" — ✅ DONE 28 Dec evening keyword slot (https://carbhaiya.in/blog/best-mileage-car-india-dzire-celerio-running-cost/); 30 Dec ke liye agla evergreen candidate fresh teen-check se chuno (safest car / Creta on-road refresh bache hain)
   cost hisaab (Delhi petrol rate ke saath), CNG alag section.
 - **31 Dec:** Creta post ko "Creta on road price" par fresh karo (January
   hike lagu hone se pehle ka aakhri din) + price-hike tracker update.
