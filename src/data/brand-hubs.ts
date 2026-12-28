@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '27 December 2026';
+export const UPDATED = '28 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -164,12 +164,14 @@ export const BRAND_HUBS: BrandHub[] = [
     slug: 'honda', brand: 'Honda', image: '/images/upcoming-honda-cars-2027.jpg',
     intro: 'Honda has three launches expected in India in 2027: the Prelude hybrid coupe, the Avancier three-row hybrid SUV, and a new sub-4-metre compact SUV for the mass market. Below is every expected Honda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Honda has announced none of them officially, and reports differ on prices.',
     highlights: [
+      'Honda Alpha electric SUV first delivery reported 25 December 2026, ahead of January 2027 rollout; price ₹18.99–20.99 lakh, 502km claimed range, EMI from ₹31,536/month — see our Alpha first delivery post.',
       'Honda Prelude hybrid coupe expected in Q2 2027 at ₹70–80 lakh; EMI from ₹1,16,247/month. Limited CBU import.',
       'Honda Avancier three-row hybrid SUV expected in Q3 2027 at ₹55–65 lakh; EMI from ₹91,337/month.',
       'New Honda compact SUV confirmed for India, expected in Q4 2027 at ₹9–14 lakh; EMI from ₹14,946/month.',
       'Honda prices rise by up to ₹29,000 from 1 January 2027 (confirmed 24 December 2026); model-wise rise not out yet.',
     ],
     cars: [
+      { name: 'Honda Alpha', segment: 'Electric SUV', fuel: 'Electric', price: '₹18.99–20.99 lakh', launch: 'Launched 2 Dec 2026; deliveries Jan 2027', emi: '₹31,536', line: 'Honda\'s first electric car for India, built at Tapukara. One 51.3kWh battery, 502km ARAI range, BaaS option from ₹10.89 lakh. First customer delivery reported on 25 December 2026.', post: '/blog/honda-alpha-first-delivery-price-range-india/', postLabel: 'Alpha first delivery, price, EMI' },
       { name: 'Honda Prelude', segment: 'Hybrid coupe, 2 doors', fuel: 'Strong hybrid petrol', price: '₹70–80 lakh', launch: 'Q2 2027 (expected; reports differ)', emi: '₹1,16,247', line: 'The Prelude name returns as a sleek two-door hybrid coupe, coming to India as a CBU in limited numbers. Some reports put the price lower, at ₹50–60 lakh.' },
       { name: 'Honda Avancier', segment: 'SUV, 3 rows', fuel: 'Strong hybrid petrol', price: '₹55–65 lakh', launch: 'Q3 2027 (expected; reports differ)', emi: '₹91,337', line: 'A three-row SUV debuting Honda\'s next-generation hybrid platform with dual-motor all-wheel drive. Other reports quote ₹30–40 lakh, so treat the price with care.' },
       { name: 'New Honda compact SUV', segment: 'Compact SUV (sub-4m)', fuel: 'Petrol', price: '₹9–14 lakh', launch: 'Q4 2027 (expected)', emi: '₹14,946', line: 'Honda has confirmed a new sub-4-metre SUV for India, filling the gap left by the WR-V. It will take on the Tata Nexon and Mahindra XUV 3XO.' },
