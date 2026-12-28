@@ -53,7 +53,7 @@ Skip the **LXi** unless the budget is strict. It is nearly ₹1 lakh cheaper tha
 
 Maruti Suzuki told the stock exchanges on 15 December that select models will rise by up to ₹30,000 from January 2027. It has not named the models. If the full ₹30,000 lands on the Dzire, the on-road price rises by about ₹33,000 after road tax, and the EMI by about ₹548 a month. The ZXi manual would move from ₹9.69 lakh to about ₹10.02 lakh on-road — across the ₹10 lakh line many buyers set.
 
-If you are booking in December, ask the dealer in writing which price applies to your car: the booking date or the invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [Brezza and Victoris 2027-at-2026-price report](/blog/maruti-brezza-victoris-2027-car-2026-price-offer-india/) shows how Maruti is handling year-end bookings. If an SUV suits you better, see our [best SUV under ₹15 lakh on-road guide](/blog/best-suv-under-15-lakh-on-road-price-india/).
+If you are booking in December, ask the dealer in writing which price applies to your car: the booking date or the invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [Brezza and Victoris 2027-at-2026-price report](/blog/maruti-brezza-victoris-2027-car-2026-price-offer-india/) shows how Maruti is handling year-end bookings. If an SUV suits you better, see our [best SUV under ₹15 lakh on-road guide](/blog/best-suv-under-15-lakh-on-road-price-india/), and for every body type inside this budget, see our [best car under ₹10 lakh on-road list](/blog/best-car-under-10-lakh-on-road-price-india/).
 
 ## People also ask
 
