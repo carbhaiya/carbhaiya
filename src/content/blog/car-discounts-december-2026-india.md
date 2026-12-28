@@ -1,8 +1,8 @@
 ---
-title: "Car Discounts December 2026: ₹3.35 Lakh Off, 4 Days Left"
+title: "Car Discounts December 2026: ₹3.35 Lakh Off, 3 Days Left"
 description: "Car discounts December 2026: up to ₹3.35 lakh on Curvv EV, ₹1.86 lakh on City, ₹1.05 lakh on Creta. Offers end 31 Dec, prices rise 1 Jan. Full list."
 pubDate: 2026-12-27T20:16:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 category: Car News
 tags: [car discounts december, car offers december 2026, year end car offers, curvv ev discount, creta discount]
 image: /images/car-discounts-december-2026.jpg
@@ -12,7 +12,7 @@ draft: false
 featured: true
 ---
 
-**Car discounts December** 2026 are in their last four days. The biggest reported offer is **up to ₹3.35 lakh on the Tata Curvv EV**, and most schemes end on **31 December 2026**. From 1 January 2027, fifteen carmakers raise prices, so the same car can cost much more next week. Every figure below is the maximum reported benefit, checked on 27 December 2026 — most buyers will not qualify for every part of it.
+**Car discounts December** 2026 are in their last three days. The biggest reported offer is **up to ₹3.35 lakh on the Tata Curvv EV**, and most schemes end on **31 December 2026**. From 1 January 2027, fifteen carmakers raise prices, so the same car can cost much more next week. Every figure below is the maximum reported benefit, checked on 27 December 2026, countdown updated 28 December 2026 — most buyers will not qualify for every part of it.
 
 **Highlights**
 
@@ -54,7 +54,7 @@ From 1 January 2027, Tata raises prices by up to ₹35,000, Maruti and Hyundai b
 
 These are maximum swings, not promises — your variant may get a smaller discount and a smaller hike. Run your own loan numbers in our [EMI Calculator](/tools/emi-calculator/) and check the full brand-wise list in our [January 2027 price hike tracker](/car-price-hike-january-2027/). Our earlier [December vs January buying guide](/blog/buy-car-december-or-wait-january-2027-india/) explains the invoice-date trap in detail.
 
-## How to actually get the discount in 4 days
+## How to actually get the discount in 3 days
 
 1. **Pick from stock, not from a brochure.** Year-end offers sit on cars already at the dealer. A colour or variant that must be ordered may miss 31 December.
 2. **Ask for invoicing, not just booking.** Most brands tie the offer and the 2026 price to the invoice or delivery date. Get that date in writing.
@@ -75,6 +75,6 @@ No — December is one of the strongest months, because buyers rush to beat Janu
 **Why is December the best month to buy a car?**
 Three reasons: year-end discounts are at their highest, dealers want to clear 2026 stock, and prices usually rise in January. In 2026 all three are true at once, with hikes of up to ₹35,000 announced from 1 January 2027.
 
-*Photo: Tata Curvv (petrol version shown; the Curvv EV shares this body) by Manish Bhardwaj, CC BY 3.0, via Wikimedia Commons, cropped with our banner added. Offer figures are reported maximum benefits from December 2026 dealer schemes checked on 27 December 2026; brands have not published every split, so treat each number as a ceiling. January hike figures are from company announcements. EMI differences are our estimates with the assumptions stated above.*
+*Photo: Tata Curvv (petrol version shown; the Curvv EV shares this body) by Manish Bhardwaj, CC BY 3.0, via Wikimedia Commons, cropped with our banner added. Offer figures are reported maximum benefits from December 2026 dealer schemes checked on 27 December 2026, countdown updated 28 December 2026; brands have not published every split, so treat each number as a ceiling. January hike figures are from company announcements. EMI differences are our estimates with the assumptions stated above.*
 
 Car prices, offers and launch dates can change by city and variant, so confirm the final on-road price with your local dealer before booking.
