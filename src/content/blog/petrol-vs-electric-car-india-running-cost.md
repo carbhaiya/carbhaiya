@@ -42,7 +42,7 @@ Only an example, not any one car's figure. Petrol ₹100 per litre, petrol car 1
 
 Saving: about **₹5,900 a month**, or **₹70,800 a year**.
 
-Charge publicly instead, at an example ₹18 per unit, and the same car costs 200 × ₹18 = **₹3,600 a month**. Still cheaper than petrol here, but saving drops to ₹3,900. Home charging is the biggest reason an electric car saves money — read our [EV home charging guide](/blog/ev-home-charging-guide-india/).
+Charge publicly instead, at an example ₹18 per unit, and the same car costs 200 × ₹18 = **₹3,600 a month**. Still cheaper than petrol here, but saving drops to ₹3,900. Home charging is the biggest reason an electric car saves money — read our [EV home charging guide](/blog/ev-home-charging-guide-india/). Buying in Telangana or Odisha? The [EV road tax waiver ends 31 December](/blog/ev-road-tax-waiver-ends-31-december-2026-india/), so check your registration date first.
 
 ## The more you drive, the more you save
 
