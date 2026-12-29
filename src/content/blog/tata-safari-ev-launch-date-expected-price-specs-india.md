@@ -1,8 +1,8 @@
 ---
-title: "Tata Safari EV Price: 13 Jan Launch, ₹23–32 Lakh"
-description: "Tata Safari EV launch reported for 13 January 2027 in Gurugram. Tata Safari EV price expected at ₹23–32 lakh, EMI from ₹38,195. Battery, range and rivals."
+title: "Tata Safari EV Price: 13 Jan Launch, ₹22–32 Lakh"
+description: "Tata Safari EV launch reported for 13 January 2027 in Gurugram. Tata Safari EV price expected at ₹22–32 lakh, EMI from ₹36,535. Battery, range and rivals."
 pubDate: 2026-12-25T15:14:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2026-12-29
 category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars, mahindra beacon rival]
 image: /images/tata-safari-ev-launch-13-january-2027.jpg
@@ -15,16 +15,16 @@ featured: true
 **Highlights**
 
 - **Launch date:** The **Tata Safari EV** is reported to launch on **13 January 2027 in Gurugram**, from Tata's launch invitation. Tata has not yet published the price, battery or range.
-- **Expected price:** Reports put the Tata Safari EV price at **₹23–32 lakh ex-showroom** (the price of the car alone, before road tax and insurance). That is an estimate, not an official price.
-- At ₹23 lakh, the EMI works out to about **₹38,195 a month** with 20% down payment, a 5-year loan and 9% interest. At ₹32 lakh it is about **₹53,141 a month**.
+- **Expected price:** Reports put the Tata Safari EV price at **₹22–32 lakh ex-showroom** (the price of the car alone, before road tax and insurance). That is an estimate, not an official price.
+- At ₹22 lakh, the EMI works out to about **₹36,535 a month** with 20% down payment, a 5-year loan and 9% interest. At ₹32 lakh it is about **₹53,141 a month**.
 
 Here is the short answer. The Safari EV will be Tata's first three-row electric SUV, with 6- and 7-seat layouts expected. It arrives just two days after the [Mahindra Beacon unveil on 11 January](/blog/mahindra-beacon-launch-date-expected-price-specs-india/), so January will give 7-seater EV buyers two big choices almost together. If you were about to book a petrol or diesel 7-seater, waiting till 13 January costs you less than three weeks.
 
 | Tata Safari EV — quick facts | Detail |
 |---|---|
 | Launch | 13 January 2027, Gurugram (reported from Tata's invite) |
-| Expected price | ₹23–32 lakh ex-showroom (expected, not announced) |
-| EMI from | About ₹38,195/month at ₹23 lakh (20% down, 5 years, 9%) |
+| Expected price | ₹22–32 lakh ex-showroom (expected, not announced) |
+| EMI from | About ₹36,535/month at ₹22 lakh (20% down, 5 years, 9%) |
 | Seats | 6 or 7 (expected) |
 | Battery | 65kWh and 75kWh (expected, from the Harrier EV) |
 | Drive | Rear-wheel drive and dual-motor all-wheel drive (expected) |
@@ -41,11 +41,11 @@ Inside, reports expect a triple-screen dashboard, similar in idea to the Sierra 
 
 ## Expected price, on-road cost and EMI
 
-Price estimates differ by source, from about ₹22.50 lakh at the low end to ₹32 lakh at the top. Our table uses the ₹23–32 lakh band most reports share:
+Price estimates differ by source, from about ₹22 lakh at the low end to ₹32 lakh at the top, after the undisguised sighting reported on 29 December. Our table uses that ₹22–32 lakh band:
 
 | Expected ex-showroom | EMI (20% down, 5 years, 9%) | Estimated on-road |
 |---|---:|---:|
-| ₹23 lakh | ₹38,195/month | About ₹26.73 lakh |
+| ₹22 lakh | ₹36,535/month | About ₹25.62 lakh |
 | ₹32 lakh | ₹53,141/month | About ₹36.72 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (tax collected at source on cars above ₹10 lakh) and about ₹1.2 lakh for insurance and other charges. Many states charge little or no road tax on electric cars, so your on-road price could be lower. Check your city with our [on-road price calculator](/tools/on-road-price-calculator/) and loan with the [EMI calculator](/tools/emi-calculator/).
@@ -70,7 +70,7 @@ Reports from Tata's launch invitation point to 13 January 2027 in Gurugram. Tata
 
 ### What is the expected price of the Tata Safari EV?
 
-Reports put the Tata Safari EV price at ₹23–32 lakh ex-showroom. At ₹23 lakh, EMI is about ₹38,195 a month with 20% down payment, a 5-year loan and 9% interest. The official price comes at launch.
+Reports put the Tata Safari EV price at ₹22–32 lakh ex-showroom. At ₹22 lakh, EMI is about ₹36,535 a month with 20% down payment, a 5-year loan and 9% interest. The official price comes at launch.
 
 ### What battery and range will the Safari EV get?
 

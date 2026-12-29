@@ -2,7 +2,7 @@
 title: "3 Electric SUVs in 6 Days: 11, 13, 16 Jan Prices, EMI"
 description: "Three electric SUVs debut in 6 days in January 2027: Mahindra Beacon 11 Jan, Tata Safari EV 13 Jan, Hyundai Ioniq P 16 Jan. Expected prices and EMI inside."
 pubDate: 2026-12-27T07:30:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2026-12-29
 category: Electric Cars
 tags: [upcoming electric cars, electric suv january 2027, mahindra beacon price, tata safari ev price, hyundai ioniq p price]
 image: /images/3-electric-suvs-january-2027.jpg
@@ -17,7 +17,7 @@ Three big **upcoming electric cars** will be shown in India within just six days
 **Highlights**
 
 - **11 January — Mahindra Beacon:** 7-seat flagship electric SUV, unveil in Udaipur confirmed by Mahindra. Expected price **₹25–32 lakh**, EMI from about **₹41,517 a month**.
-- **13 January — Tata Safari EV:** Tata's first 7-seat electric SUV, launch in Gurugram reported from Tata's invitation. Expected price **₹23–32 lakh**, EMI from about **₹38,195 a month**.
+- **13 January — Tata Safari EV:** Tata's first 7-seat electric SUV, launch in Gurugram reported from Tata's invitation. Expected price **₹22–32 lakh**, EMI from about **₹36,535 a month**.
 - **16 January — Hyundai Ioniq P:** Hyundai's first small electric SUV for India. Expected price **₹12–17 lakh**, EMI from about **₹19,928 a month**.
 - **Our advice:** If you want any of these three, wait till 16 January. By then you can compare all three side by side before paying anyone.
 
@@ -28,7 +28,7 @@ EMI below uses a 20% down payment, a 5-year loan and 9% interest on the expected
 | Date | Electric SUV | Status | Expected price | EMI from | Est. on-road from |
 |---|---|---|---:|---:|---:|
 | 11 Jan 2027 | Mahindra Beacon | Confirmed by Mahindra | ₹25–32 lakh | ₹41,517/month | ₹28.95 lakh |
-| 13 Jan 2027 | Tata Safari EV | Reported (Tata invitation) | ₹23–32 lakh | ₹38,195/month | ₹26.73 lakh |
+| 13 Jan 2027 | Tata Safari EV | Reported (Tata invitation) | ₹22–32 lakh | ₹36,535/month | ₹25.62 lakh |
 | 16 Jan 2027 | Hyundai Ioniq P | Reported debut | ₹12–17 lakh | ₹19,928/month | ₹13.87 lakh |
 
 ## 11 January: Mahindra Beacon
@@ -39,7 +39,7 @@ The Beacon is Mahindra's new flagship electric SUV. Mahindra has confirmed the 1
 
 ## 13 January: Tata Safari EV
 
-Just two days later, Tata is reported to launch the Safari EV in Gurugram on 13 January 2027. It will be Tata's first three-row electric SUV, based on the same family as the Harrier EV. Expected price is ₹23–32 lakh, with EMI from about ₹38,195 to ₹53,141 a month. Tata has not announced the price or battery yet. See our [Tata Safari EV launch date and expected price report](/blog/tata-safari-ev-launch-date-expected-price-specs-india/).
+Just two days later, Tata is reported to launch the Safari EV in Gurugram on 13 January 2027. It will be Tata's first three-row electric SUV, based on the same family as the Harrier EV. Expected price is ₹22–32 lakh, with EMI from about ₹36,535 to ₹53,141 a month. Tata has not announced the price or battery yet. See our [Tata Safari EV launch date and expected price report](/blog/tata-safari-ev-launch-date-expected-price-specs-india/).
 
 **Who should wait:** Safari and Innova buyers who want seven seats without diesel running costs.
 
@@ -66,7 +66,7 @@ Three electric SUVs debut within six days: the Mahindra Beacon on 11 January, th
 Reports expect ₹25–32 lakh ex-showroom. Mahindra has confirmed the 11 January unveil but has not announced any price yet.
 
 **How much will the Tata Safari EV cost?**
-The expected price is ₹23–32 lakh ex-showroom, with EMI from about ₹38,195 a month. Tata has not confirmed the price.
+The expected price is ₹22–32 lakh ex-showroom, with EMI from about ₹36,535 a month. Tata has not confirmed the price.
 
 **What is the price of the Hyundai Ioniq P?**
 The expected price is ₹12–17 lakh ex-showroom, with EMI from about ₹19,928 a month. Hyundai has not announced official prices yet.
