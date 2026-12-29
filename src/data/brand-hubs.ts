@@ -68,8 +68,9 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'hyundai', brand: 'Hyundai', image: '/images/upcoming-hyundai-cars-2027-v2.jpg',
-    intro: 'Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. Below is every expected Hyundai launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
+    intro: 'Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. A fifth, bigger SUV — the Fortuner-rival Ni1i — was spied in India for the first time on 29 December 2026 and is expected by late 2027 or early 2028. Below is every expected Hyundai launch, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
     highlights: [
+      'Hyundai Ni1i, the Fortuner rival, spied in India for the first time on 29 December 2026; expected from about ₹27 lakh, EMI from ₹44,838/month, late 2027 or early 2028.',
       'Hyundai Bayon CNG confirmed for January 2027; expected ₹11–15 lakh, EMI from ₹18,267/month.',
       'Hyundai Ioniq P cabin spotted in Delhi; debut 16 January 2027 confirmed, expected ₹12–17 lakh, EMI from ₹19,928/month.',
       'Third-generation Hyundai Creta expected by mid-2027 at ₹11–21 lakh, with a strong hybrid expected.',
@@ -79,6 +80,7 @@ export const BRAND_HUBS: BrandHub[] = [
       { name: 'Hyundai Ioniq P', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹12–17 lakh', launch: '16 January 2027 debut (confirmed)', emi: '₹19,928', line: 'Cabin spotted in Delhi on 24 December with a big Pleos screen and Level 2 ADAS confirmed.', post: '/blog/hyundai-ioniq-p-launch-date-expected-price-specs-india/', postLabel: 'Ioniq P cabin, price, EMI' },
       { name: 'Third-gen Hyundai Creta', segment: 'Mid-size SUV', fuel: 'Petrol / diesel / hybrid', price: '₹11–21 lakh', launch: 'Q2 2027 (expected)', emi: '₹18,267', line: 'A bigger new-generation Creta with a strong hybrid expected to join petrol and diesel. Hyundai has given no date yet.' },
       { name: 'Next-gen Hyundai i10', segment: 'Hatchback', fuel: 'Petrol / CNG', price: '₹5.8–8.5 lakh', launch: 'Q4 2027 (expected)', emi: '₹9,632', line: 'A new small hatchback to replace the Grand i10 Nios. Hyundai has confirmed the car for India; details are still scarce.' },
+      { name: 'Hyundai Ni1i (Fortuner rival)', segment: 'Three-row SUV, 6/7 seats', fuel: 'Strong hybrid (expected)', price: 'From about ₹27 lakh', launch: 'Late 2027 / early 2028 (expected)', emi: '₹44,838', line: 'Spied in India for the first time on 29 December 2026. A 245hp strong hybrid is expected; Hyundai has confirmed no name, price or date.', post: '/blog/hyundai-ni1i-spied-india-first-time-price-india/', postLabel: 'Ni1i first India spy, price, EMI' },
     ],
     verdict: 'Wait if you want low running cost — the Bayon CNG in January and the Ioniq P EV are both close. Creta buyers who can wait till mid-2027 get a bigger car with a hybrid option. Buy now if you need a car this month, because January price hikes are coming and only the Bayon CNG timing is confirmed.',
     faqs: [
