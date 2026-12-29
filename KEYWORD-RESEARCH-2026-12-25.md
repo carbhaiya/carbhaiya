@@ -175,3 +175,5 @@ sakti hai. Saath mein lazmi: /upcoming-cars/ hub fresh karo (Safari EV
 Alag se yaad: sabse jaldi click ka doosra raasta nayi post nahi,
 "used car buying checklist" (pos 11) ko improve karna hai — woh kaam
 hafta-bhar ke rank-sudhaar mein rakho, aaj shaam ki post isse alag hai.
+
+- ✅ 2026-12-29 evening keyword slot: "best 7 seater car" (4 shabd) — https://carbhaiya.in/blog/best-7-seater-car-india-ertiga-price/ | volume signal: live Google autocomplete (under 10/15/20 lakh variants) + People Also Ask + badi sites ke dedicated page; SEMrush pakka number nahi mila | AI Overview: HAA (live check 29 Dec), khaas on-road/EMI table ke saath chala.

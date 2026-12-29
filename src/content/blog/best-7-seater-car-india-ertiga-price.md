@@ -1,0 +1,81 @@
+---
+title: "Ertiga ₹8.95 Lakh: 10 Best 7 Seater Cars in India"
+description: "Best 7 seater car in India: Ertiga from ₹8.95 lakh, Gravite cheapest at ₹5.73 lakh. 10 picks with on-road price, EMI and January hike warning."
+pubDate: 2026-12-29T20:16:00+05:30
+updatedDate: 2026-12-29
+category: Buying Guide
+tags: [best 7 seater car, maruti ertiga, nissan gravite, kia carens clavis, 7 seater cars india]
+image: /images/best-7-seater-car-ertiga-india.jpg
+imageAlt: "Maruti Suzuki Ertiga front three-quarter view with a bold red Ertiga best 7 seater banner"
+author: Car Bhaiya Editorial Team
+draft: false
+featured: true
+---
+
+The **best 7 seater car** in India for most families is the **Maruti Suzuki Ertiga**, from **₹8.95 lakh** ex-showroom. Ex-showroom is the price of the car alone, before road tax and insurance. The Ertiga wins because it seats seven, offers a factory CNG option, and costs less to run than any rival here. If money is tight, the **Nissan Gravite** is the cheapest seven-seater in India at **₹5.73 lakh**.
+
+Seven seats are in the news today. Hyundai's Fortuner rival was [spied in India for the first time](/blog/hyundai-ni1i-spied-india-first-time-price-india/) and the [Tata Safari EV was seen undisguised](/blog/tata-safari-ev-undisguised-tvc-shoot-price-india/) before its January launch. Both will cost far more than the cars below. If you need seven seats now, this is the real shortlist.
+
+**Highlights**
+
+- **Best overall:** Maruti Ertiga — from ₹8.95 lakh, about ₹10,39,500 on-road in our estimate, EMI about ₹17,263/month. CNG version claims 26.11 km/kg.
+- **Cheapest:** Nissan Gravite — ₹5.73 lakh, about ₹6,85,300 on-road, EMI about ₹11,381/month.
+- **Best features:** Kia Carens Clavis — from ₹11.39 lakh, petrol, diesel or CNG, about ₹13,07,900 on-road.
+- **Deadline warning:** Maruti, Hyundai, Kia, Tata and Mahindra have announced January 2027 price rises. Booking by 31 December may not lock today's price — get it in writing.
+
+## Best 7 seater cars in India, compared
+
+Prices are December 2026 starting ex-showroom figures. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote.
+
+| Car | Ex-showroom from | Est. on-road | EMI/month | Best for |
+|---|---:|---:|---:|---|
+| Nissan Gravite | ₹5,73,000 | ₹6,85,300 | ₹11,381 | Cheapest seven seats |
+| Renault Triber | ₹5,81,000 | ₹6,94,100 | ₹11,527 | Tight budget, city use |
+| Maruti Ertiga | ₹8,95,000 | ₹10,39,500 | ₹17,263 | Most families, CNG running cost |
+| Toyota Rumion | ₹9,79,000 | ₹11,31,900 | ₹18,797 | Ertiga twin, Toyota service |
+| Kia Carens Clavis | ₹11,39,000 | ₹13,07,900 | ₹21,720 | Features, diesel option |
+| Tata Safari | ₹13,40,000 | ₹15,29,000 | ₹25,392 | Big SUV feel |
+| Mahindra Scorpio N | ₹13,69,000 | ₹15,60,900 | ₹25,921 | Rough roads |
+| Mahindra XUV 7XO | ₹13,99,000 | ₹15,93,900 | ₹26,469 | Family SUV, equipment |
+| Hyundai Alcazar | ₹14,51,000 | ₹16,51,100 | ₹27,419 | Smooth petrol or diesel |
+| Toyota Innova Hycross | ₹19,59,000 | ₹22,09,900 | ₹36,699 | Comfort, hybrid mileage |
+
+Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+
+## Which one should you buy?
+
+**Buy the Ertiga** if seven people will actually travel together every week. It is the only car here that combines a usable third row, a CNG option and a price under ₹9 lakh to start. The catch is safety: check the latest crash-test result for the exact variant, and compare it with our [safest cars under ₹10 lakh list](/blog/safest-car-under-10-lakh-on-road-price-india/) before you decide.
+
+**Buy the Gravite or Triber** only if the third row is for children and short trips. At ₹5.73 lakh and ₹5.81 lakh they are the cheapest way to get seven seats, but the small petrol engine will feel slow with seven adults and luggage on a highway.
+
+**Buy the Carens Clavis** if features matter most. It starts at ₹11.39 lakh and gives you petrol, diesel and CNG choices no rival matches at this price. Kia has announced a January rise of up to 2%, so a December invoice can save real money.
+
+**Buy the Safari, Scorpio N or XUV 7XO** if you want an SUV, not an MPV. All three start between ₹13.40 lakh and ₹13.99 lakh, but the third row in each suits children or short trips better than adults on long drives. Our [best SUV under ₹15 lakh guide](/blog/best-suv-under-15-lakh-on-road-price-india/) compares this budget in detail.
+
+**Buy the Innova Hycross** if comfort comes first and the budget allows it. At ₹19.59 lakh to start it is the costliest car here, and our on-road estimate crosses ₹22 lakh. The strong-hybrid version claims up to 23.24 kmpl, which no other big seven-seater here matches.
+
+## The January price-rise warning
+
+This is the last week at December prices for several brands. Maruti and Hyundai have announced rises of up to ₹30,000, Tata up to ₹35,000, Mahindra up to 3.5% and Kia up to 2% from January 2027. The exact rise for each car above is not announced, so this is a warning, not a promise.
+
+If you are booking now, ask the dealer in writing which price applies — booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [December car discounts list](/blog/car-discounts-december-2026-india/) shows offers ending 31 December.
+
+## Verdict
+
+For most families, the Ertiga at ₹8.95 lakh is the best 7 seater car in India — seven real seats, CNG running cost and the lowest EMI of any proper family MPV here. On a tight budget, the Gravite at ₹5.73 lakh is the cheapest entry. For features, take the Carens Clavis; for SUV presence, the XUV 7XO; for comfort, the Hycross. Whichever you choose, sit in the third row with your family before booking — seat count on paper and space in real life are two different things.
+
+## People also ask
+
+**Which is the best 7-seater car in India under ₹20 lakhs?**
+All ten cars in our table start under ₹20 lakh ex-showroom. For most families the Maruti Ertiga from ₹8.95 lakh is the best value, the Kia Carens Clavis from ₹11.39 lakh has the most features, and the Toyota Innova Hycross from ₹19.59 lakh is the most comfortable — though its on-road price crosses ₹20 lakh.
+
+**Which 7-seater car is the most fuel-efficient?**
+The Maruti Ertiga CNG claims 26.11 km/kg, the best running-cost figure here. Among petrol and hybrid cars, the Innova Hycross strong hybrid claims up to 23.24 kmpl. Real mileage will be lower than claimed figures, especially with seven people on board.
+
+**Which is the best 7-seater car under ₹15 lakhs in India?**
+Nine of our ten picks start under ₹15 lakh ex-showroom. The Ertiga at ₹8.95 lakh is the best all-round buy, the Carens Clavis at ₹11.39 lakh the best for features, and the XUV 7XO at ₹13.99 lakh the best SUV. On-road, the Safari, Scorpio N, XUV 7XO and Alcazar cross ₹15 lakh in our estimate.
+
+**Which is the most reliable 7-seater car in India?**
+There is no official reliability ranking for these cars. In practice, the Ertiga and Innova Hycross have the widest service networks and the longest track record with Indian families, which usually means cheaper parts and easier repairs. Check service costs at your local dealer before booking.
+
+*Cover image: Suzuki Ertiga Cruise (Alex Neman, via Wikimedia Commons), edited with our banner; the photo shows a variant sold outside India, so trim may differ from the Indian Ertiga. Sources: December 2026 starting ex-showroom prices checked against published price lists and December 2026 listings — checked 29 December 2026. January 2027 rises are as announced by each company; model-wise figures are awaited. Confirm price, variant and third-row space with your dealer before booking.*
