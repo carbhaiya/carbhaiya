@@ -2,7 +2,7 @@
 title: "Best Car Under ₹10 Lakh: 5 On-Road Picks, EMI ₹16,020"
 description: "Best car under 10 lakh on-road price in India: Nexon, Dzire, i20, Baleno and Punch variants that truly fit, EMI from ₹16,020, January hike warning."
 pubDate: 2026-12-28T11:00:00+05:30
-updatedDate: 2026-12-28
+updatedDate: 2026-12-29
 category: Buying Guide
 tags: [best car under 10 lakh, car under 10 lakh, cars under 10 lakh on road price, nexon price, punch price]
 image: /images/best-car-under-10-lakh-on-road-price.jpg
@@ -41,7 +41,7 @@ Two popular variants do **not** fit, whatever the advertisements say. The Honda 
 
 **Dzire ZXi** is the family pick. It is a proper sedan with a big boot, a 5-star Bharat NCAP rating and the strongest mileage story here — the Dzire range claims up to 26.13 kmpl with the AMT. Our full [Dzire on-road price and EMI guide](/blog/maruti-dzire-on-road-price-emi-india/) has every variant, and our [best mileage car guide](/blog/best-mileage-car-india-dzire-celerio-running-cost/) compares its 36.47 km/kg CNG figure with the Celerio and Swift.
 
-**Punch Accomplished** has the highest Bharat NCAP adult score in this list, 30.58/32, and claimed mileage of 20.09 kmpl. It is smaller than the Nexon inside, so pick it for city use and safety score, not rear-seat space.
+**Punch Accomplished** has the highest Bharat NCAP adult score in this list, 30.58/32, and claimed mileage of 20.09 kmpl. For the full safety ranking, see our [safest cars under ₹10 lakh on-road list](/blog/safest-car-under-10-lakh-on-road-price-india/), where the Hyundai Venue leads at 31.15/32. It is smaller than the Nexon inside, so pick it for city use and safety score, not rear-seat space.
 
 **Baleno Zeta AMT** is the easy city automatic here, with claimed mileage of 24.77 kmpl. Be honest about safety: the Baleno's Bharat NCAP result was 4 stars for adults (26.52/32) on the earlier model, below the Tata and Dzire scores above. Confirm what rating covers the exact car you book.
 
