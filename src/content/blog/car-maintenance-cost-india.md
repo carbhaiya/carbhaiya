@@ -1,20 +1,26 @@
 ---
-title: "Car Maintenance Cost in India: Service, Tyres, Battery and Yearly Budget"
-description: "How much does it cost to maintain a car in India every year? A clear yearly budget for service, tyres, battery, brakes and insurance."
+title: "Car Maintenance Cost in India: ₹30,500–₹73,000 a Year"
+description: "Car maintenance cost in India: ₹30,500–₹73,000 a year before fuel for a small or mid-size car, about ₹4,300 a month. Full budget table inside."
 pubDate: 2026-12-20
-updatedDate: 2026-12-21
+updatedDate: 2026-12-30
 category: Car Tips
 tags: [car maintenance, service cost, tyres, battery, yearly budget, india]
-image: /images/car-maintenance.jpg
-imageAlt: "A mechanic servicing a car at a workshop in India"
+image: /images/car-maintenance-v2.jpg
+imageAlt: "A mechanic servicing a car at a workshop in India, under a black and yellow banner saying ₹4,300 a month"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false
 ---
 
-For most small and mid-size cars in India, maintenance — service, wear parts, tyres and battery averaged over their life, plus insurance — runs into five figures yearly, before fuel. Exact cost depends on age, size, running and workshop.
+**Short answer:** for a typical small or mid-size petrol car in India, budget **₹30,500–₹73,000 a year before fuel** — service, tyres and battery averaged over their life, brakes, AC buffer, insurance and PUC included. A middle estimate is about **₹51,750 a year, roughly ₹4,300 a month**. Exact cost depends on age, size, running and workshop.
 
 Save monthly instead of facing surprise bills. Figures are planning examples, not quotes — take an estimate before approving work.
+
+**Highlights**
+
+- **Yearly budget:** ₹30,500–₹73,000 before fuel; middle estimate about ₹51,750.
+- **Monthly saving:** about ₹4,300 covers service, wear parts and insurance for many owners.
+- **Biggest fixed cost:** insurance, usually ₹10,000–₹25,000 a year in our example — compare cover in our [car insurance guide](/blog/car-insurance-guide-india/).
 
 ## Routine service
 
@@ -82,11 +88,15 @@ Follow the service schedule; skipping oil changes creates bigger bills. Keep tyr
 - [ ] Insurance and PUC expiry tracked
 - [ ] Monthly maintenance fund set aside
 
-## Frequently Asked Questions
+## People also ask
 
-### How much should I set aside monthly?
+### How much is car maintenance cost per year in India?
 
-Yearly non-fuel cost divided by twelve — for many small and mid-size cars, a few thousand rupees.
+For a typical small or mid-size petrol car, our example budget is ₹30,500–₹73,000 a year before fuel, with a middle estimate of about ₹51,750. Bigger cars, premium brands and high running cost more.
+
+### How much should I set aside monthly for car maintenance?
+
+Yearly non-fuel cost divided by twelve — about ₹4,300 a month on our middle estimate. Keep it in a separate car fund so tyres, battery and insurance do not arrive as surprise bills.
 
 ### Is authorised service worth the extra cost?
 
@@ -108,4 +118,6 @@ Fewer moving parts and no oil changes can cut routine items, but tyres, suspensi
 
 Maintenance is predictable if you budget: list yearly heads, average big expenses, save monthly. No ambush bills, a safer car, and better resale value.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Service and parts costs vary by model, city and workshop. Figures here are planning estimates, not quotes — check your car's service schedule and take a written estimate before authorising work. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+Buying used? Maintenance history is part of the price — use our [used car buying checklist](/blog/used-car-buying-checklist-india/) before paying.
+
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 30 December 2026 with the yearly range and monthly figure up front. Service and parts costs vary by model, city and workshop. Figures here are planning estimates, not quotes — check your car's service schedule and take a written estimate before authorising work. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

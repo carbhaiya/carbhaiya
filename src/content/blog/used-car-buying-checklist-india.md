@@ -1,8 +1,8 @@
 ---
-title: "Used Car Buying Checklist: 12 Checks, New 1 Jan Rule"
+title: "Used Car Buying Checklist: 12 Checks Before You Pay"
 description: "Used car buying checklist: 12 checks before you pay, plus the new 1 January 2027 transfer rule — pending challans can block your RC transfer."
 pubDate: 2026-12-20
-updatedDate: 2026-12-27
+updatedDate: 2026-12-30
 category: Buying Guide
 tags: [used car buying checklist, used car, second hand car, rc transfer, india]
 image: /images/used-car-checklist-v2.jpg
@@ -35,7 +35,7 @@ Open doors, bonnet, boot. Check rust near wheel arches/under boot mat, tyre trea
 
 Start cold if possible: easy starting, smooth idle (engine running while standing still), no odd smoke or knocking. Check leaks, worn belts, oil and coolant — coolant stops the engine overheating.
 
-Drive 15–20 minutes over traffic, rough road and a faster stretch. Check gear shifts, straight braking without vibration, steering, suspension noise on speed breakers, AC cooling and warning lights. Deciding transmission? See our [automatic vs manual guide](/blog/automatic-vs-manual-car-india/).
+Drive 15–20 minutes over traffic, rough road and a faster stretch. Check gear shifts, straight braking without vibration, steering, suspension noise on speed breakers, AC cooling and warning lights. Deciding transmission? See our [automatic vs manual guide](/blog/automatic-vs-manual-car-india/). Also budget the yearly bill with our [car maintenance cost guide](/blog/car-maintenance-cost-india/) — a cheap car with a big service due is not cheap.
 
 ## Interior, electronics, history
 
@@ -159,4 +159,4 @@ New car prices are rising from January 2027 (see our [price hike news](/blog/car
 
 A used car is smart when condition, papers and price all check out. Inspect in daylight, verify originals, confirm RTO steps, let repair costs shape your offer. Seller resisting checks? Walk away.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 27 December 2026 with the MoRTH Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 (notified 16 December 2026, effective 1 January 2027). Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 30 December 2026; the MoRTH Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 (notified 16 December 2026, effective 1 January 2027). Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

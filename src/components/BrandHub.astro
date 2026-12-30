@@ -10,7 +10,7 @@ const breadcrumbs = [
   { name: 'Upcoming Cars', url: '/upcoming-cars/' },
   { name: `Upcoming ${hub.brand} Cars`, url },
 ];
-const title = `Upcoming ${hub.brand} Cars in India 2027: Launch Dates, Expected Prices, EMI`;
+const title = `Upcoming ${hub.brand} Cars 2027: ${hub.cars.length} Launches, Prices, EMI`;
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -22,7 +22,7 @@ const schema = {
 const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
 ---
 <BaseLayout title={`${title}`}
-  description={`Upcoming ${hub.brand} cars in India in 2027: ${hub.cars.slice(0, 3).map((c) => c.name.replace(`${hub.brand} `, '')).join(', ')} and more, with expected launch dates, expected prices and EMI.`}
+  description={`${hub.cars.length} upcoming ${hub.brand} cars in India for 2027: ${hub.cars.slice(0, 2).map((c) => c.name.replace(`${hub.brand} `, '').replace('Maruti ', '')).join(', ')}${hub.cars.length > 2 ? ' and more' : ''}. Launch dates, expected prices and EMI.`}
   image={hub.image}
   imageAlt={`New ${hub.brand} car launches in India in 2027 — expected launch dates and prices`}
   breadcrumbs={breadcrumbs}>

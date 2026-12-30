@@ -17,7 +17,7 @@ export interface BrandHub {
 export const BRAND_HUBS: BrandHub[] = [
   {
     slug: 'mahindra', brand: 'Mahindra', image: '/images/upcoming-mahindra-cars-2027-v2.jpg',
-    intro: 'Mahindra has a busy 2027. The Beacon electric SUV is unveiled on 11 January 2027, the Vision S small Scorpio is reported for 12 February 2027, and a Scorpio pickup follows by April. Below is every big expected Mahindra launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final — Mahindra confirms them only at launch.',
+    intro: 'Mahindra upcoming cars in 2027: six launches and updates are expected, and Mahindra has a busy year. The Beacon electric SUV is unveiled on 11 January 2027, the Vision S small Scorpio is reported for 12 February 2027, and a Scorpio pickup follows by April. Below is every big expected Mahindra launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final — Mahindra confirms them only at launch.',
     highlights: [
       'Mahindra Beacon (BE 07) EV unveiled 11 January 2027; expected price ₹20–30 lakh (reports differ), EMI from ₹33,213/month. Official teaser 28 Dec confirms soft-close doors and frameless windows — see our Beacon soft-close post.',
       'Mahindra Vision S (small Scorpio) reported for 12 February 2027; expected ₹9–15 lakh, EMI from ₹14,946/month.',
@@ -43,14 +43,14 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'tata', brand: 'Tata', image: '/images/upcoming-tata-cars-2027-v2.jpg',
-    intro: 'Tata Motors has one of the biggest 2027 plans in India: the Safari EV and the next-generation Nexon early in the year, Harrier and Safari facelifts after that, and the first Avinya premium EV. Below is every big expected Tata launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
+    intro: 'Tata upcoming cars in 2027: Tata Motors has one of the biggest 2027 plans in India: the Safari EV and the next-generation Nexon early in the year, Harrier and Safari facelifts after that, and the first Avinya premium EV. Below is every big expected Tata launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
-      'Tata Safari EV launch reported 13 January 2027 in Gurugram; expected ₹23–32 lakh, EMI from ₹38,195/month. Tata\'s first three-row electric SUV.',
+      'Tata Safari EV launch reported 13 January 2027 in Gurugram; expected ₹22–32 lakh, EMI from ₹36,535/month. Seen undisguised at a TVC shoot on 29 December 2026.',
       'Next-gen Tata Nexon expected in Q1 2027 at ₹8–17 lakh; EMI from ₹13,285/month.',
       'Avinya X premium EV expected in Q3 2027 at ₹35–40 lakh, the first car of Tata\'s new premium EV brand.',
     ],
     cars: [
-      { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹23–32 lakh', launch: '13 Jan 2027 (reported)', emi: '₹38,195', line: 'Tata\'s first three-row electric SUV, expected with 65kWh and 75kWh battery options from the Harrier EV.', post: '/blog/tata-safari-ev-launch-date-expected-price-specs-india/', postLabel: 'Read our Safari EV launch guide' },
+      { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹22–32 lakh', launch: '13 Jan 2027 (reported)', emi: '₹36,535', line: 'Tata\'s first three-row electric SUV, seen undisguised at a TVC shoot on 29 December 2026, expected with 65kWh and 75kWh battery options from the Harrier EV.', post: '/blog/tata-safari-ev-undisguised-tvc-shoot-price-india/', postLabel: 'Safari EV undisguised: price, EMI' },
       { name: 'Next-gen Tata Nexon', segment: 'Compact SUV', fuel: 'Petrol / diesel / CNG', price: '₹8–17 lakh', launch: 'Q1 2027 (expected)', emi: '₹13,285', line: 'A full generation change after ten years: new design, twin screens and ADAS expected. Rivals: Venue, Sonet, Kylaq.' },
       { name: 'Next-gen Tata Nexon EV', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹13–18 lakh', launch: 'Q1 2027 (expected)', emi: '₹21,589', line: 'The electric Nexon also gets a new generation, expected to sit above the Punch EV and fight the Hyundai Ioniq P.' },
       { name: 'Tata Harrier facelift', segment: 'Mid-size SUV', fuel: 'Petrol / diesel', price: '₹13.5–26 lakh', launch: 'Q2 2027 (expected)', emi: '₹22,419', line: 'A major facelift with a new cabin expected, keeping the 1.5-litre turbo-petrol and 2.0-litre diesel engines.' },
@@ -60,7 +60,7 @@ export const BRAND_HUBS: BrandHub[] = [
     verdict: 'Wait if you want a three-row EV (Safari EV) or the new Nexon, which should be a big step over today\'s car. Buy now if you need a car this month — Tata has confirmed none of these dates, and January 2027 price hikes mean waiting can cost more. Our Tata 2027 guide explains each car in detail.',
     faqs: [
       { q: 'Which Tata car launches first in 2027?', a: 'The Safari EV is reported to launch on 13 January 2027 in Gurugram, from Tata\'s invitation. The next-generation Nexon is expected later in Q1 2027.' },
-      { q: 'What is the expected price of the Tata Safari EV?', a: 'Reports put the Safari EV at ₹23–32 lakh ex-showroom. At ₹23 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹38,195/month.' },
+      { q: 'What is the expected price of the Tata Safari EV?', a: 'Reports now put the Safari EV at ₹22–32 lakh ex-showroom. At ₹22 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹36,535/month.' },
       { q: 'What is Avinya?', a: 'Avinya is Tata\'s new premium electric car brand. Its first model, the Avinya X SUV, is expected in Q3 2027 at ₹35–40 lakh with 65–80kWh battery options.' },
       { q: 'Are these Tata prices and launch dates final?', a: 'No. Every price and date here is an expected estimate from industry reports. Tata confirms prices only at launch, and on-road price will be higher after RTO and insurance.' },
       { q: 'Should I wait for the new Nexon or buy the current one?', a: 'Wait if you can hold on till early 2027 — the new Nexon is a full generation change with ADAS expected. Buy now only if you need the car immediately or get a big December discount.' },
@@ -68,7 +68,7 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'hyundai', brand: 'Hyundai', image: '/images/upcoming-hyundai-cars-2027-v2.jpg',
-    intro: 'Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. A fifth, bigger SUV — the Fortuner-rival Ni1i — was spied in India for the first time on 29 December 2026 and is expected by late 2027 or early 2028. Below is every expected Hyundai launch, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
+    intro: 'Hyundai upcoming cars in 2027: Hyundai will launch four cars in India in 2027: its first CNG mid-size SUV, a made-for-India compact electric SUV, a new-generation Creta and a new i10 hatchback. A fifth, bigger SUV — the Fortuner-rival Ni1i — was spied in India for the first time on 29 December 2026 and is expected by late 2027 or early 2028. Below is every expected Hyundai launch, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed.',
     highlights: [
       'Hyundai Ni1i, the Fortuner rival, spied in India for the first time on 29 December 2026; expected from about ₹27 lakh, EMI from ₹44,838/month, late 2027 or early 2028.',
       'Hyundai Bayon CNG confirmed for January 2027; expected ₹11–15 lakh, EMI from ₹18,267/month.',
@@ -93,9 +93,9 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'maruti', brand: 'Maruti Suzuki', image: '/images/upcoming-maruti-cars-2027-v2.jpg',
-    intro: 'Maruti Suzuki has six launches and updates expected in 2027, from a Wagon R facelift under ₹7 lakh to a new electric UV. The Grand Vitara facelift and Jimny update come first, early in the year. Below is every expected Maruti launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
+    intro: 'Searching for a Maruti Suzuki new car launch in 2027? Maruti Suzuki has six launches and updates expected in 2027, from a Wagon R facelift under ₹7 lakh to a new electric UV. The Grand Vitara facelift and Jimny update come first, early in the year. Below is every expected Maruti launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
-      'Brezza ZXi+ AT and Victoris ZXi+ (O) MT: book a 2027 car at 2026 prices by 29 Dec 2026, before the up to ₹30,000 January hike — read our offer check.',
+      '2027 Brezza and Victoris booking offer ended 29 Dec 2026. Brezza ZXi+ AT ₹13.59 lakh, Victoris ZXi+ (O) MT ₹15.48 lakh; January hike up to ₹30,000 next — read our offer check.',
       'Maruti Grand Vitara facelift expected in Q1 2027 at ₹10–20 lakh; EMI from ₹16,607/month, Level 2 ADAS expected.',
       'Maruti Jimny update expected in Q1 2027 at ₹13–16 lakh; EMI from ₹21,589/month.',
       'New Maruti electric UV (YMC) and Y43 small SUV expected in Q3 2027, from ₹18 lakh and ₹6.5 lakh.',
@@ -141,7 +141,7 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'mg', brand: 'MG', image: '/images/upcoming-mg-cars-2027-v2.jpg',
-    intro: 'JSW MG Motor has four models expected in India in 2027: facelifts of its two best-selling EVs, the premium IM6 electric SUV, and a new three-row family vehicle. Three of them are expected in Q1 2027 itself. Below is every expected MG launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
+    intro: 'MG upcoming cars in 2027: JSW MG Motor has four models expected in India in 2027: facelifts of its two best-selling EVs, the premium IM6 electric SUV, and a new three-row family vehicle. Three of them are expected in Q1 2027 itself. Below is every expected MG launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, not final.',
     highlights: [
       'MG Windsor facelift expected in Q1 2027 at ₹15–20 lakh; EMI from ₹24,910/month, bigger 61kWh battery expected.',
       'MG Comet facelift expected in Q1 2027 at ₹8–10 lakh; EMI from ₹13,285/month, bigger 24kWh battery expected.',
@@ -164,7 +164,7 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'honda', brand: 'Honda', image: '/images/upcoming-honda-cars-2027.jpg',
-    intro: 'Honda has three launches expected in India in 2027: the Prelude hybrid coupe, the Avancier three-row hybrid SUV, and a new sub-4-metre compact SUV for the mass market. Below is every expected Honda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Honda has announced none of them officially, and reports differ on prices.',
+    intro: 'Honda upcoming cars in 2027: Honda has three launches expected in India in 2027: the Prelude hybrid coupe, the Avancier three-row hybrid SUV, and a new sub-4-metre compact SUV for the mass market. Below is every expected Honda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Honda has announced none of them officially, and reports differ on prices.',
     highlights: [
       'Honda Alpha electric SUV first delivery reported 25 December 2026, ahead of January 2027 rollout; price ₹18.99–20.99 lakh, 502km claimed range, EMI from ₹31,536/month — see our Alpha first delivery post.',
       'Honda Prelude hybrid coupe expected in Q2 2027 at ₹70–80 lakh; EMI from ₹1,16,247/month. Limited CBU import.',
@@ -189,7 +189,7 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'toyota', brand: 'Toyota', image: '/images/upcoming-toyota-cars-2027.jpg',
-    intro: 'Toyota has four launches and updates expected in India in 2027, from a Taisor facelift under ₹8 lakh to the next-generation Fortuner. Below is every expected Toyota launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Toyota has announced none of them officially.',
+    intro: 'Toyota upcoming cars in 2027: Toyota has four launches and updates expected in India in 2027, from a Taisor facelift under ₹8 lakh to the next-generation Fortuner. Below is every expected Toyota launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Toyota has announced none of them officially.',
     highlights: [
       'Just launched on 22 December 2026: Innova HyCross LIMO for fleet buyers at ₹19.99 lakh; EMI from ₹33,197/month.',
       'Toyota Taisor facelift expected in the first half of 2027 at ₹7.5–13 lakh; EMI from ₹12,455/month.',
@@ -213,23 +213,23 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'renault', brand: 'Renault', image: '/images/upcoming-renault-cars-2027.jpg',
-    intro: 'Renault has three launches expected in India in 2027: the Bigster seven-seater SUV, the Bridger compact SUV, and possibly the Kwid EV. Below is every expected Renault launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected — Renault has confirmed none of them, and reports differ on timing.',
+    intro: 'Renault 2027 debuts in India: three launches are expected — the Bigster seven-seater SUV in Q1, then the Bridger compact SUV and Bridger Electric in Q4. Below is every expected Renault launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, and reports differ, so we label the range clearly.',
     highlights: [
-      'Renault Bigster 7-seater expected in Q1 2027 at ₹14–18 lakh; EMI from ₹23,249/month.',
-      'Renault Bridger compact SUV expected in 2027 at ₹7–11 lakh; EMI from ₹11,625/month. Reports differ on timing.',
-      'Renault Kwid EV reported for mid-2027 at ₹8–11 lakh; EMI from ₹13,285/month. India launch not confirmed.',
+      'Renault Bigster 7-seater expected in Q1 2027 at ₹18–22 lakh; EMI from ₹29,892/month. Reports differ on price.',
+      'Renault Bridger compact SUV expected in Q4 2027 at ₹7–13 lakh; EMI from ₹11,625/month.',
+      'Renault Bridger Electric expected in Q4 2027 at ₹13.25–16.25 lakh; EMI from ₹22,004/month, 33–55kWh batteries reported.',
     ],
     cars: [
-      { name: 'Renault Bigster (7-seater)', segment: 'SUV, 3 rows', fuel: 'Turbo-petrol / hybrid', price: '₹14–18 lakh', launch: 'Q1 2027 (expected)', emi: '₹23,249', line: 'A seven-seat derivative of the new Duster, about 4.57 metres long. The India name is not confirmed yet — it could keep the Duster badge. Rivals: Alcazar, Safari, XUV 7XO.' },
-      { name: 'Renault Bridger', segment: 'Compact SUV (sub-4m)', fuel: 'Petrol / hybrid', price: '₹7–11 lakh', launch: '2027 (expected; reports differ)', emi: '₹11,625', line: 'A boxy sub-4-metre SUV shown as a concept in March 2026, planned with petrol, hybrid and electric versions. Reports differ between early and late 2027.' },
-      { name: 'Renault Kwid EV', segment: 'Electric hatchback', fuel: 'Electric', price: '₹8–11 lakh', launch: 'Mid-2027 (reported, not confirmed)', emi: '₹13,285', line: 'The Kwid E-Tech sold abroad could come to India as an affordable city EV. Renault has not confirmed the India launch, so treat this as the least certain car here.' },
+      { name: 'Renault Bigster (7-seater)', segment: 'SUV, 3 rows', fuel: 'Turbo-petrol / hybrid', price: '₹18–22 lakh (reports differ)', launch: 'Q1 2027 (expected)', emi: '₹29,892', line: 'A seven-seat derivative of the new Duster, about 4.57 metres long, with 1.3-litre turbo-petrol and 1.8-litre strong-hybrid engines reported. The India name is not confirmed yet — it could keep the Duster badge. Rivals: Alcazar, Safari, XUV 7XO.' },
+      { name: 'Renault Bridger', segment: 'Compact SUV (sub-4m)', fuel: 'Petrol / hybrid', price: '₹7–13 lakh', launch: 'Q4 2027 (expected)', emi: '₹11,625', line: 'A boxy sub-4-metre SUV shown as a concept in March 2026, designed and developed in India and built in Chennai, with a 1.2-litre petrol engine reported first.' },
+      { name: 'Renault Bridger Electric', segment: 'Compact electric SUV (sub-4m)', fuel: 'Electric', price: '₹13.25–16.25 lakh', launch: 'Q4 2027 (expected)', emi: '₹22,004', line: 'Renault has confirmed an electric Bridger alongside petrol and hybrid versions, built in Chennai. Battery options of 33–55kWh are reported; final India specifications are not announced.' },
     ],
-    verdict: 'Wait if you want a seven-seater under ₹18 lakh — the Bigster is close and undercuts most rivals. For the Bridger and Kwid EV, reports differ too much to plan around. If you need a Renault now, the Duster, Kiger and Triber are on sale.',
+    verdict: 'Wait if you want a seven-seater with a strong hybrid — the Bigster is expected first, in Q1 2027, at ₹18–22 lakh. The Bridger and Bridger Electric are late-2027 cars, so do not delay a needed purchase for them. If you need a Renault now, the Duster, Kiger and Triber are on sale.',
     faqs: [
-      { q: 'Which Renault car launches first in 2027?', a: 'The Bigster seven-seater, expected in Q1 2027 at ₹14–18 lakh. The Bridger and Kwid EV are reported later in the year.' },
-      { q: 'What is the expected price of the Renault Bigster?', a: 'Reports put the Bigster at ₹14–18 lakh ex-showroom. At ₹14 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹23,249/month.' },
-      { q: 'When is the Renault Bridger launching?', a: 'Reports differ: some say early 2027, others late 2027. The expected price is ₹7–11 lakh. Renault has not confirmed the date.' },
-      { q: 'Is the Renault Kwid EV coming to India?', a: 'It is reported for mid-2027 at ₹8–11 lakh, but Renault has not confirmed the India launch. Do not plan a purchase around it yet.' },
+      { q: 'Which Renault car launches first in 2027?', a: 'The Bigster seven-seater, expected in Q1 2027 at ₹18–22 lakh. The Bridger and Bridger Electric are expected in Q4 2027.' },
+      { q: 'What is the expected price of the Renault Bigster?', a: 'Latest reports put the Bigster at ₹18–22 lakh ex-showroom, though some listings quote less — reports differ. At ₹18 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹29,892/month.' },
+      { q: 'When is the Renault Bridger launching?', a: 'The production Bridger is expected to debut in India by the end of 2027 (Q4), at ₹7–13 lakh expected. Renault has not confirmed the exact date.' },
+      { q: 'What is the Renault Bridger Electric?', a: 'The electric version of the Bridger compact SUV, expected in Q4 2027 at ₹13.25–16.25 lakh with 33–55kWh battery options reported. Renault has confirmed an electric Bridger; final specifications are not announced.' },
       { q: 'Are these Renault prices final?', a: 'No. Renault has confirmed no prices or dates for these three cars. Every figure here is an expected estimate from industry reports.' },
     ],
   },
@@ -255,7 +255,7 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'skoda', brand: 'Skoda', image: '/images/upcoming-skoda-cars-2027.jpg',
-    intro: 'Skoda has five launches and updates expected in India in 2027: the Superb diesel flagship, an updated Kylaq, and the Peaq, Epiq and Elroq electric SUVs. The Peaq seven-seat EV was spied in India on 24 December 2026. Below is every expected Skoda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed, and reports differ on the EVs.',
+    intro: 'Skoda upcoming cars in 2027: Skoda has five launches and updates expected in India in 2027: the Superb diesel flagship, an updated Kylaq, and the Peaq, Epiq and Elroq electric SUVs. The Peaq seven-seat EV was spied in India on 24 December 2026. Below is every expected Skoda launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected unless marked confirmed, and reports differ on the EVs.',
     highlights: [
       'Skoda Superb diesel confirmed for 2027, deliveries from Q2; expected ₹50–60 lakh, EMI from ₹83,033/month.',
       'Updated Skoda Kylaq expected in Q3 2027 at ₹8–13.5 lakh; EMI from ₹13,285/month, 8-speed automatic and CNG reported.',
