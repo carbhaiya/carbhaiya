@@ -177,3 +177,4 @@ Alag se yaad: sabse jaldi click ka doosra raasta nayi post nahi,
 hafta-bhar ke rank-sudhaar mein rakho, aaj shaam ki post isse alag hai.
 
 - ✅ 2026-12-29 evening keyword slot: "best 7 seater car" (4 shabd) — https://carbhaiya.in/blog/best-7-seater-car-india-ertiga-price/ | volume signal: live Google autocomplete (under 10/15/20 lakh variants) + People Also Ask + badi sites ke dedicated page; SEMrush pakka number nahi mila | AI Overview: HAA (live check 29 Dec), khaas on-road/EMI table ke saath chala.
+- ✅ 2026-12-30 evening keyword slot: "best cng car" (3 shabd) — https://carbhaiya.in/blog/best-cng-car-india-dzire-swift-price-mileage/ | volume signal: live Google autocomplete #1 suggestion + People Also Ask; SEMrush pakka number nahi mila | AI Overview: HAA (live check 30 Dec), khaas real cost/km + payback hisaab ke saath chala.
