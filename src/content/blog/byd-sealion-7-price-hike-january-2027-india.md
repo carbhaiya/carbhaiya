@@ -1,8 +1,8 @@
 ---
-title: "BYD Sealion 7 to Cost Up to ₹2.10 Lakh More From 1 Jan"
-description: "Sealion 7 price: Dynamic at ₹41.90 lakh till 31 Dec, up to 5% more from 1 Jan 2027. New price, EMI ₹69,582 vs ₹73,061, on-road maths and verdict."
+title: "BYD Sealion 7 to Cost Up to ₹2.10 Lakh More From 1 Jan, 1 Day Left"
+description: "Sealion 7 price: Dynamic at ₹41.90 lakh till 31 Dec, 1 day left before up to 5% more from 1 Jan 2027. EMI ₹69,582 vs ₹73,061 and on-road maths."
 pubDate: 2026-12-28T07:30:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2026-12-30
 category: Car News
 tags: [sealion 7 price, byd sealion 7, byd price hike, electric suv india, car price hike january 2027]
 image: /images/byd-sealion-7-price-hike-january-2027.jpg
@@ -12,7 +12,7 @@ draft: false
 featured: true
 ---
 
-The **Sealion 7 price** in India starts at **₹41.90 lakh** today, but only for two more days. BYD India has confirmed that the entry-level Sealion 7 Dynamic will cost **up to 5% more from 1 January 2027** — that is **up to ₹2,09,500 extra**, taking it to about **₹44 lakh** ex-showroom. The introductory price ends on **31 December 2026**. No other BYD model or variant gets a hike.
+The **Sealion 7 price** in India starts at **₹41.90 lakh** today, with just **one day left** at this price — tomorrow, 31 December, is the last day. BYD India has confirmed that the entry-level Sealion 7 Dynamic will cost **up to 5% more from 1 January 2027** — that is **up to ₹2,09,500 extra**, taking it to about **₹44 lakh** ex-showroom. The introductory price ends on **31 December 2026**. No other BYD model or variant gets a hike.
 
 **Highlights**
 
