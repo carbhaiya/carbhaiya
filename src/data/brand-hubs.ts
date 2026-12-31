@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = 20% down, 5 years, 9% on the starting expected ex-showroom price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '30 December 2026';
+export const UPDATED = '31 December 2026';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -213,24 +213,26 @@ export const BRAND_HUBS: BrandHub[] = [
   },
   {
     slug: 'renault', brand: 'Renault', image: '/images/upcoming-renault-cars-2027.jpg',
-    intro: 'Renault 2027 debuts in India: three launches are expected — the Bigster seven-seater SUV in Q1, then the Bridger compact SUV and Bridger Electric in Q4. Below is every expected Renault launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, and reports differ, so we label the range clearly.',
+    intro: 'Renault 2027 debuts in India: four launches are expected — the Triber Turbo CNG in January, the Bigster seven-seater SUV in Q1, then the Bridger compact SUV and Bridger Electric in Q4. Below is every expected Renault launch of 2027, with the expected price and what the EMI could look like. All prices and dates are expected, and reports differ, so we label the range clearly.',
     highlights: [
+      'Renault Triber Turbo CNG reported for 21 or 22 January 2027 at ₹8.65–10 lakh expected; EMI from ₹16,715/month. Renault’s first factory-fitted CNG car.',
       'Renault Bigster 7-seater expected in Q1 2027 at ₹18–22 lakh; EMI from ₹29,892/month. Reports differ on price.',
       'Renault Bridger compact SUV expected in Q4 2027 at ₹7–13 lakh; EMI from ₹11,625/month.',
       'Renault Bridger Electric expected in Q4 2027 at ₹13.25–16.25 lakh; EMI from ₹22,004/month, 33–55kWh batteries reported.',
     ],
     cars: [
+      { name: 'Renault Triber Turbo CNG (7-seater)', segment: 'MPV, 3 rows', fuel: 'Turbo-petrol + CNG', price: '₹8.65–10 lakh (expected)', launch: '21 or 22 January 2027 (reported)', emi: '₹16,715', line: 'Renault’s first factory-fitted CNG car: twin under-floor tanks, 100 PS turbo engine, manual expected. Date and price are reported, not confirmed by Renault. Full price, on-road and EMI maths in our Triber CNG post.', post: '/blog/renault-triber-turbo-cng-january-2027-india/', postLabel: 'Triber CNG price, EMI' },
       { name: 'Renault Bigster (7-seater)', segment: 'SUV, 3 rows', fuel: 'Turbo-petrol / hybrid', price: '₹18–22 lakh (reports differ)', launch: 'Q1 2027 (expected)', emi: '₹29,892', line: 'A seven-seat derivative of the new Duster, about 4.57 metres long, with 1.3-litre turbo-petrol and 1.8-litre strong-hybrid engines reported. The India name is not confirmed yet — it could keep the Duster badge. Rivals: Alcazar, Safari, XUV 7XO.' },
       { name: 'Renault Bridger', segment: 'Compact SUV (sub-4m)', fuel: 'Petrol / hybrid', price: '₹7–13 lakh', launch: 'Q4 2027 (expected)', emi: '₹11,625', line: 'A boxy sub-4-metre SUV shown as a concept in March 2026, designed and developed in India and built in Chennai, with a 1.2-litre petrol engine reported first.' },
       { name: 'Renault Bridger Electric', segment: 'Compact electric SUV (sub-4m)', fuel: 'Electric', price: '₹13.25–16.25 lakh', launch: 'Q4 2027 (expected)', emi: '₹22,004', line: 'Renault has confirmed an electric Bridger alongside petrol and hybrid versions, built in Chennai. Battery options of 33–55kWh are reported; final India specifications are not announced.' },
     ],
     verdict: 'Wait if you want a seven-seater with a strong hybrid — the Bigster is expected first, in Q1 2027, at ₹18–22 lakh. The Bridger and Bridger Electric are late-2027 cars, so do not delay a needed purchase for them. If you need a Renault now, the Duster, Kiger and Triber are on sale.',
     faqs: [
-      { q: 'Which Renault car launches first in 2027?', a: 'The Bigster seven-seater, expected in Q1 2027 at ₹18–22 lakh. The Bridger and Bridger Electric are expected in Q4 2027.' },
+      { q: 'Which Renault car launches first in 2027?', a: 'The Triber Turbo CNG, reported for 21 or 22 January 2027 at ₹8.65–10 lakh expected, then the Bigster seven-seater in Q1 2027. The Bridger and Bridger Electric are expected in Q4 2027.' },
       { q: 'What is the expected price of the Renault Bigster?', a: 'Latest reports put the Bigster at ₹18–22 lakh ex-showroom, though some listings quote less — reports differ. At ₹18 lakh with 20% down payment, 5 years and 9% interest, the EMI is about ₹29,892/month.' },
       { q: 'When is the Renault Bridger launching?', a: 'The production Bridger is expected to debut in India by the end of 2027 (Q4), at ₹7–13 lakh expected. Renault has not confirmed the exact date.' },
       { q: 'What is the Renault Bridger Electric?', a: 'The electric version of the Bridger compact SUV, expected in Q4 2027 at ₹13.25–16.25 lakh with 33–55kWh battery options reported. Renault has confirmed an electric Bridger; final specifications are not announced.' },
-      { q: 'Are these Renault prices final?', a: 'No. Renault has confirmed no prices or dates for these three cars. Every figure here is an expected estimate from industry reports.' },
+      { q: 'Are these Renault prices final?', a: 'No. Renault has confirmed no prices or dates for these four cars. Every figure here is an expected estimate from industry reports.' },
     ],
   },
   {
