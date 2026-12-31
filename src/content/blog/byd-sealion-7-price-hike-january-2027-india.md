@@ -1,8 +1,8 @@
 ---
-title: "BYD Sealion 7 to Cost Up to ₹2.10 Lakh More From 1 Jan, 1 Day Left"
-description: "Sealion 7 price: Dynamic at ₹41.90 lakh till 31 Dec, 1 day left before up to 5% more from 1 Jan 2027. EMI ₹69,582 vs ₹73,061 and on-road maths."
+title: "BYD Sealion 7 to Cost Up to ₹2.10 Lakh More From 1 Jan, Last Day"
+description: "Sealion 7 price: Dynamic at ₹41.90 lakh ends today, 31 Dec — last day before up to 5% more from 1 Jan 2027. EMI ₹69,582 vs ₹73,061 and on-road maths."
 pubDate: 2026-12-28T07:30:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2026-12-31
 category: Car News
 tags: [sealion 7 price, byd sealion 7, byd price hike, electric suv india, car price hike january 2027]
 image: /images/byd-sealion-7-price-hike-january-2027.jpg
@@ -12,14 +12,14 @@ draft: false
 featured: true
 ---
 
-The **Sealion 7 price** in India starts at **₹41.90 lakh** today, with just **one day left** at this price — tomorrow, 31 December, is the last day. BYD India has confirmed that the entry-level Sealion 7 Dynamic will cost **up to 5% more from 1 January 2027** — that is **up to ₹2,09,500 extra**, taking it to about **₹44 lakh** ex-showroom. The introductory price ends on **31 December 2026**. No other BYD model or variant gets a hike.
+The **Sealion 7 price** in India starts at **₹41.90 lakh** today, and today, **31 December, is the last day** at this price — it ends today. BYD India has confirmed that the entry-level Sealion 7 Dynamic will cost **up to 5% more from 1 January 2027** — that is **up to ₹2,09,500 extra**, taking it to about **₹44 lakh** ex-showroom. The introductory price ends today, **31 December 2026**. No other BYD model or variant gets a hike.
 
 **Highlights**
 
 - **Confirmed:** Sealion 7 Dynamic ₹41.90 lakh (ex-showroom) till 31 December 2026; up to 5% rise from 1 January 2027, Dynamic variant only (BYD India announcement, 1 December 2026).
 - **Expected:** Full 5% rise = ₹2,09,500, new price about ₹43.99 lakh. BYD has not published the exact January figure yet, so treat ₹44 lakh as the ceiling, not a promise.
 - **EMI:** ₹69,582/month now vs ₹73,061/month after a full 5% rise (20% down, 5 years, 9% interest) — ₹3,479/month more for the same car.
-- **Our verdict:** If the Dynamic is your pick and a car is in stock, invoice it by 31 December. If you wanted the Premium or Performance, nothing changes — their prices stay.
+- **Our verdict:** If the Dynamic is your pick and a car is in stock, invoice it today, 31 December. If you wanted the Premium or Performance, nothing changes — their prices stay.
 
 ## Sealion 7 price: what changes on 1 January
 
@@ -48,7 +48,7 @@ Run your own numbers with a different down payment in our [EMI Calculator](/tool
 
 ## Should you rush, or wait?
 
-**Buy by 31 December if** you have already decided on the Dynamic, your colour is in stock, and the dealer confirms December invoicing in writing. A booking alone may not lock the ₹41.90 lakh price — the invoice date is what usually counts, the same trap we explained in our [December vs January buying guide](/blog/buy-car-december-or-wait-january-2027-india/).
+**Buy today, 31 December, if** you have already decided on the Dynamic, your colour is in stock, and the dealer confirms December invoicing in writing. A booking alone may not lock the ₹41.90 lakh price — the invoice date is what usually counts, the same trap we explained in our [December vs January buying guide](/blog/buy-car-december-or-wait-january-2027-india/).
 
 **Wait if** you are still comparing. The Premium and Performance do not get costlier, January brings big electric SUV launches like the [Mahindra Beacon and Tata Safari EV](/blog/3-electric-suvs-january-2027-11-13-16-jan-prices-emi-india/), and a rushed ₹44 lakh decision to save up to ₹2.10 lakh is still a ₹44 lakh decision. Also check [December car discounts](/blog/car-discounts-december-2026-india/) — some rival EVs carry offers bigger than this hike.
 
