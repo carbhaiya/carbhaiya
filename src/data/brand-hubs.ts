@@ -2,7 +2,7 @@
 // statements and industry reports checked on 22 Dec 2026 (2+ sources each).
 // EMI = loan of 80% of estimated on-road price (20% upfront), 5 years, 9%, on the starting expected price,
 // calculated and cross-checked by Car Bhaiya.
-export const UPDATED = '31 December 2026';
+export const UPDATED = '1 January 2027';
 
 export interface HubCar {
   name: string; segment: string; fuel: string; price: string;
@@ -51,6 +51,7 @@ export const BRAND_HUBS: BrandHub[] = [
     ],
     cars: [
       { name: 'Tata Safari EV', segment: 'Electric SUV, 3 rows', fuel: 'Electric', price: '₹22–32 lakh', launch: '13 Jan 2027 (reported)', emi: '₹42,546', line: 'Tata\'s first three-row electric SUV, seen undisguised at a TVC shoot on 29 December 2026, expected with 65kWh and 75kWh battery options from the Harrier EV.', post: '/blog/tata-safari-ev-undisguised-tvc-shoot-price-india/', postLabel: 'Safari EV undisguised: price, EMI' },
+      { name: 'Tata Curvv i-CNG', segment: 'Coupe SUV, 5 seats', fuel: 'Petrol + CNG', price: '₹11–13 lakh (expected)', launch: 'Early 2027 (reported)', emi: '₹21,240', line: 'Spied testing with emission kit on 31 December 2026. Twin under-floor CNG cylinders and the 1.2-litre turbo-petrol expected; Tata has confirmed no date or price.', post: '/blog/tata-curvv-icng-spied-testing-india/', postLabel: 'Curvv i-CNG spied: price, EMI' },
       { name: 'Next-gen Tata Nexon', segment: 'Compact SUV', fuel: 'Petrol / diesel / CNG', price: '₹8–17 lakh', launch: 'Q1 2027 (expected)', emi: '₹15,527', line: 'A full generation change after ten years: new design, twin screens and ADAS expected. Rivals: Venue, Sonet, Kylaq.' },
       { name: 'Next-gen Tata Nexon EV', segment: 'Compact electric SUV', fuel: 'Electric', price: '₹13–18 lakh', launch: 'Q1 2027 (expected)', emi: '₹24,877', line: 'The electric Nexon also gets a new generation, expected to sit above the Punch EV and fight the Hyundai Ioniq P.' },
       { name: 'Tata Harrier facelift', segment: 'Mid-size SUV', fuel: 'Petrol / diesel', price: '₹13.5–26 lakh', launch: 'Q2 2027 (expected)', emi: '₹25,798', line: 'A major facelift with a new cabin expected, keeping the 1.5-litre turbo-petrol and 2.0-litre diesel engines.' },
