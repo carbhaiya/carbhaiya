@@ -5,8 +5,8 @@ pubDate: 2026-12-28T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Electric Cars
 tags: [honda alpha price, honda alpha, honda alpha ev, electric suv, honda cars]
-image: /images/honda-alpha-first-delivery-india.jpg
-imageAlt: "Honda Alpha electric SUV front three-quarter view with a bold red Alpha first delivery banner"
+image: /images/honda-alpha-first-delivery-india-clean.jpg
+imageAlt: "Honda Alpha electric SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

@@ -5,8 +5,8 @@ pubDate: 2026-12-23T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [creta on road price, creta price, creta top model price, creta s optional, hyundai creta price india]
-image: /images/hyundai-creta-on-road-price-v3.jpg
-imageAlt: "White Hyundai Creta, full car in frame, with a red Creta on-road Rs 12.71 lakh banner"
+image: /images/hyundai-creta-on-road-price-v3-clean.jpg
+imageAlt: "White Hyundai Creta, full car in frame,"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

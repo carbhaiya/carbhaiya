@@ -5,8 +5,8 @@ pubDate: 2026-12-27T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [car discounts december, car offers december 2026, year end car offers, curvv ev discount, creta discount]
-image: /images/car-discounts-december-2026-offers-ended.jpg
-imageAlt: "Grey Tata Curvv front three-quarter view under a bold red banner reading December offers ended"
+image: /images/car-discounts-december-2026-offers-ended-clean.jpg
+imageAlt: "Grey Tata Curvv front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

@@ -5,8 +5,8 @@ pubDate: 2026-12-30T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [tata car sales, tata punch, tata nexon, tata sierra, mahindra]
-image: /images/tata-car-sales-710-lakh-sierra-india.jpg
-imageAlt: "Yellow Tata Sierra front three-quarter view with a bold black Tata No.2 7.10 lakh banner"
+image: /images/tata-car-sales-710-lakh-sierra-india-clean.jpg
+imageAlt: "Yellow Tata Sierra front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

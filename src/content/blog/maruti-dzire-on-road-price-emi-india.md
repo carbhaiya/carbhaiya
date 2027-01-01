@@ -5,8 +5,8 @@ pubDate: 2026-12-26T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [dzire on road price, maruti dzire price, dzire emi, dzire zxi price, dzire cng price]
-image: /images/maruti-dzire-on-road-price-emi.jpg
-imageAlt: "Blue Maruti Suzuki Dzire front three-quarter view with a bold blue and yellow Dzire on-road price banner"
+image: /images/maruti-dzire-on-road-price-emi-clean.jpg
+imageAlt: "Blue Maruti Suzuki Dzire front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

@@ -5,8 +5,8 @@ pubDate: 2026-12-28T11:00:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best car under 10 lakh, car under 10 lakh, cars under 10 lakh on road price, nexon price, punch price]
-image: /images/best-car-under-10-lakh-on-road-price.jpg
-imageAlt: "Blue Tata Punch front three-quarter view with a bold orange Punch under Rs 10 lakh banner"
+image: /images/best-car-under-10-lakh-on-road-price-clean.jpg
+imageAlt: "Blue Tata Punch front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

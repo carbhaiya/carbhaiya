@@ -5,8 +5,8 @@ pubDate: 2026-12-27T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [new fortuner, fortuner price, toyota fortuner 2027, upcoming cars, fortuner on road price]
-image: /images/new-toyota-fortuner-2027.jpg
-imageAlt: "Current Toyota Fortuner front three-quarter view under a bold red banner reading Fortuner wait for 2027"
+image: /images/new-toyota-fortuner-2027-clean.jpg
+imageAlt: "Current Toyota Fortuner front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

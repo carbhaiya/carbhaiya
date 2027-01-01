@@ -5,8 +5,8 @@ pubDate: 2026-12-24T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [volkswagen virtus facelift, virtus facelift price india, virtus emi, virtus on road price, volkswagen virtus january 2027]
-image: /images/volkswagen-virtus-facelift-january-2027-v2.jpg
-imageAlt: "White Volkswagen Virtus sedan front three-quarter view with a New Virtus Facelift Jan 2027 Delivery banner"
+image: /images/volkswagen-virtus-facelift-january-2027-v2-clean.jpg
+imageAlt: "White Volkswagen Virtus sedan front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

@@ -5,8 +5,8 @@ pubDate: 2026-12-29T11:00:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [safest car under 10 lakh, bharat ncap, hyundai venue, tata punch, skoda kylaq]
-image: /images/safest-car-under-10-lakh-venue-india.jpg
-imageAlt: "Black Hyundai Venue front three-quarter view with a bold yellow Venue 31.15 out of 32 banner"
+image: /images/safest-car-under-10-lakh-venue-india-clean.jpg
+imageAlt: "Black Hyundai Venue front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

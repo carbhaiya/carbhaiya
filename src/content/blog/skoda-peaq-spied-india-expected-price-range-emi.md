@@ -5,8 +5,8 @@ pubDate: 2026-12-25T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [skoda peaq, skoda peaq india, skoda peaq price, 7 seater electric suv, upcoming skoda cars, kia ev9 rival]
-image: /images/skoda-peaq-spied-india-2027.jpg
-imageAlt: "Rose-gold Skoda Peaq seven-seat electric SUV front three-quarter view with a Spied in India 647km range banner"
+image: /images/skoda-peaq-spied-india-2027-clean.jpg
+imageAlt: "Rose-gold Skoda Peaq seven-seat electric SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

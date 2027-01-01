@@ -5,8 +5,8 @@ pubDate: 2026-12-25T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars, mahindra beacon rival]
-image: /images/tata-safari-ev-launch-13-january-2027.jpg
-imageAlt: "Orange Tata SUV front three-quarter view with a red Tata Safari EV 13 Jan launch banner, representative image"
+image: /images/tata-safari-ev-launch-13-january-2027-clean.jpg
+imageAlt: "Orange Tata SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

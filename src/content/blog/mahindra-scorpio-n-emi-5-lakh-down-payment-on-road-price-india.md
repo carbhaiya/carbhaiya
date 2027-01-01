@@ -5,8 +5,8 @@ pubDate: 2026-12-24T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [mahindra scorpio n emi 5 lakh down payment, mahindra scorpio n on road price, scorpio n emi, scorpio n down payment, mahindra scorpio n price india]
-image: /images/mahindra-scorpio-n-emi-5-lakh-down-payment.jpg
-imageAlt: "Dark green Mahindra Scorpio N front three-quarter view with a Scorpio N EMI Rs 30,325 per month banner"
+image: /images/mahindra-scorpio-n-emi-5-lakh-down-payment-clean.jpg
+imageAlt: "Dark green Mahindra Scorpio N front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

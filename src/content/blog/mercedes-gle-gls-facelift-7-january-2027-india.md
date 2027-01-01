@@ -5,8 +5,8 @@ pubDate: 2026-12-29T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [mercedes gle price, mercedes gle, mercedes gls, upcoming cars, luxury suv]
-image: /images/mercedes-gle-facelift-7-january-2027-india.jpg
-imageAlt: "Mercedes-Benz GLE grey SUV front three-quarter view with a bold yellow GLE 7 Jan launch banner"
+image: /images/mercedes-gle-facelift-7-january-2027-india-clean.jpg
+imageAlt: "Mercedes-Benz GLE grey SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

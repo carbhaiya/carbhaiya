@@ -5,8 +5,8 @@ pubDate: 2026-12-26T13:00:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best suv under 15 lakh, suv under 15 lakh on road price, brezza price, kylaq price, xuv 3xo price]
-image: /images/best-suv-under-15-lakh-on-road-price.jpg
-imageAlt: "White Hyundai Creta front three-quarter view with a bold yellow SUV under Rs 15 lakh banner"
+image: /images/best-suv-under-15-lakh-on-road-price-clean.jpg
+imageAlt: "White Hyundai Creta front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

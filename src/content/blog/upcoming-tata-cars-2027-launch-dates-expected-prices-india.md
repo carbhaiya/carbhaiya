@@ -5,8 +5,8 @@ pubDate: 2026-12-22T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [upcoming tata cars 2027, tata safari ev, tata nexon, tata avinya, car launch india, upcoming cars]
-image: /images/upcoming-cars-2027.jpg
-imageAlt: "Representative image of two new SUVs with a New Car Launches in 2027 banner"
+image: /images/upcoming-cars-2027-clean.jpg
+imageAlt: "Representative image of two new SUVs"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

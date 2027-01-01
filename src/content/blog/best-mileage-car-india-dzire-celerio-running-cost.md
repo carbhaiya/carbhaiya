@@ -5,8 +5,8 @@ pubDate: 2026-12-28T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best mileage car, dzire cng, celerio mileage, swift cng, victoris hybrid, running cost]
-image: /images/best-mileage-car-celerio-dzire-india.jpg
-imageAlt: "Blue Maruti Suzuki Celerio front three-quarter view with a bold black and yellow Celerio 26.68 kmpl banner"
+image: /images/best-mileage-car-celerio-dzire-india-clean.jpg
+imageAlt: "Blue Maruti Suzuki Celerio front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

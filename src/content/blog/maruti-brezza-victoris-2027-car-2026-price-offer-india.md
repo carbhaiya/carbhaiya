@@ -5,8 +5,8 @@ pubDate: 2026-12-26T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [brezza price, victoris price, maruti price hike, brezza on road price, upcoming maruti cars]
-image: /images/maruti-brezza-victoris-2027-2026-price-v2.jpg
-imageAlt: "Red Maruti Suzuki Brezza front three-quarter view with a bold red banner saying ₹30,000 hike next"
+image: /images/maruti-brezza-victoris-2027-2026-price-v2-clean.jpg
+imageAlt: "Red Maruti Suzuki Brezza front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
