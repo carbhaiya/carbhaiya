@@ -2,6 +2,7 @@
 title: "New Creta Electric Spied First Time, 51.4 kWh Expected"
 description: "New Creta Electric spied testing for the first time in South Korea. Expected 42 and 51.4 kWh batteries, current price from ₹18.03 lakh, EMI ₹29,939 and wait-or-buy verdict."
 pubDate: 2026-12-31T15:14:00+05:30
+updatedDate: 2027-01-01
 category: Car News
 tags: [new creta electric, creta electric, hyundai creta electric, electric suv india, car spied india]
 image: /images/new-creta-electric-spied-first-time-india.jpg
@@ -64,7 +65,7 @@ Run your own loan in our [EMI Calculator](/tools/emi-calculator/) and check the 
 
 ## Wait for the new car, or buy now?
 
-**Buy now if** you need a car in the next few months, you can charge at home, and a dealer gives you a written December invoice price before the January hike. Today's car is a known product with Hyundai's wide service network.
+**Buy now if** you need a car in the next few months, you can charge at home, and a dealer gives you a written January invoice price. Today's car is a known product with Hyundai's wide service network.
 
 **Wait if** your current car can run for a year or more. A new generation usually brings a better cabin, more features and stronger resale value. But be clear about the risk: Hyundai has given no launch date, and reports differ. Some lists guess 2027 dates; the spy report itself gives none. Waiting could mean a long wait.
 

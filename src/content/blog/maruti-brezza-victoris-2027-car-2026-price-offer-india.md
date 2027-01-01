@@ -1,8 +1,8 @@
 ---
-title: "2027 Brezza, Victoris Booking Offer Ended: ₹30,000 Hike Next"
+title: "2027 Brezza, Victoris Booking Offer Ended, January Hike ₹30,000"
 description: "2027 Brezza Victoris booking offer ended 29 Dec. Brezza ₹13.60 lakh, Victoris ₹15.48 lakh, on-road price, EMI and January hike maths."
 pubDate: 2026-12-26T15:14:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Car News
 tags: [brezza price, victoris price, maruti price hike, brezza on road price, upcoming maruti cars]
 image: /images/maruti-brezza-victoris-2027-2026-price-v2.jpg
@@ -42,7 +42,7 @@ If the full ₹30,000 January hike lands on these variants, the on-road price ri
 
 **If you booked by 29 December,** ask the dealer today to confirm three things in writing: 2027 manufacture, the 2026 ex-showroom price at invoice, and refund terms if your colour is not allotted. Without that paper, a normal booking can still be billed at the January price.
 
-**If you missed the offer,** do not pay a panic premium. The offer never covered the cheaper Brezza trims, CNG versions or the Victoris hybrid and automatic. Compare any December discount left at your dealer against the January hike — our [December discounts list](/blog/car-discounts-december-2026-india/) and [buy in December or wait for January guide](/blog/buy-car-december-or-wait-january-2027-india/) show the maths, and the [best SUV under ₹15 lakh on-road list](/blog/best-suv-under-15-lakh-on-road-price-india/) shows which Brezza variant fits a strict budget.
+**If you missed the offer,** do not pay a panic premium. The offer never covered the cheaper Brezza trims, CNG versions or the Victoris hybrid and automatic. December discounts have ended, so compare your dealer's exact January quote against the January hike — our [December discounts expiry update](/blog/car-discounts-december-2026-india/) and [January price hike maths](/blog/buy-car-december-or-wait-january-2027-india/) show the numbers, and the [best SUV under ₹15 lakh on-road list](/blog/best-suv-under-15-lakh-on-road-price-india/) shows which Brezza variant fits a strict budget.
 
 Also see our [upcoming Maruti cars hub](/upcoming-maruti-cars/) for what else Maruti is launching in 2027, and the [January 2027 price hike tracker](/car-price-hike-january-2027/) for every announced rise.
 

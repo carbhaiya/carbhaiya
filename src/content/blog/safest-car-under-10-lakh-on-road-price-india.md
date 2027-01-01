@@ -2,7 +2,7 @@
 title: "Venue 31.15/32: 9 Safest Cars Under ₹10 Lakh On-Road"
 description: "Safest car under 10 lakh on-road in India: Hyundai Venue scores 31.15/32 in Bharat NCAP. 9 five-star cars compared with on-road price and EMI."
 pubDate: 2026-12-29T11:00:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [safest car under 10 lakh, bharat ncap, hyundai venue, tata punch, skoda kylaq]
 image: /images/safest-car-under-10-lakh-venue-india.jpg
@@ -59,7 +59,7 @@ One car misses this list on purpose. The Tata Punch EV scored 31.09/32 — secon
 
 Tata, Maruti and Hyundai have announced January 2027 price rises of up to ₹30,000–₹35,000 on select models. The exact rise for each car here is not announced, so this is a warning, not a promise. But the maths is tight: with 10% road tax and ₹55,000 of other charges, any ex-showroom price above about ₹8,59,091 crosses ₹10 lakh on-road. The Syros base variant is already close to that line.
 
-If you are booking in the last days of December, ask the dealer in writing which price applies — booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [December car discounts list](/blog/car-discounts-december-2026-india/) shows the offers ending 31 December.
+December offers ended on 31 December 2026 and January 2027 hikes now apply, so ask the dealer in writing for your variant's exact January price. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [December discounts expiry update](/blog/car-discounts-december-2026-india/) explains what ended.
 
 ## Verdict
 

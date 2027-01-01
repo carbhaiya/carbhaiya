@@ -2,7 +2,7 @@
 title: "Mercedes GLE Facelift 7 Jan: 3,000 New Parts, ₹1.05 Crore"
 description: "Mercedes GLE price is expected from ₹1.05 crore when the facelift launches on 7 January 2027 with the GLS. On-road price, EMI and wait-or-buy verdict."
 pubDate: 2026-12-29T07:30:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [mercedes gle price, mercedes gle, mercedes gls, upcoming cars, luxury suv]
 image: /images/mercedes-gle-facelift-7-january-2027-india.jpg
@@ -59,6 +59,6 @@ No. The India-spec GLE is a five-seater. For three rows in a Mercedes SUV, you s
 Mercedes-Benz has confirmed 7 January 2027, at its annual press conference in New Delhi. The updated GLS launches the same day.
 
 **Should I buy the current GLE now or wait?**
-Wait if you want the new screens, software and stronger petrol engine — the wait is only days. Buy now only if the December discount on the current car is big enough to beat the expected ₹5 lakh base-price rise, and get the invoice price in writing before 1 January.
+Wait if you want the new screens, software and stronger petrol engine — the wait is only days. Buy the current car only if its January price still beats the expected ₹5 lakh base-price rise, and get the invoice price in writing.
 
 *Cover image: current Mercedes-Benz GLE AMG Line (M 93, CC BY-SA 3.0 de, via Wikimedia Commons), edited with our banner — representative image; the 2027 facelift changes the grille and lamps. Sources: Mercedes-Benz India launch confirmation reported by CarWale on 28 December 2026; specifications and current prices cross-checked with Autocar India, checked 29 December 2026. Expected prices are estimates, not announced. Confirm final price and variants with your dealer.*

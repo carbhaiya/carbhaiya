@@ -2,7 +2,7 @@
 title: "Tata Safari EV Undisguised: 13 Jan, ₹22 Lakh Start"
 description: "Tata Safari EV price is expected from ₹22 lakh. The SUV was seen without camouflage at a TVC shoot today, 15 days before its reported 13 January launch."
 pubDate: 2026-12-29T15:14:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars]
 image: /images/tata-safari-ev-undisguised-tvc-shoot-2027.jpg
@@ -49,7 +49,7 @@ Inside, earlier spy reports point to three dashboard screens, including a passen
 
 ## Our verdict: wait 15 days
 
-**Wait if** you want a seven-seat electric SUV. By 13 January you will know the Safari EV's real price and battery, and the Beacon's price two days before that. Booking anything today, on expected prices, only locks your money. **Buy now if** you need a car this month and a December offer on a car already on sale beats these expected EMIs clearly — December discounts end on 31 December, and most brands raise prices from January. Read our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) before you decide.
+**Wait if** you want a seven-seat electric SUV. By 13 January you will know the Safari EV's real price and battery, and the Beacon's price two days before that. Booking anything today, on expected prices, only locks your money. **Buy now if** you need a car this month and a car already on sale fits your budget at its January price — December discounts ended on 31 December 2026, and most brands' January hikes now apply. Read our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) before you decide.
 
 ## People also ask
 

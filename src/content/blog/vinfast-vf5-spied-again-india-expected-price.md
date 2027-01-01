@@ -2,6 +2,7 @@
 title: "VinFast VF5 Spied Again in India: ₹12 Lakh Expected"
 description: "VinFast VF5 spied testing in India again, with a design patent filed. Expected ₹12 lakh price, 370km range, EMI ₹19,928 and rivals compared."
 pubDate: 2026-12-30T18:00:00+05:30
+updatedDate: 2027-01-01
 category: Car News
 tags: [vinfast vf5, vinfast vf5 price, electric cars, upcoming cars]
 image: /images/vinfast-vf5-spied-again-india-expected-price.jpg
@@ -40,7 +41,7 @@ NEDC range figures look better than real-world range. If the 43kWh version comes
 
 ## VinFast VF5 price: reports differ, EMI maths
 
-Price reports do not agree. Today's report expects ₹10–12 lakh. Other trackers expect a start around ₹12 lakh, and one list says ₹15–17 lakh. Until VinFast speaks, plan with scenarios. Our on-road estimate adds ₹55,000 for insurance and other charges plus 1% TCS above ₹10 lakh, with road tax at ₹0 under EV waiver rules in some states. Waivers differ by state and some end on 31 December 2026 — read our [EV road tax waiver guide](/blog/ev-road-tax-waiver-ends-31-december-2026-india/) before you assume ₹0 tax.
+Price reports do not agree. Today's report expects ₹10–12 lakh. Other trackers expect a start around ₹12 lakh, and one list says ₹15–17 lakh. Until VinFast speaks, plan with scenarios. Our on-road estimate adds ₹55,000 for insurance and other charges plus 1% TCS above ₹10 lakh, with road tax at ₹0 under EV waiver rules in some states. Waivers differ by state — Odisha's ended on 31 December 2026 while Telangana extended to 31 December 2027 — read our [EV road tax waiver guide](/blog/ev-road-tax-waiver-ends-31-december-2026-india/) before you assume ₹0 tax.
 
 | If VF5 starts at (expected) | Est. on-road (tax waiver) | EMI/month |
 | --- | --- | --- |

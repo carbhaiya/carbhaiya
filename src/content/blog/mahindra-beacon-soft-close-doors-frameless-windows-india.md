@@ -2,7 +2,7 @@
 title: "Mahindra Beacon: Soft-Close Doors First, 11 Jan Unveil"
 description: "Mahindra Beacon price is expected at ₹20–30 lakh. A new official teaser confirms soft-close doors and frameless windows, a first for a mass-market car in India."
 pubDate: 2026-12-30T07:30:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, soft close doors, 7 seater electric suv, upcoming mahindra cars]
 image: /images/mahindra-beacon-soft-close-doors-2027.jpg
@@ -48,7 +48,7 @@ The closest rival arrives two days later: the [Tata Safari EV, reported to launc
 
 ## Our verdict: wait 12 days
 
-**Wait if** you want a premium seven-seat electric SUV. On 11 January you will know the Beacon's real price and which variant actually gets soft-close doors, and on 13 January you can compare it with the Safari EV before paying anyone. **Buy now if** you need a car this month — December discounts end on 31 December and most brands raise prices from January. Read our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) before you decide.
+**Wait if** you want a premium seven-seat electric SUV. On 11 January you will know the Beacon's real price and which variant actually gets soft-close doors, and on 13 January you can compare it with the Safari EV before paying anyone. **Buy now if** you need a car this month — December discounts ended on 31 December 2026 and most brands' January hikes now apply. Read our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) before you decide.
 
 ## People also ask
 

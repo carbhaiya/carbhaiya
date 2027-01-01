@@ -2,7 +2,7 @@
 title: "Honda Alpha First Delivery Done: ₹18.99 Lakh, 502km Range"
 description: "Honda Alpha price starts at ₹18.99 lakh with 502km range. First delivery reported on Christmas Day, before January rollout. On-road price, EMI and BaaS maths."
 pubDate: 2026-12-28T15:14:00+05:30
-updatedDate: 2026-12-28
+updatedDate: 2027-01-01
 category: Electric Cars
 tags: [honda alpha price, honda alpha, honda alpha ev, electric suv, honda cars]
 image: /images/honda-alpha-first-delivery-india.jpg
@@ -53,7 +53,7 @@ Warranty is a strong point: battery cover for 10 years or 2,00,000 km (transfera
 
 ## Verdict: book now or wait?
 
-Book now if you want an early car at the introductory price and your dealer confirms the invoice price in writing — deliveries are scheduled to begin in January 2027, and the first handover shows cars are already reaching buyers. Wait if you want a test drive, real-world range figures from owners, or clarity on whether the January price rise touches the Alpha. Rivals to compare before booking: Hyundai Creta Electric, Maruti e Vitara and Mahindra BE 6. See our [upcoming Honda cars hub](/upcoming-honda-cars/) for what else Honda brings in 2027, and the [December car discounts list](/blog/car-discounts-december-2026-india/) if a petrol car with a year-end offer suits you better.
+Book now if you want an early car at the introductory price and your dealer confirms the invoice price in writing — deliveries are scheduled to begin in January 2027, and the first handover shows cars are already reaching buyers. Wait if you want a test drive, real-world range figures from owners, or clarity on whether the January price rise touches the Alpha. Rivals to compare before booking: Hyundai Creta Electric, Maruti e Vitara and Mahindra BE 6. See our [upcoming Honda cars hub](/upcoming-honda-cars/) for what else Honda brings in 2027, and the [December discounts expiry update](/blog/car-discounts-december-2026-india/) if you are comparing a petrol car at January prices.
 
 ## People also ask
 

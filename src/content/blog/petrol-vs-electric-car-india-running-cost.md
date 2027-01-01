@@ -2,7 +2,7 @@
 title: "Petrol vs Electric Car in India: Monthly Running Cost Compared"
 description: "Petrol vs electric car running cost in India: about ₹6.25/km for petrol vs ₹1.33/km for a home-charged EV. Monthly cost and saving compared."
 pubDate: 2026-12-20
-updatedDate: 2026-12-22
+updatedDate: 2027-01-01
 category: Electric Cars
 tags: [electric car, petrol vs ev, running cost, india, ev charging]
 image: /images/petrol-vs-ev.jpg
@@ -42,7 +42,7 @@ Only an example, not any one car's figure. Petrol ₹100 per litre, petrol car 1
 
 Saving: about **₹5,900 a month**, or **₹70,800 a year**.
 
-Charge publicly instead, at an example ₹18 per unit, and the same car costs 200 × ₹18 = **₹3,600 a month**. Still cheaper than petrol here, but saving drops to ₹3,900. Home charging is the biggest reason an electric car saves money — read our [EV home charging guide](/blog/ev-home-charging-guide-india/). Buying in Telangana or Odisha? The [EV road tax waiver ends 31 December](/blog/ev-road-tax-waiver-ends-31-december-2026-india/), so check your registration date first.
+Charge publicly instead, at an example ₹18 per unit, and the same car costs 200 × ₹18 = **₹3,600 a month**. Still cheaper than petrol here, but saving drops to ₹3,900. Home charging is the biggest reason an electric car saves money — read our [EV home charging guide](/blog/ev-home-charging-guide-india/). Buying an EV? Road tax waivers differ by state — Telangana extended its waiver to 31 December 2027, while Odisha's ended on 31 December 2026. Read our [EV road tax waiver guide](/blog/ev-road-tax-waiver-ends-31-december-2026-india/) and check your state's latest order first.
 
 ## The more you drive, the more you save
 

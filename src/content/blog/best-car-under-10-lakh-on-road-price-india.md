@@ -2,7 +2,7 @@
 title: "Best Car Under ₹10 Lakh: 5 On-Road Picks, EMI ₹16,020"
 description: "Best car under 10 lakh on-road price in India: Nexon, Dzire, i20, Baleno and Punch variants that truly fit, EMI from ₹16,020, January hike warning."
 pubDate: 2026-12-28T11:00:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best car under 10 lakh, car under 10 lakh, cars under 10 lakh on road price, nexon price, punch price]
 image: /images/best-car-under-10-lakh-on-road-price.jpg
@@ -53,7 +53,7 @@ Here is the maths most lists skip. With 10% road tax and ₹55,000 of other char
 
 Tata has announced rises of up to ₹35,000 from January 2027, and Maruti and Hyundai up to ₹30,000 on select models. The exact rise for each variant is not announced, so this is a warning, not a promise. But if the full rise lands on any of these five variants, that variant crosses ₹10 lakh on-road — the Punch would reach about ₹10,30,689, EMI about ₹17,116.
 
-If you are booking in the last days of December, ask the dealer in writing which price applies: booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, our [December car discounts list](/blog/car-discounts-december-2026-india/) shows the offers ending 31 December, and if your budget can stretch, see the [best SUV under ₹15 lakh on-road list](/blog/best-suv-under-15-lakh-on-road-price-india/).
+December offers ended on 31 December 2026 and January 2027 hikes now apply, so ask the dealer in writing for your variant's exact January price. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, our [December discounts expiry update](/blog/car-discounts-december-2026-india/) explains what ended, and if your budget can stretch, see the [best SUV under ₹15 lakh on-road list](/blog/best-suv-under-15-lakh-on-road-price-india/).
 
 ## People also ask
 

@@ -2,7 +2,7 @@
 title: "Tata Safari EV Price: 13 Jan Launch, ₹22–32 Lakh"
 description: "Tata Safari EV launch reported for 13 January 2027 in Gurugram. Tata Safari EV price expected at ₹22–32 lakh, EMI from ₹36,535. Battery, range and rivals."
 pubDate: 2026-12-25T15:14:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars, mahindra beacon rival]
 image: /images/tata-safari-ev-launch-13-january-2027.jpg
@@ -60,7 +60,7 @@ That is the buyer value of this launch: not just a new Tata, but a real choice i
 
 ## Our verdict: wait or buy now?
 
-**Wait if** you want a 7-seater EV or are comparing the Safari EV with the Beacon — both answers land within 48 hours of each other in January, and booking before prices are known only locks your money. **Buy now if** you need a car this month, want a diesel 7-seater, or find a December offer on a car already on sale that beats the expected Safari EV EMI by a wide margin. Do not pay a booking amount on an expected price.
+**Wait if** you want a 7-seater EV or are comparing the Safari EV with the Beacon — both answers land within 48 hours of each other in January, and booking before prices are known only locks your money. **Buy now if** you need a car this month, want a diesel 7-seater, or find a car already on sale at its January price that beats the expected Safari EV EMI by a wide margin. Do not pay a booking amount on an expected price.
 
 ## Tata Safari EV: common questions
 

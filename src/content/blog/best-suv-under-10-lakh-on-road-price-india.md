@@ -2,6 +2,7 @@
 title: "5 SUVs Under ₹10 Lakh On-Road, EMI From ₹12,571"
 description: "Best SUV under 10 lakh on-road in India: Nexon, Brezza, Kylaq, Fronx and Punch compared with on-road price, EMI and the January 2027 hike warning."
 pubDate: 2026-12-31T20:16:00+05:30
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [suv under 10 lakh, best suv under 10 lakh, tata nexon, maruti brezza, skoda kylaq]
 image: /images/best-suv-under-10-lakh-punch-india.jpg
@@ -20,7 +21,7 @@ Most "SUV under ₹10 lakh" lists use the ex-showroom price. That misleads buyer
 - **Best overall:** Tata Nexon Smart+ — est. on-road ₹9,64,689, EMI about ₹13,734/month.
 - **Cheapest here:** Tata Punch Pure+ S — est. on-road ₹8,87,689, EMI about ₹12,571/month, with a sunroof.
 - **Easiest to own:** Maruti Brezza LXi 1.5 — est. on-road ₹9,78,890, EMI about ₹13,948/month.
-- **The catch:** these are December 2026 prices. Tata, Maruti and Skoda have all announced January 2027 rises, so the same variant can cost more from tomorrow.
+- **The catch:** these are December 2026 prices. Tata, Maruti and Skoda announced January 2027 rises that apply from 1 January 2027, so the same variant can cost more now — confirm the January price in writing.
 
 ## SUVs under ₹10 lakh on-road, compared
 
@@ -46,9 +47,9 @@ One number decides this whole list: to stay under ₹10 lakh on-road with our as
 
 If your budget can stretch a little, our [best SUVs under ₹15 lakh on-road](/blog/best-suv-under-15-lakh-on-road-price-india/) list opens up much better-equipped variants.
 
-## Buy today or wait for January?
+## January 2027 prices: what changes?
 
-Prices rise from 1 January 2027. Tata has announced up to ₹35,000, Maruti Suzuki up to ₹30,000 on select models, Hyundai up to ₹30,000 and Skoda up to 3%. If the full Tata rise lands on the Nexon Smart+, its on-road price rises by about ₹38,500 and the EMI by about ₹581 a month — it would still stay under ₹10 lakh on-road in our estimate, but only just. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. Booking today protects you only if the invoice is also raised today — confirm this with the dealer in writing.
+Prices rose from 1 January 2027. Tata has announced up to ₹35,000, Maruti Suzuki up to ₹30,000 on select models, Hyundai up to ₹30,000 and Skoda up to 3%. If the full Tata rise lands on the Nexon Smart+, its on-road price rises by about ₹38,500 and the EMI by about ₹581 a month — it would still stay under ₹10 lakh on-road in our estimate, but only just. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. December prices have ended — confirm your variant's exact January price and invoice date with the dealer in writing.
 
 ## Frequently asked questions
 

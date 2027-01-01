@@ -1,8 +1,8 @@
 ---
-title: "Creta On-Road Price ₹12.71 Lakh: Last Day Before Hike"
-description: "Creta on-road price starts at an estimated ₹12.71 lakh. Variant-wise on-road price, EMI from ₹21,111 and the January hike impact, checked 31 December."
+title: "Creta On-Road Price ₹12.71 Lakh in December, January Hike ₹30,000"
+description: "Creta on-road price was an estimated ₹12.71 lakh in December 2026. January 2027 hike up to ₹30,000: variant-wise on-road price and EMI inside."
 pubDate: 2026-12-23T20:16:00+05:30
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [creta on road price, creta price, creta top model price, creta s optional, hyundai creta price india]
 image: /images/hyundai-creta-on-road-price-v3.jpg
@@ -14,11 +14,11 @@ featured: true
 
 **Highlights**
 
-- **31 December 2026 is the last day at today's price.** Hyundai's announced rise of up to ₹30,000 starts in January 2027; at the full rise, on-road price goes up by about ₹33,300.
+- **December 2026 prices ended on 31 December.** Hyundai's announced rise of up to ₹30,000 applies from January 2027; at the full rise, on-road price goes up by about ₹33,300. The tables below are December 2026 figures — confirm your variant's January price with the dealer in writing.
 - Creta on-road price starts at an estimated **₹12,71,227** for the base E petrol manual. The popular S(O) manual is about **₹16,37,527** on-road.
 - With **₹5 lakh down payment**, the popular **Hyundai Creta S(O) petrol manual** works out to about **₹23,613 a month** EMI. The **S(O) petrol automatic (IVT)** is about **₹26,954 a month**.
 - These figures use the estimated on-road price, a **5-year loan** and **9% interest**. On-road price means ex-showroom price plus road tax, insurance and other charges.
-- Hyundai has announced a price rise of **up to ₹30,000 from January 2027**. If you want today's price, ask the dealer in writing when your car will be invoiced — a booking alone may not lock the price.
+- Hyundai has announced a price rise of **up to ₹30,000 from January 2027**. Ask the dealer in writing for your variant's exact January price and invoice date before you book.
 
 Here is the short answer. If you have ₹5 lakh ready, the Creta S(O) is the sweet spot for most families. The base E variant gives a much lower EMI of about ₹16,009 a month, but you give up many everyday features. Do not stretch to the top King variant only because the EMI looks manageable — fuel, insurance and service also come every year.
 
@@ -56,15 +56,15 @@ On the S(O) manual, total interest over 5 years is about ₹2,79,264. That is th
 
 The E manual at ₹16,009 a month looks tempting, but check the feature list in person first. The EX(O) automatic at ₹24,281 a month is the other sensible choice if you want an automatic for less than the S(O) automatic. Rivals like the Kia Seltos, Maruti Victoris and Tata Sierra are worth a test drive, but the Creta remains India's best-selling mid-size SUV, which usually helps resale and service reach.
 
-## January 2027 price hike: book now or wait?
+## January 2027 price hike: what changes now?
 
 Hyundai told the stock exchanges on 14 December 2026 that prices will rise by up to ₹30,000 in January 2027, varying by model and variant. If the full ₹30,000 lands on your variant, the on-road price rises by about ₹33,300 after road tax and TCS. Financed over 5 years at 9%, that adds about ₹691 a month to the EMI.
 
-The catch: booking in December does not always lock the December price. Many makers bill at the price on the invoice date, so ask your dealer two things in writing — when will my car be invoiced, and will you honour today's price if invoicing slips into January? Track every brand in our [January 2027 price hike tracker](/car-price-hike-january-2027/) and see Hyundai's coming models on our [upcoming Hyundai cars page](/upcoming-hyundai-cars/).
+The December window is closed, so the question now is your variant's exact January price. Many makers bill at the price on the invoice date, so ask your dealer two things in writing — what is my variant's January ex-showroom price, and when will my car be invoiced? Track every brand in our [January 2027 price hike tracker](/car-price-hike-january-2027/) and see Hyundai's coming models on our [upcoming Hyundai cars page](/upcoming-hyundai-cars/).
 
 ## Our verdict
 
-With ₹5 lakh down payment, buy the **Creta S(O) manual at about ₹23,613 a month** if you are comfortable with a manual, or the **S(O) automatic at about ₹26,954 a month** for city use. If the EMI plus fuel and insurance feels tight, step down to the EX(O) instead of stretching the loan to 7 years. And if you are buying this month, get the invoice date and price in writing before 31 December.
+With ₹5 lakh down payment, buy the **Creta S(O) manual at about ₹23,613 a month** if you are comfortable with a manual, or the **S(O) automatic at about ₹26,954 a month** for city use. If the EMI plus fuel and insurance feels tight, step down to the EX(O) instead of stretching the loan to 7 years. And if you are buying in January, get the exact January price and invoice date in writing before you pay any booking amount.
 
 ## Creta on-road price: common questions
 
@@ -82,6 +82,6 @@ Ex-showroom in Delhi, the Creta range is ₹10,95,700 to ₹20,48,200 in Decembe
 
 ### What is the top model price of Creta?
 
-The top model is ₹20,48,200 ex-showroom. Hyundai has announced a rise of up to ₹30,000 from January 2027, varying by variant, so this figure can rise from 1 January. Booking in December does not always lock the price — the invoice date often decides it, so get the invoice date and any price promise from your dealer in writing.
+The top model was ₹20,48,200 ex-showroom in December 2026. Hyundai has announced a rise of up to ₹30,000 from January 2027, varying by variant, so the January figure can be higher — get your variant's exact January price and invoice date from your dealer in writing.
 
 *Photo: CARS WORLD Kannada, CC BY 3.0, via Wikimedia Commons, cropped with banner added. Ex-showroom prices are Delhi figures from Hyundai's December 2026 price list, cross-checked against CarWale's Creta page, checked on 31 December 2026. On-road prices and EMI figures are our estimates with the assumptions stated above; your dealer quote and bank rate will differ.*

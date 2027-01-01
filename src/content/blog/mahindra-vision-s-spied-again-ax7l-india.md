@@ -2,6 +2,7 @@
 title: "Mahindra Vision S Spied Again: AX7L Badge, ₹8.5 Lakh Expected"
 description: "Mahindra Vision S spied again with AX7L badge, brown cabin and panoramic sunroof. Expected from ₹8.5 lakh, EMI ₹14,116, wait-or-buy verdict."
 pubDate: 2026-12-31T18:00:00+05:30
+updatedDate: 2027-01-01
 category: Car News
 tags: [mahindra vision s, mahindra vision s price, small scorpio, car spied india, upcoming cars]
 image: /images/mahindra-vision-s-spied-again-ax7l-india.jpg
@@ -57,7 +58,7 @@ The gap between the lowest and highest estimate is ₹2 lakh at the start, or ab
 
 **Wait if** you want the boxy Scorpio look, a diesel engine in a sub-4-metre SUV, or the long 2,665 mm wheelbase, which should mean more rear legroom than most rivals. Mahindra has confirmed new launches in the first half of 2027, and reports link a 12–13 February 2027 Mahindra event to this car, though the invite does not name it and one listing puts the launch much later. So the wait could be a few months, or longer.
 
-**Buy now if** you need a car this month. The Maruti Brezza starts at ₹7.55 lakh, the Hyundai Venue at ₹8 lakh and the Kia Syros at ₹8.42 lakh (December 2026 ex-showroom prices), and all three are on sale today. Prices rise from 1 January 2027 for many brands, so check our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you decide. See other launches in our [upcoming cars list](/upcoming-cars/) and [upcoming Mahindra cars](/upcoming-mahindra-cars/) page.
+**Buy now if** you need a car this month. The Maruti Brezza starts at ₹7.55 lakh, the Hyundai Venue at ₹8 lakh and the Kia Syros at ₹8.42 lakh (December 2026 ex-showroom prices), and all three are on sale today. Prices rose from 1 January 2027 for many brands, so check our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you decide. See other launches in our [upcoming cars list](/upcoming-cars/) and [upcoming Mahindra cars](/upcoming-mahindra-cars/) page.
 
 Do not pay any dealer a booking amount for the Vision S. Official bookings are not open.
 

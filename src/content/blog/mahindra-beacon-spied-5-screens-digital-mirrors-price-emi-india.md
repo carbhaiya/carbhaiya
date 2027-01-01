@@ -2,7 +2,7 @@
 title: "Mahindra Beacon Price, 5 Screens Spied, 11 Jan EMI"
 description: "Mahindra Beacon price expected at ₹25–32 lakh, EMI from ₹41,517. New spy shots show 5 screens and digital mirrors before the 11 January 2027 unveil."
 pubDate: 2026-12-26T07:30:00+05:30
-updatedDate: 2026-12-26
+updatedDate: 2027-01-01
 category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, 7 seater electric suv, upcoming mahindra cars, digital orvm]
 image: /images/mahindra-beacon-spied-5-screens-2027.jpg
@@ -56,7 +56,7 @@ Mahindra has shared no battery figures. Reports expect the Beacon to share packs
 
 The closest rival lands two days later: the [Tata Safari EV, reported to launch on 13 January 2027](/blog/tata-safari-ev-launch-date-expected-price-specs-india/) at an expected ₹23–32 lakh. The Mahindra XEV 9S is already on sale if you need a 7-seater EV today.
 
-**Wait if** you want a premium 7-seater EV — by 13 January you can compare the Beacon and Safari EV on price, battery and features before paying anyone. **Buy now if** you need a car this month, or a December offer on a car already on sale beats the expected Beacon EMI clearly. Do not pay a dealer booking amount for the Beacon until Mahindra opens official bookings. See more on our [Upcoming Mahindra Cars](/upcoming-mahindra-cars/) page.
+**Wait if** you want a premium 7-seater EV — by 13 January you can compare the Beacon and Safari EV on price, battery and features before paying anyone. **Buy now if** you need a car this month, or a car already on sale at its January price beats the expected Beacon EMI clearly. Do not pay a dealer booking amount for the Beacon until Mahindra opens official bookings. See more on our [Upcoming Mahindra Cars](/upcoming-mahindra-cars/) page.
 
 ## Mahindra Beacon: common questions
 

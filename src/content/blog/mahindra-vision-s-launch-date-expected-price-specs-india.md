@@ -2,7 +2,7 @@
 title: "Mahindra Vision S Price: 12 Feb, ₹9–15 Lakh Expected"
 description: "Mahindra Vision S (small Scorpio) is expected on 12 February 2027. Expected price ₹9–15 lakh, EMI from ₹14,946, engines, specs and whether you should wait."
 pubDate: 2026-12-22T15:14:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [mahindra vision s, small scorpio, upcoming cars, compact suv, car launch india, mahindra nu iq]
 image: /images/mahindra-vision-s-2027.jpg
@@ -78,7 +78,7 @@ Rival prices are December 2026 ex-showroom figures. Most brands raise prices fro
 
 **Wait for the Vision S if** you want a boxy, Scorpio-style SUV with more rear legroom, you want a diesel option, and you can wait till February 2027 or a little after. The February event should clear the price and feature picture.
 
-**Buy now if** you need a car this month, or your budget is under ₹9 lakh. The Nexon and Brezza start lower today, and December discounts plus January price hikes make waiting costlier for many buyers.
+**Buy now if** you need a car this month, or your budget is under ₹9 lakh. The Nexon and Brezza start lower today, and January price hikes now apply, so confirm the January price in writing.
 
 Do not pay any dealer a booking amount until Mahindra opens official bookings. Read our [upcoming car booking guide](/blog/upcoming-car-launch-guide-india/) first, and see other early-2027 launches in our [upcoming cars list](/upcoming-cars/).
 

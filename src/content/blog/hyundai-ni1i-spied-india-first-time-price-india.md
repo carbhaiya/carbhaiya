@@ -2,7 +2,7 @@
 title: "Hyundai Fortuner Rival Spied in India: 245hp Hybrid, ₹27 Lakh"
 description: "Hyundai Ni1i price is expected from about ₹27 lakh. Hyundai's Fortuner rival was spied in India for the first time today, with a 245hp strong hybrid expected."
 pubDate: 2026-12-29T18:00:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Car News
 tags: [hyundai ni1i, hyundai ni1i price, hyundai fortuner rival, hyundai 7 seater suv, upcoming hyundai cars]
 image: /images/hyundai-ni1i-spied-india-first-time-2027.jpg
@@ -50,7 +50,7 @@ Rivals named in reports are the Toyota Fortuner, Kia Sorento, Skoda Kodiaq, Volk
 
 ## Our verdict: do not wait, unless you can wait a year
 
-**Buy now if** you need a seven-seat SUV in the next few months. The Ni1i is expected only by **late 2027, possibly early 2028** — that is a year or more away, and dates this far out often slip. December discounts end on 31 December and most brands raise prices from January, so waiting has a real cost. **Wait only if** you specifically want a strong-hybrid seven-seater and your current car can run another year. Even then, do not plan your budget around ₹27 lakh until Hyundai confirms it.
+**Buy now if** you need a seven-seat SUV in the next few months. The Ni1i is expected only by **late 2027, possibly early 2028** — that is a year or more away, and dates this far out often slip. December discounts ended on 31 December 2026 and most brands' January hikes now apply, so waiting has a real cost. **Wait only if** you specifically want a strong-hybrid seven-seater and your current car can run another year. Even then, do not plan your budget around ₹27 lakh until Hyundai confirms it.
 
 ## People also ask
 

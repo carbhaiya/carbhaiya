@@ -1,8 +1,8 @@
 ---
-title: "Car Prices Rise From January 2027: Maruti, Hyundai, Tata Hikes Up to ₹35,000"
-description: "Car price hike January 2027: Maruti, Hyundai, Tata hikes up to ₹35,000. What it means for on-road price, EMI and a December booking."
+title: "Car Prices Rose From 1 January 2027: Hikes Up to ₹35,000"
+description: "Car price hike January 2027: Maruti, Hyundai, Tata hikes up to ₹35,000 now apply. What January buyers pay on-road and in EMI."
 pubDate: 2026-12-21T08:00:00+05:30
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 category: Car News
 tags: [car price hike, january 2027, maruti suzuki, hyundai, tata motors, car news india]
 image: /images/january-car-price-hike.jpg
@@ -14,9 +14,9 @@ featured: true
 
 Planning to buy a car in the new year? Read this first. Your budget may go up.
 
-Maruti Suzuki, Hyundai and Tata Motors will raise car prices from January 2027. The biggest rise is up to ₹35,000.
+Maruti Suzuki, Hyundai and Tata Motors raised car prices from 1 January 2027. The biggest rise is up to ₹35,000.
 
-The short answer is this. If you have already picked your car, buying in December can save you money. But if you are still confused between two cars, do not hurry. The wrong car will cost you much more than ₹30,000.
+The short answer is this. December prices and December offers ended on 31 December 2026, so January buyers now pay the new price. Confirm your exact variant's January price in writing — and if you are still confused between two cars, do not hurry. The wrong car will cost you much more than ₹30,000.
 
 ## Which company is raising prices?
 
@@ -48,13 +48,13 @@ Taking a loan? This extra amount will add about ₹799 to your monthly EMI. That
 
 Check your own numbers with our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/).
 
-## Should you buy in December or wait?
+## December window is closed: what should January buyers do?
 
-**Buy in December if:**
+**Buy now if:**
 
 - You have picked the car, variant and colour.
-- The dealer can bill the car in December. Get this in writing.
-- You are not losing a big December discount. Sometimes year-end offers save more than the price rise.
+- The dealer gives your variant's exact January price and invoice date in writing.
+- The January on-road price still fits your budget after the hike.
 
 **Wait if:**
 
@@ -62,7 +62,7 @@ Check your own numbers with our [on-road price calculator](/tools/on-road-price-
 - Your variant has a long waiting time.
 - The dealer cannot tell you clearly which price you will pay.
 
-Important: booking in December does not always lock today's price. In most cases, you pay the price on the day the car is billed or delivered.
+Important: a December booking did not always lock the December price. In most cases, you pay the price on the day the car is billed or delivered — so if you booked in December, check which price your invoice will carry.
 
 So ask the dealer one clear question: "If my car is billed in January, which price will I pay?" Get the answer in writing.
 
@@ -72,8 +72,8 @@ The price rise is real. Saving up to ₹38,500 is good money.
 
 But do not panic and buy in a hurry. You will drive this car for years. The right car matters more than a small saving.
 
-First pick the right car. Then use the December deadline to get a better deal.
+First pick the right car. Then get the exact January price in writing before you pay.
 
 Track every brand in our [January 2027 car price hike tracker](/car-price-hike-january-2027/), updated as companies confirm. Also read [how to check price hike news](/blog/how-to-read-car-price-hike-news-india/) and our [on-road price checklist](/blog/on-road-price-checklist-india/) before you pay the booking amount.
 
-*Representative image. Price rise details are as announced by the companies in December 2026. Model-wise new prices were not out at the time of writing.*
+*Representative image. Price rise details are as announced by the companies in December 2026; updated 1 January 2027. Model-wise January price lists were still awaited at the last check — confirm your variant with the dealer.*

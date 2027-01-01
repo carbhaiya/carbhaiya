@@ -2,7 +2,7 @@
 title: "Ertiga ₹8.95 Lakh: 10 Best 7 Seater Cars in India"
 description: "Best 7 seater car in India: Ertiga from ₹8.95 lakh, Gravite cheapest at ₹5.73 lakh. 10 picks with on-road price, EMI and January hike warning."
 pubDate: 2026-12-29T20:16:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best 7 seater car, maruti ertiga, nissan gravite, kia carens clavis, 7 seater cars india]
 image: /images/best-7-seater-car-ertiga-india.jpg
@@ -48,7 +48,7 @@ Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Roa
 
 **Buy the Gravite or Triber** only if the third row is for children and short trips. At ₹5.73 lakh and ₹5.81 lakh they are the cheapest way to get seven seats, but the small petrol engine will feel slow with seven adults and luggage on a highway.
 
-**Buy the Carens Clavis** if features matter most. It starts at ₹11.39 lakh and gives you petrol, diesel and CNG choices no rival matches at this price. Kia has announced a January rise of up to 2%, so a December invoice can save real money.
+**Buy the Carens Clavis** if features matter most. It starts at ₹11.39 lakh and gives you petrol, diesel and CNG choices no rival matches at this price. Kia announced a January rise of up to 2%, so confirm the exact January price in writing.
 
 **Buy the Safari, Scorpio N or XUV 7XO** if you want an SUV, not an MPV. All three start between ₹13.40 lakh and ₹13.99 lakh, but the third row in each suits children or short trips better than adults on long drives. Our [best SUV under ₹15 lakh guide](/blog/best-suv-under-15-lakh-on-road-price-india/) compares this budget in detail.
 
@@ -58,7 +58,7 @@ Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Roa
 
 This is the last week at December prices for several brands. Maruti and Hyundai have announced rises of up to ₹30,000, Tata up to ₹35,000, Mahindra up to 3.5% and Kia up to 2% from January 2027. The exact rise for each car above is not announced, so this is a warning, not a promise.
 
-If you are booking now, ask the dealer in writing which price applies — booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [December car discounts list](/blog/car-discounts-december-2026-india/) shows offers ending 31 December.
+If you are booking now, ask the dealer in writing which price applies — booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise; December offers ended on 31 December 2026, so confirm the January price in writing.
 
 ## Verdict
 

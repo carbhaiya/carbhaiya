@@ -2,7 +2,7 @@
 title: "3 Electric SUVs in 6 Days: 11, 13, 16 Jan Prices, EMI"
 description: "Three electric SUVs debut in 6 days in January 2027: Mahindra Beacon 11 Jan, Tata Safari EV 13 Jan, Hyundai Ioniq P 16 Jan. Expected prices and EMI inside."
 pubDate: 2026-12-27T07:30:00+05:30
-updatedDate: 2026-12-29
+updatedDate: 2027-01-01
 category: Electric Cars
 tags: [upcoming electric cars, electric suv january 2027, mahindra beacon price, tata safari ev price, hyundai ioniq p price]
 image: /images/3-electric-suvs-january-2027.jpg
@@ -53,7 +53,7 @@ The Ioniq P is the cheapest of the three and the one most families can actually 
 
 **Wait if** one of these three fits your budget and seats. Six days of patience gives you three real choices instead of one guess, and prices may only be announced after the debuts, possibly around the Bharat Mobility Expo from 4 February 2027.
 
-**Buy now if** you need a car this month, or a December offer on an EV already on sale is clearly cheaper. Remember, several carmakers raise prices from 1 January 2027 — check our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you book. Also compare running costs in our [petrol vs electric guide](/blog/petrol-vs-electric-car-india-running-cost/) and see every launch on our [Upcoming Cars](/upcoming-cars/) page.
+**Buy now if** you need a car this month, or an EV already on sale at its January price is clearly cheaper. Remember, several carmakers raised prices from 1 January 2027 — check our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you book. Also compare running costs in our [petrol vs electric guide](/blog/petrol-vs-electric-car-india-running-cost/) and see every launch on our [Upcoming Cars](/upcoming-cars/) page.
 
 Do not pay any dealer a booking amount for these three cars until the company opens official bookings and announces prices.
 
@@ -72,6 +72,6 @@ The expected price is ₹22–32 lakh ex-showroom, with EMI from about ₹36,535
 The expected price is ₹12–17 lakh ex-showroom, with EMI from about ₹19,928 a month. Hyundai has not announced official prices yet.
 
 **Should I buy an electric car now or wait for January 2027?**
-Wait till 16 January if the Beacon, Safari EV or Ioniq P fits your budget. Buy now only if you need a car immediately or a December offer is clearly cheaper.
+Wait till 16 January if the Beacon, Safari EV or Ioniq P fits your budget. Buy now only if you need a car immediately or a car already on sale is clearly cheaper at its January price.
 
 *Representative image — the carmakers have not released full official photos of all three SUVs yet, and we do not copy spy photos; this image is not any of the production cars. The 11 January Beacon unveil is confirmed by Mahindra; the 13 January Safari EV date is reported from Tata's invitation and the 16 January Ioniq P debut is reported. Expected prices were checked on 27 December 2026 and are not confirmed by the companies. EMI and on-road figures are our estimates with the assumptions stated above.*

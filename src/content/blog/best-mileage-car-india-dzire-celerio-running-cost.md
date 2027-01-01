@@ -2,7 +2,7 @@
 title: "Celerio 26.68 kmpl, Dzire 36.47: Best Mileage Car Picks"
 description: "Best mileage car in India: Dzire CNG AMT claims 36.47 km/kg at ₹2.47/km, Celerio petrol 26.68 kmpl. On-road price, EMI and monthly fuel maths inside."
 pubDate: 2026-12-28T20:16:00+05:30
-updatedDate: 2026-12-28
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best mileage car, dzire cng, celerio mileage, swift cng, victoris hybrid, running cost]
 image: /images/best-mileage-car-celerio-dzire-india.jpg
@@ -47,7 +47,7 @@ Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Roa
 
 ## The January price-hike catch
 
-Maruti told the stock exchanges on 15 December that prices of select models will rise by up to ₹30,000 from January 2027. If the full ₹30,000 landed on the Dzire CNG AMT, our on-road estimate would rise by ₹33,000 to about ₹10.26 lakh, and the EMI by ₹548 to ₹17,045 a month. That is a scenario, not an announced Dzire price. Track all brands on our [January 2027 price hike tracker](/car-price-hike-january-2027/), and check [December discounts](/blog/car-discounts-december-2026-india/) before the month ends. Comparing a wider budget? See our [best car under ₹10 lakh picks](/blog/best-car-under-10-lakh-on-road-price-india/).
+Maruti told the stock exchanges on 15 December that prices of select models rise by up to ₹30,000 from January 2027. If the full ₹30,000 landed on the Dzire CNG AMT, our on-road estimate would rise by ₹33,000 to about ₹10.26 lakh, and the EMI by ₹548 to ₹17,045 a month. That is a scenario, not an announced Dzire price. Track all brands on our [January 2027 price hike tracker](/car-price-hike-january-2027/); December discounts ended on 31 December 2026, so confirm the January price in writing. Comparing a wider budget? See our [best car under ₹10 lakh picks](/blog/best-car-under-10-lakh-on-road-price-india/).
 
 ## Verdict
 

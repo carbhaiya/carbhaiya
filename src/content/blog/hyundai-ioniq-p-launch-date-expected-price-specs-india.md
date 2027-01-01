@@ -2,7 +2,7 @@
 title: "Hyundai Ioniq P Cabin Spotted: 16 Jan Debut, ₹12–17 Lakh"
 description: "Hyundai Ioniq P cabin spotted with a big Pleos screen. Debut 16 January 2027, expected price ₹12–17 lakh, EMI from ₹19,928. Full details inside."
 pubDate: 2026-12-23T15:14:00+05:30
-updatedDate: 2026-12-26
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [hyundai ioniq p, hyundai ioniq p price, hyundai ioniq p cabin spotted, ioniq p launch date, compact electric suv india, upcoming cars, hyundai ev]
 image: /images/hyundai-ioniq-p-cabin-spotted-2027.jpg
@@ -73,7 +73,7 @@ You can track all of Hyundai's 2027 plans on our [upcoming Hyundai cars page](/u
 
 **Wait for the Ioniq P if** you want a compact EV, you can charge at home, and you can hold on till the 16 January reveal. The cabin, screen and ADAS news makes it look like a serious, well-equipped car — just budget ₹12 lakh or more, not under ₹10 lakh.
 
-**Buy now if** you need a car this month, you cannot charge at home, or a December discount on a petrol SUV beats waiting for an unconfirmed price. Do not pay any booking amount until Hyundai confirms the price and delivery time in writing.
+**Buy now if** you need a car this month, you cannot charge at home, or a petrol SUV at its January price beats waiting for an unconfirmed price. Do not pay any booking amount until Hyundai confirms the price and delivery time in writing.
 
 ## Hyundai Ioniq P: common questions
 
