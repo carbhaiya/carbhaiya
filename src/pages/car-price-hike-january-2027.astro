@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 const breadcrumbs = [{ name: 'Home', url: '/' }, { name: 'Car Price Hike January 2027 Tracker', url: '/car-price-hike-january-2027/' }];
-const updated = '24 December 2026';
+const updated = '1 January 2027';
 // Hike figures checked on 22 Dec 2026 against Autocar India's January 2027
 // price-hike list (20 Dec 2026) and company announcements as reported by
 // Business Standard, Telegraph India and PTI. "Up to" is the maximum rise;
@@ -38,7 +38,7 @@ const faqs = [
   { q: 'From when will the new car prices apply?', a: 'Most hikes apply from 1 January 2027. The exact rise varies by model and variant, and model-wise January price lists were not out when this tracker was last updated. Ask your dealer for the January price of your exact variant in writing.' },
   { q: 'Does booking in December lock the old price?', a: 'Not always. In most cases you pay the price on the day the car is billed or delivered, not the booking day. Before paying the booking amount, ask the dealer one clear question: "If my car is billed in January, which price will I pay?" Get the answer in writing.' },
   { q: 'How much extra will I pay on-road and in EMI?', a: 'Road tax is a percentage of the car price, so the on-road rise is bigger than the ex-showroom rise. With 10% road tax, a ₹35,000 hike becomes about ₹38,500 on-road. If that extra goes into a 5-year loan at 9% interest, the EMI rises by about ₹799 a month. Use our on-road price and EMI calculators for your own numbers.' },
-  { q: 'Which brands have not announced a January 2027 price hike?', a: 'As of 24 December 2026, Toyota and Volkswagen had not announced a January 2027 hike. Honda confirmed on 24 December 2026 a rise of up to ₹29,000 from 1 January 2027 (model-wise rise not out yet), and Nissan has indicated a 1% to 3% revision that is not final yet. We update this tracker when companies confirm.' },
+  { q: 'Which brands have not announced a January 2027 price hike?', a: 'As of 24 December 2026, Toyota and Volkswagen had not announced a January 2027 hike; this tracker was expiry-checked on 1 January 2027. Honda confirmed on 24 December 2026 a rise of up to ₹29,000 from 1 January 2027 (model-wise rise not out yet), and Nissan has indicated a 1% to 3% revision that is not final yet. We update this tracker when companies confirm.' },
 ];
 const schema = {
   '@context': 'https://schema.org',
@@ -95,7 +95,7 @@ const schema = {
       </tbody>
     </table>
   </div>
-  <p class="hub-note">Premium brands are also raising prices from January 2027: Citroën up to 3%, BMW and Mini up to 3%, Mercedes-Benz up to 2.5% on locally made models, Jeep and Audi up to 2%, and BYD ₹1 lakh on the Sealion 7 Dynamic variant only (₹41.90 lakh to ₹42.90 lakh, confirmed 31 December 2026) — <a href="/blog/byd-sealion-7-price-hike-january-2027-india/">see the Sealion 7 price maths</a>. Sources checked on {updated}: <a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626" rel="noopener">Autocar India's January 2027 price-hike list</a>, <a href="https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html" rel="noopener">Business Standard's report on Tata</a> and company announcements as reported in December 2026. Model-wise January price lists were not out at the time of writing, so confirm your variant's new price with the dealer.</p>
+  <p class="hub-note">Premium brands are also raising prices from January 2027: Citroën up to 3%, BMW and Mini up to 3%, Mercedes-Benz up to 2.5% on locally made models, Jeep and Audi up to 2%, and BYD ₹1 lakh on the Sealion 7 Dynamic variant only (₹41.90 lakh to ₹42.90 lakh, confirmed 31 December 2026) — <a href="/blog/byd-sealion-7-price-hike-january-2027-india/">see the Sealion 7 price maths</a>. Sources checked on {updated}: <a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626" rel="noopener">Autocar India's January 2027 price-hike list</a>, <a href="https://www.business-standard.com/companies/news/tata-motors-pv-raises-vehicle-prices-by-up-to-35-000-from-january-2027-126121700786_1.html" rel="noopener">Business Standard's report on Tata</a> and company announcements as reported in December 2026. Confirm your variant's January price with the dealer in writing.</p>
 
   <div class="section-head hub-head"><h2>What the hike really costs you</h2></div>
   <p class="hub-intro">The hike is on the ex-showroom price — the price of the car alone, before tax and insurance. You pay the on-road price, and road tax is a percentage of the car price, so your total rise is bigger than the headline number. Here is the real maths, assuming 10% road tax and the extra amount added to a 5-year loan at 9% interest:</p>
@@ -117,7 +117,7 @@ const schema = {
 
   <div class="section-head hub-head"><h2>January 2027 price hike: common questions</h2></div>
   {faqs.map((f) => (<><h3 class="hub-q">{f.q}</h3><p class="hub-intro">{f.a}</p></>))}
-  <p class="hub-note"><strong>31 December 2026:</strong> today is the last day at December prices for brands whose hike starts 1 January 2027. For the Hyundai Creta, the full up-to-₹30,000 rise would add about ₹33,300 on-road — see the <a href="/blog/hyundai-creta-emi-5-lakh-down-payment-on-road-price-india/">Creta on-road price and EMI maths</a>. Model-wise January lists were still not published when checked on 31 December 2026.</p>
+  <p class="hub-note"><strong>1 January 2027 update:</strong> December prices and December discount schemes have ended for brands whose hike started 1 January 2027, and the BYD Sealion 7 Dynamic now costs ₹42.90 lakh (up ₹1 lakh). For the Hyundai Creta, the full up-to-₹30,000 rise would add about ₹33,300 on-road — see the <a href="/blog/hyundai-creta-emi-5-lakh-down-payment-on-road-price-india/">Creta on-road price and EMI maths</a>. Ask your dealer for the model-wise January price of your exact variant in writing.</p>
   <p class="hub-note">Last updated {updated}. Hike figures are as announced by the companies in December 2026 and may change by model and variant. We update this tracker when makers confirm model-wise prices.</p>
 </div></section>
 <style>
