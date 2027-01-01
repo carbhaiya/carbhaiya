@@ -12,7 +12,7 @@ draft: false
 featured: true
 ---
 
-The **Dzire on road price** starts at an estimated **₹7.52 lakh** for the base LXi petrol manual. The variant most families should buy, the ZXi petrol manual, works out to about **₹9.69 lakh on-road** with an EMI of about **₹16,088 a month**. That keeps it under ₹10 lakh on-road — but only just, and January could change that.
+The **Dzire on road price** starts at an estimated **₹7.52 lakh** for the base LXi petrol manual. The variant most families should buy, the ZXi petrol manual, works out to about **₹9.69 lakh on-road** with an EMI of about **₹16,088 a month**. That kept it under ₹10 lakh on-road at December 2026 prices — January prices now apply, so confirm your variant's exact January price in writing.
 
 **Highlights**
 
@@ -51,9 +51,9 @@ Skip the **LXi** unless the budget is strict. It is nearly ₹1 lakh cheaper tha
 
 ## The January price hike warning
 
-Maruti Suzuki told the stock exchanges on 15 December that select models will rise by up to ₹30,000 from January 2027. It has not named the models. If the full ₹30,000 lands on the Dzire, the on-road price rises by about ₹33,000 after road tax, and the EMI by about ₹548 a month. The ZXi manual would move from ₹9.69 lakh to about ₹10.02 lakh on-road — across the ₹10 lakh line many buyers set.
+Maruti Suzuki told the stock exchanges on 15 December that select models would rise by up to ₹30,000 from January 2027, and that rise now applies. It has not named the models. If the full ₹30,000 lands on the Dzire, the on-road price rises by about ₹33,000 after road tax, and the EMI by about ₹548 a month. The ZXi manual would move from ₹9.69 lakh to about ₹10.02 lakh on-road — across the ₹10 lakh line many buyers set.
 
-If you are booking in December, ask the dealer in writing which price applies to your car: the booking date or the invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [Brezza and Victoris 2027-at-2026-price report](/blog/maruti-brezza-victoris-2027-car-2026-price-offer-india/) shows how Maruti is handling year-end bookings. If an SUV suits you better, see our [best SUV under ₹15 lakh on-road guide](/blog/best-suv-under-15-lakh-on-road-price-india/), and for every body type inside this budget, see our [best car under ₹10 lakh on-road list](/blog/best-car-under-10-lakh-on-road-price-india/).
+December prices have ended, so if you are booking now, ask the dealer in writing for your variant's exact January price and invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [Brezza and Victoris 2027-at-2026-price report](/blog/maruti-brezza-victoris-2027-car-2026-price-offer-india/) shows how Maruti handled year-end bookings. If an SUV suits you better, see our [best SUV under ₹15 lakh on-road guide](/blog/best-suv-under-15-lakh-on-road-price-india/), and for every body type inside this budget, see our [best car under ₹10 lakh on-road list](/blog/best-car-under-10-lakh-on-road-price-india/).
 
 ## People also ask
 

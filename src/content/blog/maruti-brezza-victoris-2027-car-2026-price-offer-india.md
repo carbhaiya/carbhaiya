@@ -60,7 +60,7 @@ The Brezza ZXi+ AT is ₹13,59,900 ex-showroom. With 10% road tax, 1% TCS and �
 **Which Victoris variant is in the 2027-at-2026-price offer?**
 Only the Victoris ZXi+ (O) 1.5 petrol manual, at ₹15,48,000 ex-showroom, in select colours. Its booking window was 24–29 December 2026 and has now ended.
 
-**Does booking in December lock the old price?**
-Not by itself. Maruti's normal terms apply the price on the invoice date. This offer is useful only if the dealer confirms the 2026 price for your 2027 car in writing.
+**Did booking in December lock the old price?**
+Not by itself. Maruti's normal terms apply the price on the invoice date. The offer was useful only if the dealer confirmed the 2026 price for your 2027 car in writing — if you booked, check which price your invoice carries.
 
 *Source: Maruti Suzuki advertisement reported 25–26 December 2026 (booking window 24–29 December, two variants, select colours) and Maruti's 15 December 2026 stock-exchange filing (up to ₹30,000 hike on select models from January 2027). Prices are December 2026 ex-showroom figures checked against published December lists on 26 December 2026 and rechecked on 30 December 2026 after the offer closed; confirm the final on-road price with your dealer. Representative image: Maruti Suzuki Brezza (DriveSpark, CC BY 3.0, via Wikimedia Commons; earlier model year), edited with our banner.*

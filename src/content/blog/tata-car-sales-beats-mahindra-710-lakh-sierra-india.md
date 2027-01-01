@@ -14,7 +14,7 @@ featured: true
 
 **Tata car sales** have crossed **7.10 lakh cars and SUVs in January-November 2026** — 7,09,835 factory dispatches, up 34% from a year ago. That puts Tata at No. 2 in India, ahead of Mahindra's 6,71,704 units in the same period. Maruti Suzuki stays far ahead at about 19.8 lakh.
 
-This is wholesale data, meaning cars sent from the factory to dealers, not final registrations. December figures are still to come, so Tata should cross 7.50 lakh for the full year. For buyers, the useful part is *which* Tata cars people are actually buying — and what they cost on-road today, before Tata's January 2027 price rise of up to ₹35,000.
+This is wholesale data, meaning cars sent from the factory to dealers, not final registrations. December figures are still to come, so Tata should cross 7.50 lakh for the full year. For buyers, the useful part is *which* Tata cars people are actually buying — and what they cost on-road at December 2026 prices, before Tata's January 2027 price rise of up to ₹35,000 took effect.
 
 **Highlights**
 
@@ -43,9 +43,9 @@ Mahindra is not shrinking — its dispatches grew about 17% to 6,71,704. Tata si
 
 ## Should you buy a Tata now or wait?
 
-If you have picked a Punch, Nexon or Sierra, December booking can save real money. Tata has announced a rise of up to ₹35,000 from 1 January 2027 across petrol, diesel, CNG and electric cars. On a Nexon, even a ₹20,000 rise adds about ₹22,000 on-road and roughly ₹365 a month to the EMI in our estimate. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand.
+If you have picked a Punch, Nexon or Sierra, December prices are gone — January prices now apply. Tata announced a rise of up to ₹35,000 from 1 January 2027 across petrol, diesel, CNG and electric cars. On a Nexon, even a ₹20,000 rise adds about ₹22,000 on-road and roughly ₹365 a month to the EMI in our estimate. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand.
 
-But do not rush only for the headline. A December car is a 2026 model year, which can mean a slightly lower resale value later. The saving protects you only if the invoice is also raised in December — get that in writing from the dealer. Also check our [upcoming Tata cars guide](/upcoming-tata-cars/) before you decide, because the Safari EV arrives in January 2027.
+But do not rush only for the headline. A car invoiced in December 2026 is a 2026 model year, which can mean a slightly lower resale value later. If you booked in December, the saving protected you only if the invoice was also raised in December — check in writing which price your invoice carries. Also check our [upcoming Tata cars guide](/upcoming-tata-cars/) before you decide, because the Safari EV arrives in January 2027.
 
 ## Frequently asked questions
 
@@ -63,6 +63,6 @@ The Sierra starts at ₹11.59 lakh ex-showroom in December 2026. In our estimate
 
 ### Will Tata car prices rise in January 2027?
 
-Yes. Tata has announced a rise of up to ₹35,000 from 1 January 2027 on its full range, including electric cars. The exact rise will differ by model and variant.
+Yes. Tata announced a rise of up to ₹35,000 from 1 January 2027 on its full range, including electric cars, and it now applies. The exact rise differs by model and variant — confirm your variant's January price in writing.
 
 *Source: Autocar Professional analysis of Tata Motors wholesale disclosures, published 29 December 2026; December 2026 ex-showroom prices checked 30 December 2026. Wholesale means factory dispatches to dealers, not registrations. On-road and EMI figures are our estimates with the assumptions stated above. Image: Tata Sierra, photo by Gpkp, CC BY-SA 4.0, via Wikimedia Commons, edited by us. Confirm the final price with your dealer before booking.*

@@ -16,7 +16,7 @@ featured: true
 
 - With **₹5 lakh down payment**, the popular **Mahindra Scorpio N Z6 diesel manual** works out to about **₹30,325 a month** EMI. The base **Z2 petrol manual** is about **₹22,307 a month**.
 - These figures use the estimated on-road price, a **5-year loan** and **9% interest**. On-road price means ex-showroom price plus road tax, insurance and other charges.
-- Mahindra has announced a price rise of **up to 3.5% from 1 January 2027** (average 1.5%). If you want today's price, ask the dealer in writing when your car will be delivered — a booking alone may not lock the price.
+- Mahindra announced a price rise of **up to 3.5% from 1 January 2027** (average 1.5%), and it now applies. December prices have ended — confirm your variant's exact January price and delivery date in writing. The figures below use December 2026 prices, labelled as such.
 
 Here is the short answer. If you have ₹5 lakh ready, the Scorpio N Z6 diesel is the sweet spot for most families who want the stronger diesel engine without top-variant money. The base Z2 gives a much lower EMI, but check its feature list in person first. Do not stretch to the Z8L 4WD automatic only because the EMI looks manageable — fuel, insurance and service also come every year.
 
@@ -55,13 +55,13 @@ The top Z8L diesel 4WD automatic at ₹49,496 a month is a different budget alto
 
 ## January 2027 price hike: book now or wait?
 
-Mahindra announced on 4 December 2026 that SUV prices will rise by up to 3.5% from 1 January 2027, with an average rise of 1.5%, varying by model and variant. On the Z6 diesel manual at ₹17,17,000, the average 1.5% rise would add about ₹25,755 ex-showroom (about ₹28,588 on-road, roughly ₹593 a month extra EMI on our terms). At the full 3.5%, it would add about ₹60,095 ex-showroom (about ₹66,705 on-road, roughly ₹1,385 a month extra). Mahindra has not published the exact Scorpio N variant-wise rise yet, so treat these as estimates from the announced percentages, not quoted prices.
+Mahindra announced on 4 December 2026 that SUV prices would rise by up to 3.5% from 1 January 2027, with an average rise of 1.5%, varying by model and variant — that rise now applies. On the Z6 diesel manual at ₹17,17,000, the average 1.5% rise would add about ₹25,755 ex-showroom (about ₹28,588 on-road, roughly ₹593 a month extra EMI on our terms). At the full 3.5%, it would add about ₹60,095 ex-showroom (about ₹66,705 on-road, roughly ₹1,385 a month extra). Mahindra has not published the exact Scorpio N variant-wise rise yet, so treat these as estimates from the announced percentages, not quoted prices.
 
-The catch: booking in December does not always lock the December price. Mahindra's terms have linked the price to delivery, so ask your dealer two things in writing — when will my car be delivered, and will you honour today's price if delivery slips into January? Track every brand in our [January 2027 price hike tracker](/car-price-hike-january-2027/) and see Mahindra's coming models on our [upcoming Mahindra cars page](/upcoming-mahindra-cars/).
+The catch: booking in December did not always lock the December price. Mahindra's terms have linked the price to delivery, so if you booked in December, ask your dealer two things in writing — when will my car be delivered, and which price will my invoice carry? If you are booking now, get the exact January price in writing. Track every brand in our [January 2027 price hike tracker](/car-price-hike-january-2027/) and see Mahindra's coming models on our [upcoming Mahindra cars page](/upcoming-mahindra-cars/).
 
 ## Our verdict
 
-With ₹5 lakh down payment, buy the **Scorpio N Z6 diesel manual at about ₹30,325 a month** if you want the best balance of price and power, or the **Z8S petrol automatic at about ₹35,141 a month** for city use. If the EMI plus fuel and insurance feels tight, step down to the Z2 instead of stretching the loan to 7 years. And if you are buying this month, get the delivery date and price in writing before 31 December.
+With ₹5 lakh down payment, buy the **Scorpio N Z6 diesel manual at about ₹30,325 a month** if you want the best balance of price and power, or the **Z8S petrol automatic at about ₹35,141 a month** for city use. If the EMI plus fuel and insurance feels tight, step down to the Z2 instead of stretching the loan to 7 years. And if you are buying now, get the delivery date and your variant's exact January price in writing before you pay the booking amount.
 
 ## Mahindra Scorpio N EMI: common questions
 
@@ -77,7 +77,7 @@ We estimate ₹19,60,870 for the Z6 diesel manual, using 10% road tax, 1% TCS an
 
 Mahindra has announced a rise of up to 3.5% (average 1.5%) across its SUV range from 1 January 2027. The exact increase for each Scorpio N variant is not published yet, so 3.5% is the maximum, not a fixed amount for every variant.
 
-### Does booking in December lock the current Scorpio N price?
+### Did booking in December lock the December Scorpio N price?
 
 Not always. The delivery or invoice date often decides the price, so get the expected delivery date and any price promise from your dealer in writing before you pay the booking amount.
 

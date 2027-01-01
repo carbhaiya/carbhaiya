@@ -21,7 +21,7 @@ Seven seats are in the news today. Hyundai's Fortuner rival was [spied in India 
 - **Best overall:** Maruti Ertiga — from ₹8.95 lakh, about ₹10,39,500 on-road in our estimate, EMI about ₹17,263/month. CNG version claims 26.11 km/kg.
 - **Cheapest:** Nissan Gravite — ₹5.73 lakh, about ₹6,85,300 on-road, EMI about ₹11,381/month.
 - **Best features:** Kia Carens Clavis — from ₹11.39 lakh, petrol, diesel or CNG, about ₹13,07,900 on-road.
-- **Deadline warning:** Maruti, Hyundai, Kia, Tata and Mahindra have announced January 2027 price rises. Booking by 31 December may not lock today's price — get it in writing.
+- **January prices now apply:** December prices ended on 31 December 2026, and the announced January 2027 rises from Maruti, Hyundai, Kia, Tata and Mahindra now apply — confirm your variant's exact January price in writing. The prices below are December 2026 figures, labelled as such.
 
 ## Best 7 seater cars in India, compared
 
@@ -56,7 +56,7 @@ Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Roa
 
 ## The January price-rise warning
 
-This is the last week at December prices for several brands. Maruti and Hyundai have announced rises of up to ₹30,000, Tata up to ₹35,000, Mahindra up to 3.5% and Kia up to 2% from January 2027. The exact rise for each car above is not announced, so this is a warning, not a promise.
+December prices ended on 31 December 2026. Maruti and Hyundai announced rises of up to ₹30,000, Tata up to ₹35,000, Mahindra up to 3.5% and Kia up to 2% from January 2027, and those rises now apply. The exact rise for each car above was not announced model-wise, so confirm your variant's January price in writing.
 
 If you are booking now, ask the dealer in writing which price applies — booking date or invoice date. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise; December offers ended on 31 December 2026, so confirm the January price in writing.
 
