@@ -3,6 +3,8 @@ import { fmtDateShort, readingTime } from '../lib/site';
 import { webpSrcset } from '../lib/images';
 const { post, eager = false } = Astro.props;
 const srcset = webpSrcset(post.data.image);
+const upd = post.data.updatedDate;
+const showUpdated = upd && upd.valueOf() > post.data.pubDate.valueOf();
 ---
 <article class="card">
   <a class="card-media" href={`/blog/${post.id}/`} aria-label={post.data.title}>
@@ -15,6 +17,6 @@ const srcset = webpSrcset(post.data.image);
   <div class="card-body">
     <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
     <p>{post.data.description}</p>
-    <p class="meta"><time datetime={post.data.pubDate.toISOString()}>{fmtDateShort(post.data.pubDate)}</time> · {readingTime(post.body)} min read</p>
+    <p class="meta">{showUpdated ? <>Updated <time datetime={upd.toISOString()}>{fmtDateShort(upd)}</time></> : <time datetime={post.data.pubDate.toISOString()}>{fmtDateShort(post.data.pubDate)}</time>} · {readingTime(post.body)} min read</p>
   </div>
 </article>

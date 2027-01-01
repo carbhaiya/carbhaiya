@@ -1,39 +1,39 @@
 ---
-title: "5 SUVs Under ₹10 Lakh On-Road, EMI From ₹12,571"
+title: "SUVs under ₹10 lakh on-road: five picks, January prices checked"
 description: "Best SUV under 10 lakh on-road in India: Nexon, Brezza, Kylaq, Fronx and Punch compared with on-road price, EMI and the January 2027 hike warning."
 pubDate: 2026-12-31T20:16:00+05:30
 updatedDate: 2027-01-01
 category: Buying Guide
 tags: [suv under 10 lakh, best suv under 10 lakh, tata nexon, maruti brezza, skoda kylaq]
-image: /images/best-suv-under-10-lakh-punch-india.jpg
-imageAlt: "Blue Tata Punch front three-quarter view, full car in frame, under a yellow banner reading SUV Under 10 Lakh"
+image: /images/best-suv-under-10-lakh-punch-india-clean.jpg
+imageAlt: "Blue Tata Punch front three-quarter view, full car in frame"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
 ---
 
-The best **SUV under 10 lakh** on-road in India is the **Tata Nexon Smart+**. It costs ₹8,26,990 ex-showroom in December 2026, which works out to about **₹9,64,689 on-road** in our estimate, with an EMI of about ₹13,734 a month. It is a full compact SUV with a five-star Bharat NCAP rating, not a small hatchback dressed up as one.
+The best **SUV under 10 lakh** on-road in India is the **Tata Nexon Smart+**. It costs ₹8,26,990 ex-showroom in December 2026, which works out to about **₹9,64,689 on-road** in our estimate, with an EMI of about ₹16,020 a month. It is a full compact SUV with a five-star Bharat NCAP rating, not a small hatchback dressed up as one.
 
 Most "SUV under ₹10 lakh" lists use the ex-showroom price. That misleads buyers. Road tax and insurance add roughly ₹1.35 lakh at this price, so a ₹9.50 lakh SUV is really a ₹10.85 lakh car. Every pick below stays under ₹10 lakh **on-road** in our estimate.
 
 **Highlights**
 
-- **Best overall:** Tata Nexon Smart+ — est. on-road ₹9,64,689, EMI about ₹13,734/month.
-- **Cheapest here:** Tata Punch Pure+ S — est. on-road ₹8,87,689, EMI about ₹12,571/month, with a sunroof.
-- **Easiest to own:** Maruti Brezza LXi 1.5 — est. on-road ₹9,78,890, EMI about ₹13,948/month.
+- **Best overall:** Tata Nexon Smart+ — est. on-road ₹9,64,689, EMI about ₹16,020/month.
+- **Cheapest here:** Tata Punch Pure+ S — est. on-road ₹8,87,689, EMI about ₹14,742/month, with a sunroof.
+- **Easiest to own:** Maruti Brezza LXi 1.5 — est. on-road ₹9,78,890, EMI about ₹16,256/month.
 - **The catch:** these are December 2026 prices. Tata, Maruti and Skoda announced January 2027 rises that apply from 1 January 2027, so the same variant can cost more now — confirm the January price in writing.
 
 ## SUVs under ₹10 lakh on-road, compared
 
-Prices are December 2026 ex-showroom figures checked on 31 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote. Redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Prices are December 2026 ex-showroom figures checked on 31 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote. Redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| SUV (variant) | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Tata Punch Pure+ S petrol MT | ₹7,56,990 | ₹8,87,689 | ₹12,571 |
-| Maruti Fronx Delta Plus 1.2 MT | ₹8,19,500 | ₹9,56,450 | ₹13,609 |
-| Tata Nexon Smart+ petrol MT | ₹8,26,990 | ₹9,64,689 | ₹13,734 |
-| Skoda Kylaq Classic+ 1.0 TSI MT | ₹8,29,000 | ₹9,66,900 | ₹13,767 |
-| Maruti Brezza LXi 1.5 MT | ₹8,39,900 | ₹9,78,890 | ₹13,948 |
+| SUV (variant) | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Tata Punch Pure+ S petrol MT | ₹7,56,990 | ₹8,87,689 | ₹14,742 | ₹1,77,538 |
+| Maruti Fronx Delta Plus 1.2 MT | ₹8,19,500 | ₹9,56,450 | ₹15,883 | ₹1,91,290 |
+| Tata Nexon Smart+ petrol MT | ₹8,26,990 | ₹9,64,689 | ₹16,020 | ₹1,92,938 |
+| Skoda Kylaq Classic+ 1.0 TSI MT | ₹8,29,000 | ₹9,66,900 | ₹16,057 | ₹1,93,380 |
+| Maruti Brezza LXi 1.5 MT | ₹8,39,900 | ₹9,78,890 | ₹16,256 | ₹1,95,778 |
 
 One number decides this whole list: to stay under ₹10 lakh on-road with our assumptions, the ex-showroom price must be **₹8,59,091 or less**. That is why the Brezza VXi Turbo (₹8,69,900 ex-showroom) and Nexon Smart+ AMT (₹8,96,990) miss out, even though both look "under ₹10 lakh" in advertisements. If you want an automatic, see our [best automatic cars under ₹10 lakh on-road](/blog/best-automatic-car-under-10-lakh-on-road-price-india/) list instead.
 
@@ -49,7 +49,7 @@ If your budget can stretch a little, our [best SUVs under ₹15 lakh on-road](/b
 
 ## January 2027 prices: what changes?
 
-Prices rose from 1 January 2027. Tata has announced up to ₹35,000, Maruti Suzuki up to ₹30,000 on select models, Hyundai up to ₹30,000 and Skoda up to 3%. If the full Tata rise lands on the Nexon Smart+, its on-road price rises by about ₹38,500 and the EMI by about ₹581 a month — it would still stay under ₹10 lakh on-road in our estimate, but only just. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. December prices have ended — confirm your variant's exact January price and invoice date with the dealer in writing.
+**Update, 1 January 2027:** January prices now apply, but no maker had published a variant-wise January price list when we checked on 1 January — only the announced "up to" rises. The table above is December 2026 prices, labelled as such; the worst case at the full announced rise is worked out here. Prices rose from 1 January 2027. Tata has announced up to ₹35,000, Maruti Suzuki up to ₹30,000 on select models, Hyundai up to ₹30,000 and Skoda up to 3%. If the full Tata rise lands on the Nexon Smart+, its on-road price rises by about ₹38,500 to about ₹10,03,189 and the EMI by about ₹639 a month — it would cross ₹10 lakh on-road in our estimate. The Brezza LXi would also cross (about ₹10,11,890) if Maruti's full ₹30,000 rise lands on it. The Punch Pure+ S, Fronx Delta Plus and Kylaq Classic+ stay under ₹10 lakh even at the full announced rise (about ₹9,26,189, ₹9,89,450 and ₹9,94,257). Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. December prices have ended — confirm your variant's exact January price and invoice date with the dealer in writing.
 
 ## Frequently asked questions
 

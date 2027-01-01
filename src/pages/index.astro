@@ -2,15 +2,37 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
-import { CATEGORIES, categorySlug, fmtDateShort, readingTime } from '../lib/site';
+import { CATEGORIES, categorySlug, categoryUrl, fmtDateShort, readingTime } from '../lib/site';
 import { webpSrcset } from '../lib/images';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const lead = posts[0]; // Top story = sabse nayi post, hamesha
-const rail = posts.filter((p) => p.id !== lead.id).slice(0, 4);
-const latest = posts.filter((p) => p.id !== lead.id).slice(0, 6);
-const featured = posts.filter((p) => p.data.featured);
-const byCategory = (c: string) => posts.filter((p) => p.data.category === c).slice(0, 3);
+// Homepage dedupe (1 Jan 2027): ek post ek hi section mein dikhe — Top Story, rail,
+// Latest, category aur Start here ke beech repeat nahi.
+const shown = new Set<string>([lead.id]);
+const take = (list: typeof posts, n: number) => {
+  const picked = list.filter((p) => !shown.has(p.id)).slice(0, n);
+  picked.forEach((p) => shown.add(p.id));
+  return picked;
+};
+const rail = take(posts, 4);
+const latest = take(posts, 6);
+// Start here = evergreen first-time buyer guides, latest news nahi
+const ESSENTIALS = [
+  'first-car-buying-guide-india',
+  'car-loan-emi-down-payment-guide-india',
+  'on-road-price-checklist-india',
+  'car-insurance-guide-india',
+  'used-car-buying-checklist-india',
+  'petrol-vs-electric-car-india-running-cost',
+  'car-maintenance-cost-india',
+  'automatic-vs-manual-car-india',
+];
+const essentials = take(ESSENTIALS.map((id) => posts.find((p) => p.id === id)).filter(Boolean) as typeof posts, 6);
+const byCategory = (c: string) => take(posts.filter((p) => p.data.category === c), 3);
+const categorySections = ['Electric Cars', 'Buying Guide', 'Car Tips']
+  .map((category) => ({ category, items: byCategory(category) }))
+  .filter((s) => s.items.length > 0);
 const leadSrcset = webpSrcset(lead.data.image);
 ---
 <BaseLayout preloadImage={lead.data.image}>
@@ -73,25 +95,25 @@ const leadSrcset = webpSrcset(lead.data.image);
     </div>
   </div></section>
 
-  {['Electric Cars', 'Buying Guide', 'Car Tips'].map((category) => byCategory(category).length > 0 && (
+  {categorySections.map(({ category, items }) => (
     <section class="section cat-section"><div class="wrap">
       <div class="section-head"><h2>{category}</h2><a href={`/category/${categorySlug(category)}/`}>More {category} →</a></div>
-      <div class="grid">{byCategory(category).map((post) => <PostCard post={post} />)}</div>
+      <div class="grid">{items.map((post) => <PostCard post={post} />)}</div>
     </div></section>
   ))}
 
-  {featured.length > 0 && (
+  {essentials.length > 0 && (
     <section class="section soft"><div class="wrap">
       <div class="section-head"><h2>Start here: buyer essentials</h2></div>
-      <p class="sub">The guides every first-time buyer should read before booking.</p>
-      <div class="grid">{featured.slice(0, 3).map((post) => <PostCard post={post} />)}</div>
+      <p class="sub">The guides every first-time buyer should read before booking — loan, insurance, on-road price and more.</p>
+      <div class="grid">{essentials.map((post) => <PostCard post={post} />)}</div>
     </div></section>
   )}
 
   <section class="section"><div class="wrap">
     <div class="section-head"><h2>Choose a topic</h2></div>
     <p class="sub">Browse by what you need right now.</p>
-    <p>{CATEGORIES.map((c) => <a class="pill" href={`/category/${categorySlug(c)}/`}>{c}</a>)}</p>
+    <p>{CATEGORIES.map((c) => <a class="pill" href={categoryUrl(c)}>{c}</a>)}</p>
     <div class="trust-strip">
       <div><h3>Verified facts first</h3><p>Prices, dates and specifications are checked against official sources, and expected figures are labelled as expected.</p></div>
       <div><h3>Clear verdicts</h3><p>Every guide says who should buy, who should skip, and what the car will really cost to own.</p></div>

@@ -1,5 +1,5 @@
 ---
-title: "Ertiga ₹8.95 Lakh: 10 Best 7 Seater Cars in India"
+title: "Best 7 seater cars in India: is the Ertiga still the family pick?"
 description: "Best 7 seater car in India: Ertiga from ₹8.95 lakh, Gravite cheapest at ₹5.73 lakh. 10 picks with on-road price, EMI and January hike warning."
 pubDate: 2026-12-29T20:16:00+05:30
 updatedDate: 2027-01-01
@@ -25,20 +25,20 @@ Seven seats are in the news today. Hyundai's Fortuner rival was [spied in India 
 
 ## Best 7 seater cars in India, compared
 
-Prices are December 2026 starting ex-showroom figures. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote.
+Prices are December 2026 starting ex-showroom figures. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote.
 
-| Car | Ex-showroom from | Est. on-road | EMI/month | Best for |
-|---|---:|---:|---:|---|
-| Nissan Gravite | ₹5,73,000 | ₹6,85,300 | ₹11,381 | Cheapest seven seats |
-| Renault Triber | ₹5,81,000 | ₹6,94,100 | ₹11,527 | Tight budget, city use |
-| Maruti Ertiga | ₹8,95,000 | ₹10,39,500 | ₹17,263 | Most families, CNG running cost |
-| Toyota Rumion | ₹9,79,000 | ₹11,31,900 | ₹18,797 | Ertiga twin, Toyota service |
-| Kia Carens Clavis | ₹11,39,000 | ₹13,07,900 | ₹21,720 | Features, diesel option |
-| Tata Safari | ₹13,40,000 | ₹15,29,000 | ₹25,392 | Big SUV feel |
-| Mahindra Scorpio N | ₹13,69,000 | ₹15,60,900 | ₹25,921 | Rough roads |
-| Mahindra XUV 7XO | ₹13,99,000 | ₹15,93,900 | ₹26,469 | Family SUV, equipment |
-| Hyundai Alcazar | ₹14,51,000 | ₹16,51,100 | ₹27,419 | Smooth petrol or diesel |
-| Toyota Innova Hycross | ₹19,59,000 | ₹22,09,900 | ₹36,699 | Comfort, hybrid mileage |
+| Car | Ex-showroom from | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Best for |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Nissan Gravite | ₹5,73,000 | ₹6,85,300 | ₹11,381 | ₹1,37,060 | Cheapest seven seats |
+| Renault Triber | ₹5,81,000 | ₹6,94,100 | ₹11,527 | ₹1,38,820 | Tight budget, city use |
+| Maruti Ertiga | ₹8,95,000 | ₹10,39,500 | ₹17,263 | ₹2,07,900 | Most families, CNG running cost |
+| Toyota Rumion | ₹9,79,000 | ₹11,31,900 | ₹18,797 | ₹2,26,380 | Ertiga twin, Toyota service |
+| Kia Carens Clavis | ₹11,39,000 | ₹13,07,900 | ₹21,720 | ₹2,61,580 | Features, diesel option |
+| Tata Safari | ₹13,40,000 | ₹15,29,000 | ₹25,392 | ₹3,05,800 | Big SUV feel |
+| Mahindra Scorpio N | ₹13,69,000 | ₹15,60,900 | ₹25,921 | ₹3,12,180 | Rough roads |
+| Mahindra XUV 7XO | ₹13,99,000 | ₹15,93,900 | ₹26,469 | ₹3,18,780 | Family SUV, equipment |
+| Hyundai Alcazar | ₹14,51,000 | ₹16,51,100 | ₹27,419 | ₹3,30,220 | Smooth petrol or diesel |
+| Toyota Innova Hycross | ₹19,59,000 | ₹22,09,900 | ₹36,699 | ₹4,41,980 | Comfort, hybrid mileage |
 
 Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 

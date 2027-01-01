@@ -1,5 +1,5 @@
 ---
-title: "Best Car Under ₹10 Lakh: 5 On-Road Picks, EMI ₹16,020"
+title: "Best car under ₹10 lakh on-road: five picks that truly fit"
 description: "Best car under 10 lakh on-road price in India: Nexon, Dzire, i20, Baleno and Punch variants that truly fit, EMI from ₹16,020, January hike warning."
 pubDate: 2026-12-28T11:00:00+05:30
 updatedDate: 2027-01-01
@@ -23,15 +23,15 @@ The **best car under 10 lakh** depends on one honest test: does the variant stay
 
 ## Best car under 10 lakh on-road price, compared
 
-Our estimate adds 10% road tax and ₹55,000 for insurance and other charges to the December 2026 ex-showroom price. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax and insurance quote will change the final figure, so treat this as a planning estimate, not a dealer quote. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our estimate adds 10% road tax and ₹55,000 for insurance and other charges to the December 2026 ex-showroom price. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax and insurance quote will change the final figure, so treat this as a planning estimate, not a dealer quote. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Car and variant | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Tata Nexon Smart+ petrol MT | ₹8,26,990 | ₹9,64,689 | ₹16,020 |
-| Maruti Dzire ZXi petrol MT | ₹8,30,700 | ₹9,68,770 | ₹16,088 |
-| Hyundai i20 Sportz (O) petrol MT | ₹8,40,200 | ₹9,79,220 | ₹16,262 |
-| Maruti Baleno Zeta petrol AMT | ₹8,49,900 | ₹9,89,890 | ₹16,439 |
-| Tata Punch Accomplished petrol MT | ₹8,51,990 | ₹9,92,189 | ₹16,477 |
+| Car and variant | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Tata Nexon Smart+ petrol MT | ₹8,26,990 | ₹9,64,689 | ₹16,020 | ₹1,92,938 |
+| Maruti Dzire ZXi petrol MT | ₹8,30,700 | ₹9,68,770 | ₹16,088 | ₹1,93,754 |
+| Hyundai i20 Sportz (O) petrol MT | ₹8,40,200 | ₹9,79,220 | ₹16,262 | ₹1,95,844 |
+| Maruti Baleno Zeta petrol AMT | ₹8,49,900 | ₹9,89,890 | ₹16,439 | ₹1,97,978 |
+| Tata Punch Accomplished petrol MT | ₹8,51,990 | ₹9,92,189 | ₹16,477 | ₹1,98,438 |
 
 Two popular variants do **not** fit, whatever the advertisements say. The Honda Amaze VX manual at ₹8,65,400 ex-showroom works out to about ₹10,06,940 on-road in our estimate, and the Baleno Alpha manual at ₹9,09,900 reaches about ₹10,55,890. Ex-showroom under ₹10 lakh is not the same as on-road under ₹10 lakh.
 
@@ -48,6 +48,8 @@ Two popular variants do **not** fit, whatever the advertisements say. The Honda 
 **i20 Sportz (O)** is the features pick, with a sunroof and claimed mileage of 20.35 kmpl. It has no Bharat NCAP score in the published list we checked, so do not buy it assuming a crash-test rating.
 
 ## The January hike can break this list
+
+**Update, 1 January 2027:** January prices now apply, but no maker had published a variant-wise January price list when we checked on 1 January — only announced "up to" rises. So the table stays December 2026 prices, clearly labelled, and the worst case is this: at the full announced rise, all five picks cross ₹10 lakh on-road (Nexon Smart+ about ₹10,03,189, Dzire ZXi about ₹10,01,770, i20 Sportz (O) about ₹10,12,220, Baleno Zeta AMT about ₹10,22,890, Punch Accomplished about ₹10,30,689). If your variant's actual January rise is smaller, it may still fit — the dealer's written January price decides.
 
 Here is the maths most lists skip. With 10% road tax and ₹55,000 of other charges, an ex-showroom price above about **₹8,59,091** crosses ₹10 lakh on-road. The Punch Accomplished sits only about ₹7,100 below that line, the Baleno Zeta AMT about ₹9,200 below, and even the Nexon Smart+ only about ₹32,100 below.
 

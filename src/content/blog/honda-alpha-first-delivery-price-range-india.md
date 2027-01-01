@@ -1,5 +1,5 @@
 ---
-title: "Honda Alpha First Delivery Done: ₹18.99 Lakh, 502km Range"
+title: "Honda Alpha deliveries begin: what early buyers get"
 description: "Honda Alpha price starts at ₹18.99 lakh with 502km range. First delivery reported on Christmas Day, before January rollout. On-road price, EMI and BaaS maths."
 pubDate: 2026-12-28T15:14:00+05:30
 updatedDate: 2027-01-01
@@ -23,19 +23,19 @@ The **Honda Alpha price** starts at **₹18.99 lakh** (ex-showroom, Delhi), and 
 
 ## Honda Alpha price, on-road price and EMI
 
-Our on-road estimate adds 1% TCS (the price is above ₹10 lakh) and ₹55,000 for insurance and other charges. Road tax is taken as ₹0 because many states waive it for electric cars — your state may charge it, so confirm before booking. EMI uses a 20% down payment, 5 years and 9% interest on the ex-showroom price. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our on-road estimate adds 1% TCS (the price is above ₹10 lakh) and ₹55,000 for insurance and other charges. Road tax is taken as ₹0 because many states waive it for electric cars — your state may charge it, so confirm before booking. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Variant | Ex-showroom | Est. on-road | EMI/month | BaaS price |
-|---|---:|---:|---:|---:|
-| Alpha Core | ₹18,99,000 | ₹19,72,990 | ₹31,536 | ₹10,89,000 |
-| Alpha Pro | ₹19,99,000 | ₹20,73,990 | ₹33,197 | ₹11,89,000 |
-| Alpha Ultra | ₹20,99,000 | ₹21,74,990 | ₹34,857 | ₹12,89,000 |
+| Variant | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | BaaS price |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Alpha Core | ₹18,99,000 | ₹19,72,990 | ₹32,765 | ₹3,94,598 | ₹10,89,000 |
+| Alpha Pro | ₹19,99,000 | ₹20,73,990 | ₹34,442 | ₹4,14,798 | ₹11,89,000 |
+| Alpha Ultra | ₹20,99,000 | ₹21,74,990 | ₹36,119 | ₹4,34,998 | ₹12,89,000 |
 
 One warning on price: Honda has announced a rise of up to ₹29,000 across its range from 1 January 2027. Honda has not said whether the Alpha is included, and its booking terms point to the price on the invoice date. If the full rise lands on the Core, that is about ₹29,290 more on-road and roughly ₹482/month more EMI. Ask your dealer in writing which price your booking locks. Our [Honda price hike guide](/blog/honda-price-hike-january-2027-india/) and the [January 2027 price hike tracker](/car-price-hike-january-2027/) have the full list.
 
 ## BaaS maths: is ₹10.89 lakh really cheaper?
 
-Battery-as-a-Service cuts ₹8.10 lakh from the upfront price on every variant. The Core BaaS price of ₹10.89 lakh works out to an EMI of about **₹18,085/month** on our terms, against ₹31,536 for the full-price car. But you then pay for the battery by use, quoted at ₹3.89/km.
+Battery-as-a-Service cuts ₹8.10 lakh from the upfront price on every variant. The Core BaaS price of ₹10.89 lakh works out to an EMI of about **₹18,085/month** on our terms, against ₹32,765 for the full-price car. But you then pay for the battery by use, quoted at ₹3.89/km.
 
 | Driving per month | Battery charge at ₹3.89/km | BaaS EMI + charge |
 |---:|---:|---:|

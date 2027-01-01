@@ -1,12 +1,12 @@
 ---
-title: "Tata Safari EV Undisguised: 13 Jan, ₹22 Lakh Start"
+title: "Tata Safari EV seen without camouflage: what it looks like"
 description: "Tata Safari EV price is expected from ₹22 lakh. The SUV was seen without camouflage at a TVC shoot today, 15 days before its reported 13 January launch."
 pubDate: 2026-12-29T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars]
-image: /images/tata-safari-ev-undisguised-tvc-shoot-2027.jpg
-imageAlt: "Mint-green three-row electric SUV with black roof on a rocky riverbed, red banner reading Safari EV undisguised, representative image"
+image: /images/tata-safari-ev-undisguised-tvc-shoot-2027-clean.jpg
+imageAlt: "Mint-green three-row electric SUV with black roof on a rocky riverbed, representative image"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -18,7 +18,7 @@ The **Tata Safari EV price** is expected to start at about **₹22 lakh** ex-sho
 
 - **Seen undisguised today:** Reports published on 29 December describe the Safari EV at a TVC shoot on a rocky riverbed, with no wrap on the body at all.
 - **New colour:** The car wears a mint-green shade with a gloss-black roof. That colour is not sold on the regular petrol-diesel Safari.
-- **Expected price:** About **₹22–32 lakh** ex-showroom (expected, not announced by Tata). At ₹22 lakh, EMI is about **₹36,535 a month** with 20% down payment, a 5-year loan and 9% interest.
+- **Expected price:** About **₹22–32 lakh** ex-showroom (expected, not announced by Tata). At ₹22 lakh, EMI is about **₹42,546 a month** with 20% of the on-road price paid upfront, a 5-year loan and 9% interest.
 
 ## What the undisguised video shows
 
@@ -32,10 +32,10 @@ One honest limit: the front of the car is not clearly visible in the video, and 
 
 Price estimates have settled lower than earlier reports. CarDekho, Times Now and India Car News now expect a start around **₹22 lakh**, with the top version near **₹32 lakh**. Here is what that means for your pocket:
 
-| Expected ex-showroom | EMI (20% down, 5 years, 9%) | Estimated on-road |
-|---|---:|---:|
-| ₹22 lakh | ₹36,535/month | About ₹25.62 lakh |
-| ₹32 lakh | ₹53,141/month | About ₹36.72 lakh |
+| Expected ex-showroom | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Estimated on-road |
+| --- | ---: | ---: | ---: |
+| ₹22 lakh | ₹42,546 | ₹5,12,400 | About ₹25.62 lakh |
+| ₹32 lakh | ₹60,980 | ₹7,34,400 | About ₹36.72 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (a tax collected at source on cars above ₹10 lakh) and about ₹1.2 lakh for insurance and other charges. Many states charge little or no road tax on electric cars, so your city price could be lower. Run your own numbers in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 
@@ -66,3 +66,15 @@ The Harrier EV claims up to 627km in lab tests with its 75kWh battery. The Safar
 Electric cars do not have mileage like petrol cars; they have range per charge. The Safari EV's range is not announced. Reports expect 65kWh and 75kWh batteries, with a lab claim a little below 627km.
 
 *Representative image — this is not the actual Safari EV, and we do not copy spy photos or videos; the image shows the reported mint-green and black-roof colour scheme only. The undisguised sighting was reported on 29 December 2026 from a video shared on Instagram. Expected price, battery, range and features are estimates from reports published in December 2026 and are not confirmed by Tata. On-road and EMI figures are our estimates with the assumptions stated above.*
+
+## Safari EV on-road price, city by city
+
+At the expected ₹22 lakh starting price, your city changes the bill by about ₹1.77 lakh. Electric-car road tax is waived in Delhi, Maharashtra, Telangana and Tamil Nadu in the published state slabs we checked, while Karnataka charges 8% in this price band (plus cess/fees). Estimates add 1% TCS and insurance/other charges as stated; EV waivers can change, so confirm your state figure before booking. EMI is on a loan of 80% of the estimated on-road price, with 20% of on-road paid upfront, 5 years, 9% interest. Insurance/other charges here: ₹1,00,000.
+
+| City | Est. on-road | Upfront cash (20%) | EMI/month |
+|---|---:|---:|---:|
+| Delhi | ₹23,22,000 | ₹4,64,400 | ₹38,561 |
+| Mumbai | ₹23,22,000 | ₹4,64,400 | ₹38,561 |
+| Hyderabad | ₹23,22,000 | ₹4,64,400 | ₹38,561 |
+| Chennai | ₹23,22,000 | ₹4,64,400 | ₹38,561 |
+| Bengaluru | ₹24,99,000 | ₹4,99,800 | ₹41,500 |

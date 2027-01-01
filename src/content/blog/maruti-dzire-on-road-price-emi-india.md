@@ -1,8 +1,8 @@
 ---
-title: "Dzire On-Road Price ₹7.52 Lakh, ZXi EMI ₹16,088"
+title: "Maruti Dzire on-road price and EMI, variant by variant"
 description: "Dzire on road price in India by variant: LXi from an estimated ₹7.52 lakh on-road, ZXi ₹9.69 lakh with EMI ₹16,088, plus the January hike warning."
 pubDate: 2026-12-26T20:16:00+05:30
-updatedDate: 2026-12-26
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [dzire on road price, maruti dzire price, dzire emi, dzire zxi price, dzire cng price]
 image: /images/maruti-dzire-on-road-price-emi.jpg
@@ -24,20 +24,20 @@ The **Dzire on road price** starts at an estimated **₹7.52 lakh** for the base
 
 ## Dzire on road price by variant
 
-Our estimate adds 10% road tax and ₹55,000 for insurance and other charges to the December 2026 ex-showroom price. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax and insurance quote will change the final figure, so treat this as a planning estimate, not a dealer quote. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our estimate adds 10% road tax and ₹55,000 for insurance and other charges to the December 2026 ex-showroom price. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax and insurance quote will change the final figure, so treat this as a planning estimate, not a dealer quote. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Variant | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| LXi petrol MT | ₹6,33,600 | ₹7,51,960 | ₹12,488 |
-| VXi petrol MT | ₹7,30,100 | ₹8,58,110 | ₹14,250 |
-| VXi petrol AMT | ₹7,75,100 | ₹9,07,610 | ₹15,072 |
-| VXi CNG MT | ₹8,21,100 | ₹9,58,210 | ₹15,913 |
-| ZXi petrol MT | ₹8,30,700 | ₹9,68,770 | ₹16,088 |
-| ZXi petrol AMT | ₹8,75,700 | ₹10,18,270 | ₹16,910 |
-| ZXi+ petrol MT | ₹8,99,300 | ₹10,44,230 | ₹17,341 |
-| ZXi CNG MT | ₹9,21,700 | ₹10,68,870 | ₹17,750 |
-| ZXi+ petrol AMT | ₹9,44,300 | ₹10,93,730 | ₹18,163 |
-| ZXi CNG AMT | ₹9,63,700 | ₹11,15,070 | ₹18,518 |
+| Variant | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| LXi petrol MT | ₹6,33,600 | ₹7,51,960 | ₹12,488 | ₹1,50,392 |
+| VXi petrol MT | ₹7,30,100 | ₹8,58,110 | ₹14,250 | ₹1,71,622 |
+| VXi petrol AMT | ₹7,75,100 | ₹9,07,610 | ₹15,072 | ₹1,81,522 |
+| VXi CNG MT | ₹8,21,100 | ₹9,58,210 | ₹15,913 | ₹1,91,642 |
+| ZXi petrol MT | ₹8,30,700 | ₹9,68,770 | ₹16,088 | ₹1,93,754 |
+| ZXi petrol AMT | ₹8,75,700 | ₹10,18,270 | ₹16,910 | ₹2,03,654 |
+| ZXi+ petrol MT | ₹8,99,300 | ₹10,44,230 | ₹17,341 | ₹2,08,846 |
+| ZXi CNG MT | ₹9,21,700 | ₹10,68,870 | ₹17,750 | ₹2,13,774 |
+| ZXi+ petrol AMT | ₹9,44,300 | ₹10,93,730 | ₹18,163 | ₹2,18,746 |
+| ZXi CNG AMT | ₹9,63,700 | ₹11,15,070 | ₹18,518 | ₹2,23,014 |
 
 ## Which Dzire should you buy?
 

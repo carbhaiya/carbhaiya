@@ -1,12 +1,12 @@
 ---
-title: "Hyundai Ioniq P Cabin Spotted: 16 Jan Debut, ₹12–17 Lakh"
-description: "Hyundai Ioniq P cabin spotted with a big Pleos screen. Debut 16 January 2027, expected price ₹12–17 lakh, EMI from ₹19,928. Full details inside."
+title: "Hyundai Ioniq P cabin spotted: what the small electric SUV offers"
+description: "Hyundai Ioniq P cabin spotted with a big Pleos screen. Debut 16 January 2027, expected price ₹12–17 lakh, EMI from ₹23,033. Full details inside."
 pubDate: 2026-12-23T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [hyundai ioniq p, hyundai ioniq p price, hyundai ioniq p cabin spotted, ioniq p launch date, compact electric suv india, upcoming cars, hyundai ev]
-image: /images/hyundai-ioniq-p-cabin-spotted-2027.jpg
-imageAlt: "Representative image of a teal boxy compact electric SUV with a red Cabin Spotted 16 Jan 2027 banner"
+image: /images/hyundai-ioniq-p-cabin-spotted-2027-clean.jpg
+imageAlt: "Representative image of a teal boxy compact electric SUV"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -16,7 +16,7 @@ featured: true
 
 - **Cabin spotted:** A camouflaged Hyundai Ioniq P test car was filmed in Delhi on 24 December, and the cabin is visible for the first time. There is a large central touchscreen and a slim digital driver display on top of the dashboard.
 - **Big screen confirmed in spirit:** The screen looks like Hyundai's new **Pleos Connect** system. Hyundai has confirmed the car will get a next-generation infotainment system and **Level 2 ADAS** — driver-help systems like auto braking and lane assist.
-- **16 January 2027 debut:** Hyundai has confirmed the compact electric SUV will debut in India on **16 January 2027**, just 21 days from now. Expected price is now **₹12–17 lakh ex-showroom**, so EMI starts at about **₹19,928 a month** with 20% down payment, a 5-year loan and 9% interest.
+- **16 January 2027 debut:** Hyundai has confirmed the compact electric SUV will debut in India on **16 January 2027**, just 21 days from now. Expected price is now **₹12–17 lakh ex-showroom**, so EMI starts at about **₹23,033 a month** on a loan of 80% of the estimated on-road price (about ₹13.87 lakh; 20% of on-road, about ₹2,77,400, paid upfront), a 5-year loan and 9% interest.
 
 Here is the short answer. The Hyundai Ioniq P is no longer just a name on a launch list — its cabin has been spotted, the debut date is confirmed, and the price band buyers should plan for has moved up. If you want a small electric SUV and can wait three weeks, wait for the 16 January reveal. If you need a car this month, buy what is on sale today, because the final price is still not announced.
 
@@ -27,7 +27,7 @@ Here is the short answer. The Hyundai Ioniq P is no longer just a name on a laun
 | Screen system | Pleos Connect expected; next-generation infotainment confirmed |
 | Safety help | Level 2 ADAS confirmed by Hyundai |
 | Expected price | ₹12–17 lakh ex-showroom (expected; earlier estimates were lower) |
-| EMI from | About ₹19,928/month (20% down, 5 years, 9%, on ₹12 lakh) |
+| EMI from | About ₹23,033/month (80% on-road loan, 5 years, 9%; est. on-road ₹13.87 lakh, upfront about ₹2,77,400) |
 | Body style | Sub-4-metre compact electric SUV, boxy shape, roof rails |
 | Battery | Standard Range and Long Range versions reported; about 42kWh and 49kWh expected |
 | Status | Debut confirmed; final name, price and range not announced |
@@ -54,10 +54,10 @@ Reports say the Ioniq P will come in **Standard Range and Long Range** versions,
 
 This is the biggest change for buyers. Earlier estimates put the Ioniq P at ₹9.79–12.99 lakh. Fresh reports after the cabin sighting now expect **₹12–17 lakh ex-showroom**. Ex-showroom means the price of the car alone, before road tax and insurance. Plan with the higher band in mind and treat anything lower as a bonus.
 
-The loan maths on the new band, with 20% down payment, a 5-year loan and 9% interest:
+The loan maths on the new band, on a loan of 80% of the estimated on-road price (10% road tax, 1% TCS, ₹55,000 insurance/other charges; 20% of on-road paid upfront), a 5-year loan and 9% interest:
 
-- At **₹12 lakh**: down payment ₹2,40,000, EMI about **₹19,928 a month**
-- At **₹17 lakh**: down payment ₹3,40,000, EMI about **₹28,231 a month**
+- At **₹12 lakh** ex-showroom (est. on-road ₹13,87,000): upfront cash about ₹2,77,400, EMI about **₹23,033 a month**
+- At **₹17 lakh** ex-showroom (est. on-road ₹19,42,000): upfront cash about ₹3,88,400, EMI about **₹32,250 a month**
 
 On-road price will be higher after road tax and insurance, and the exact figure changes by state. Use our [on-road price calculator](/tools/on-road-price-calculator/) with your state's tax rate, check your loan with the [EMI calculator](/tools/emi-calculator/), and compare running costs in the [petrol vs EV calculator](/tools/petrol-vs-ev-calculator/). Our [petrol vs electric running cost guide](/blog/petrol-vs-electric-car-india-running-cost/) shows how much you save per kilometre if you can charge at home.
 
@@ -87,7 +87,7 @@ Hyundai has confirmed the debut on 16 January 2027. Prices are expected after th
 Fresh reports expect ₹12–17 lakh ex-showroom. Earlier estimates of ₹9.79–12.99 lakh now look too low, so plan for ₹12 lakh and above.
 
 ### What is the EMI for the Hyundai Ioniq P?
-At the expected ₹12 lakh starting price, with 20% down payment (₹2,40,000), a 5-year loan at 9% interest gives an EMI of about ₹19,928 a month. At ₹17 lakh it is about ₹28,231 a month.
+At the expected ₹12 lakh starting price (estimated on-road ₹13.87 lakh), paying 20% of on-road upfront (about ₹2,77,400) and taking a 5-year loan at 9% interest gives an EMI of about ₹23,033 a month. At ₹17 lakh ex-showroom it is about ₹32,250 a month.
 
 ### Will the Hyundai Ioniq P get Level 2 ADAS?
 Yes — Hyundai has confirmed a Level 2 ADAS suite, which usually means adaptive cruise control, lane-keep assist and automatic emergency braking. Which variants get it is not announced yet.
@@ -96,3 +96,15 @@ Yes — Hyundai has confirmed a Level 2 ADAS suite, which usually means adaptive
 Standard Range and Long Range versions are reported, with about 42kWh and 49kWh battery packs expected. Official range figures are not out yet.
 
 *Representative image — Hyundai has not released official Ioniq P photos yet, and spy photos are not copied here; we will update this post with official images when they arrive. Cabin and debut details are from reports published on 24 December 2026 ([Autocar India](https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682) and [CarDekho](https://www.cardekho.com/news/spy-shots/hyundai-ioniq-p-spied-in-india-with-a-big-screen-could-debut-pleos-before-the-creta-37186.htm)); price and battery figures are expected, not announced. EMI figures are our calculations with the assumptions stated above. Updated 26 December 2026.*
+
+## Ioniq P on-road price, city by city
+
+At the expected ₹12 lakh starting price, Bengaluru buyers pay about ₹97,000 more on-road than Delhi buyers in our estimate. Electric-car road tax is waived in Delhi, Maharashtra, Telangana and Tamil Nadu in the published state slabs we checked, while Karnataka charges 8% in this price band (plus cess/fees). Estimates add 1% TCS and insurance/other charges as stated; EV waivers can change, so confirm your state figure before booking. EMI is on a loan of 80% of the estimated on-road price, with 20% of on-road paid upfront, 5 years, 9% interest. Insurance/other charges here: ₹55,000.
+
+| City | Est. on-road | Upfront cash (20%) | EMI/month |
+|---|---:|---:|---:|
+| Delhi | ₹12,67,000 | ₹2,53,400 | ₹21,041 |
+| Mumbai | ₹12,67,000 | ₹2,53,400 | ₹21,041 |
+| Hyderabad | ₹12,67,000 | ₹2,53,400 | ₹21,041 |
+| Chennai | ₹12,67,000 | ₹2,53,400 | ₹21,041 |
+| Bengaluru | ₹13,64,000 | ₹2,72,800 | ₹22,652 |

@@ -1,8 +1,8 @@
 ---
-title: "Volkswagen Virtus Facelift at ₹10.71 Lakh: EMI, Jan Delivery"
+title: "Volkswagen Virtus facelift: what changes and when deliveries start"
 description: "Volkswagen Virtus facelift price ₹10.71–18.85 lakh, bookings ₹11,000, deliveries January 2027. Variant-wise EMI and on-road estimate inside."
 pubDate: 2026-12-24T07:30:00+05:30
-updatedDate: 2026-12-24
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [volkswagen virtus facelift, virtus facelift price india, virtus emi, virtus on road price, volkswagen virtus january 2027]
 image: /images/volkswagen-virtus-facelift-january-2027-v2.jpg
@@ -16,9 +16,9 @@ featured: true
 
 - The **Volkswagen Virtus facelift** was unveiled on **11 December 2026**. Bookings are open at **₹11,000** and deliveries begin in **January 2027**.
 - Listed prices run from **₹10,70,900 to ₹18,84,900 ex-showroom**. Ex-showroom means the car alone, before road tax and insurance.
-- EMI starts at about **₹17,784 a month** on the base car with 20% down payment, a 5-year loan and 9% interest. The big changes are a new **8-speed automatic**, **Level 2 ADAS** on select top variants and a **360-degree camera**.
+- EMI starts at about **₹20,654 a month** on the base car with 20% of the on-road price paid upfront, a 5-year loan and 9% interest. The big changes are a new **8-speed automatic**, **Level 2 ADAS** on select top variants and a **360-degree camera**.
 
-Here is the short answer. If you want a petrol sedan and can wait a few weeks, book the facelift, not the outgoing car. The sweet spot for most buyers is the **Highline Plus automatic at ₹14,99,900**, about **₹24,908 a month** EMI on the same terms. The base Comfortline is much cheaper, but there is a big ₹2.80 lakh jump to the Highline, so check the feature list in person before you decide.
+Here is the short answer. If you want a petrol sedan and can wait a few weeks, book the facelift, not the outgoing car. The sweet spot for most buyers is the **Highline Plus automatic at ₹14,99,900**, about **₹28,562 a month** EMI on the same terms. The base Comfortline is much cheaper, but there is a big ₹2.80 lakh jump to the Highline, so check the feature list in person before you decide.
 
 | Volkswagen Virtus facelift — quick facts | Detail |
 |---|---|
@@ -27,23 +27,23 @@ Here is the short answer. If you want a petrol sedan and can wait a few weeks, b
 | Deliveries | From January 2027 |
 | Fuel / seats | Petrol / 5 seats |
 | Engines | 1.0 TSI (115 PS), 1.5 TSI Evo (150 PS) |
-| EMI from | About ₹17,784/month (20% down, 5 years, 9%) |
+| EMI from | About ₹20,654/month (20% of on-road upfront, 5 years, 9%) |
 | Status | Unveiled and bookings open; confirm Tech/Sport variant prices with a dealer |
 
 ## Volkswagen Virtus facelift price, variant by variant
 
 The table below uses the listed ex-showroom prices. For the on-road estimate, we added 10% road tax, 1% TCS (tax collected at source, charged on cars above ₹10 lakh ex-showroom) and ₹55,000 for insurance, registration and other charges. Your state tax and insurance quote can change the final figure, so treat this as a planning estimate, not a dealer quote. EMI here is on 80% of the ex-showroom price; if you finance the full on-road amount minus 20%, the monthly figure will be higher.
 
-| Variant | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Comfortline 1.0 TSI manual | ₹10,70,900 | ₹12,43,699 | ₹17,784 |
-| Highline 1.0 TSI manual | ₹13,50,900 | ₹15,54,499 | ₹22,434 |
-| Highline Plus 1.0 TSI manual | ₹13,90,900 | ₹15,98,899 | ₹23,098 |
-| Highline 1.0 TSI automatic | ₹14,70,900 | ₹16,87,699 | ₹24,427 |
-| Highline Plus 1.0 TSI automatic | ₹14,99,900 | ₹17,19,889 | ₹24,908 |
-| Topline 1.0 TSI manual | ₹15,15,900 | ₹17,37,649 | ₹25,174 |
-| Topline 1.0 TSI automatic | ₹16,34,900 | ₹18,69,739 | ₹27,150 |
-| GT Plus 1.5 TSI DSG | ₹18,84,900 | ₹21,47,239 | ₹31,302 |
+| Variant | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Comfortline 1.0 TSI manual | ₹10,70,900 | ₹12,43,699 | ₹20,654 | ₹2,48,740 |
+| Highline 1.0 TSI manual | ₹13,50,900 | ₹15,54,499 | ₹25,815 | ₹3,10,900 |
+| Highline Plus 1.0 TSI manual | ₹13,90,900 | ₹15,98,899 | ₹26,552 | ₹3,19,780 |
+| Highline 1.0 TSI automatic | ₹14,70,900 | ₹16,87,699 | ₹28,027 | ₹3,37,540 |
+| Highline Plus 1.0 TSI automatic | ₹14,99,900 | ₹17,19,889 | ₹28,562 | ₹3,43,978 |
+| Topline 1.0 TSI manual | ₹15,15,900 | ₹17,37,649 | ₹28,857 | ₹3,47,530 |
+| Topline 1.0 TSI automatic | ₹16,34,900 | ₹18,69,739 | ₹31,050 | ₹3,73,948 |
+| GT Plus 1.5 TSI DSG | ₹18,84,900 | ₹21,47,239 | ₹35,659 | ₹4,29,448 |
 
 Try your own rate and tenure in our [EMI calculator](/tools/emi-calculator/), estimate your city figure with the [on-road price calculator](/tools/on-road-price-calculator/), and read our [car loan EMI and down payment guide](/blog/car-loan-emi-down-payment-guide-india/) before paying the booking amount.
 
@@ -83,7 +83,7 @@ Bookings opened on 11 December 2026 at ₹11,000, and customer deliveries are sc
 
 ### What is the Virtus facelift EMI?
 
-About ₹17,784 a month for the base Comfortline with 20% down payment, a 5-year loan and 9% interest. The Highline Plus automatic is about ₹24,908 a month on the same terms.
+About ₹20,654 a month for the base Comfortline with 20% of the on-road price paid upfront, a 5-year loan and 9% interest. The Highline Plus automatic is about ₹28,562 a month on the same terms.
 
 ### Does the Virtus facelift get ADAS?
 

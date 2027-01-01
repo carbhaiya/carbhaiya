@@ -1,12 +1,12 @@
 ---
-title: "Car Maintenance Cost in India: ₹30,500–₹73,000 a Year"
+title: "Car maintenance cost in India: what you really pay every year"
 description: "Car maintenance cost in India: ₹30,500–₹73,000 a year before fuel for a small or mid-size car, about ₹4,300 a month. Full budget table inside."
 pubDate: 2026-12-20
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Car Tips
 tags: [car maintenance, service cost, tyres, battery, yearly budget, india]
-image: /images/car-maintenance-v2.jpg
-imageAlt: "A mechanic servicing a car at a workshop in India, under a black and yellow banner saying ₹4,300 a month"
+image: /images/car-maintenance-v2-clean.jpg
+imageAlt: "A mechanic servicing a car at a workshop in India"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false

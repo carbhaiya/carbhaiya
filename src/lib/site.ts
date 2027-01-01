@@ -1,5 +1,7 @@
 export const CATEGORIES = ['Car News', 'Upcoming Cars', 'Electric Cars', 'Buying Guide', 'Car Tips'] as const;
 export const categorySlug = (s: string) => s.toLowerCase().replaceAll(' ', '-');
+// Upcoming Cars ka ek hi owner hub hai — category URL hub par 301 redirect hota hai (1 Jan 2027)
+export const categoryUrl = (s: string) => s === 'Upcoming Cars' ? '/upcoming-cars/' : `/category/${categorySlug(s)}/`;
 export const CATEGORY_INFO: Record<string, string> = {
   'Car News': 'Verified car news for India — price changes, launches and policy updates, explained with what they mean for buyers.',
   'Upcoming Cars': 'Upcoming car launches in India: expected prices, waiting periods and booking guidance, clearly separated from confirmed facts.',

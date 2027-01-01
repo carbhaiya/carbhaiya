@@ -1,12 +1,12 @@
 ---
-title: "Mahindra Vision S Price: 12 Feb, ₹9–15 Lakh Expected"
-description: "Mahindra Vision S (small Scorpio) is expected on 12 February 2027. Expected price ₹9–15 lakh, EMI from ₹14,946, engines, specs and whether you should wait."
+title: "Mahindra Vision S is coming: the small Scorpio explained"
+description: "Mahindra Vision S (small Scorpio) is expected on 12 February 2027. Expected price ₹9–15 lakh, EMI from ₹17,354, engines, specs and whether you should wait."
 pubDate: 2026-12-22T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [mahindra vision s, small scorpio, upcoming cars, compact suv, car launch india, mahindra nu iq]
-image: /images/mahindra-vision-s-2027.jpg
-imageAlt: "Representative image of a boxy yellow compact SUV with a Mahindra Vision S 12 Feb 2027 banner"
+image: /images/mahindra-vision-s-2027-clean.jpg
+imageAlt: "Representative image of a boxy yellow compact SUV"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -15,7 +15,7 @@ featured: true
 **Highlights**
 
 - Mahindra has sent a "block your date" invite for **12–13 February 2027**. The invite does not name the car, but reports say it is the production **Vision S** — the small Scorpio.
-- Expected price: **₹9–15 lakh** (ex-showroom). EMI from about **₹14,946 a month**.
+- Expected price: **₹9–15 lakh** (ex-showroom). EMI from about **₹17,354 a month**.
 - It will be a sub-4-metre SUV, bigger in feel than the XUV 3XO, with petrol and diesel engines expected.
 
 Here is the short answer. If you want a tough-looking compact SUV and can wait till February 2027, the Vision S is worth waiting for. If you need a car this month, buy now — the Nexon, Brezza and Venue are already on sale, and prices rise from January.
@@ -26,7 +26,7 @@ Here is the short answer. If you want a tough-looking compact SUV and can wait t
 | Expected price | ₹9–15 lakh (ex-showroom, expected) |
 | Body style | Compact SUV, under 4 metres, 5 seats |
 | Fuel | Petrol and diesel (expected) |
-| EMI from | ₹14,946/month (20% down, 5 years, 9% interest, on ₹9 lakh) |
+| EMI from | ₹17,354/month (80% on-road loan, 5 years, 9% interest; est. on-road ₹10.45 lakh, upfront about ₹2,09,000) |
 | Status | Launch window confirmed by Mahindra; date and price expected |
 
 Ex-showroom means the price of the car alone. Road tax and insurance come on top of it. That final figure is the on-road price.
@@ -64,7 +64,7 @@ The NU_IQ platform matters for buyers. It is built for petrol, diesel, hybrid an
 
 Reports expect **₹9–15 lakh ex-showroom**. That is above the starting prices of the Nexon and Brezza, so Mahindra is pricing it as a more premium compact SUV.
 
-With 20% down payment on ₹9 lakh (₹1.8 lakh down) and a 5-year loan at 9%, the EMI is about **₹14,946 a month**. On the expected top price of ₹15 lakh, the same loan gives about **₹24,910 a month**. Remember, on-road price will be higher after road tax and insurance. Check your city figure with our [on-road price calculator](/tools/on-road-price-calculator/) and your loan with the [EMI calculator](/tools/emi-calculator/).
+On an estimated on-road price of about ₹10.45 lakh at the ₹9 lakh starting price (10% road tax, ₹55,000 insurance/other charges), paying 20% of on-road upfront (about ₹2,09,000) with a 5-year loan at 9% gives an EMI of about **₹17,354 a month**. On the expected top price of ₹15 lakh (est. on-road ₹17.20 lakh), the same loan gives about **₹28,563 a month**. Remember, on-road price will be higher after road tax and insurance. Check your city figure with our [on-road price calculator](/tools/on-road-price-calculator/) and your loan with the [EMI calculator](/tools/emi-calculator/).
 
 ## Rivals
 
@@ -88,7 +88,7 @@ Do not pay any dealer a booking amount until Mahindra opens official bookings. R
 Reports point to 12 February 2027, based on Mahindra's 12–13 February media invite. Mahindra has confirmed a first-half 2027 launch window, but has not named the car for that event.
 
 ### What is the expected price of the Mahindra Vision S?
-Reports expect ₹9–15 lakh ex-showroom. Mahindra has not announced any price yet. EMI on the starting price works out to about ₹14,946 a month with 20% down, 5 years and 9% interest.
+Reports expect ₹9–15 lakh ex-showroom. Mahindra has not announced any price yet. EMI on the starting price works out to about ₹17,354 a month on a loan of 80% of the estimated on-road price, with 20% of on-road paid upfront, 5 years and 9% interest.
 
 ### Is the Vision S a small Scorpio?
 It is expected to join the Scorpio family as a sub-4-metre SUV, sitting above the XUV 3XO. The final production name is not announced yet.

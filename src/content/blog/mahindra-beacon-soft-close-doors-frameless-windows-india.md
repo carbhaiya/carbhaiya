@@ -1,12 +1,12 @@
 ---
-title: "Mahindra Beacon: Soft-Close Doors First, 11 Jan Unveil"
+title: "Mahindra Beacon gets soft-close doors: a first for Mahindra"
 description: "Mahindra Beacon price is expected at ₹20–30 lakh. A new official teaser confirms soft-close doors and frameless windows, a first for a mass-market car in India."
 pubDate: 2026-12-30T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, soft close doors, 7 seater electric suv, upcoming mahindra cars]
-image: /images/mahindra-beacon-soft-close-doors-2027.jpg
-imageAlt: "Copper-bronze three-row electric SUV with frameless windows and a yellow banner reading Beacon soft-close doors, representative image"
+image: /images/mahindra-beacon-soft-close-doors-2027-clean.jpg
+imageAlt: "Copper-bronze three-row electric SUV with frameless windows, representative image"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -18,7 +18,7 @@ The **Mahindra Beacon price** is expected at **₹20–30 lakh** ex-showroom, an
 
 - **Confirmed by teaser:** Soft-close doors and frameless windows at the front and rear, with pop-out door handles. You push the door gently to the latch and an electric mechanism pulls it shut — no slamming.
 - **Why it matters:** Until now, soft-close doors in India meant luxury cars. The BMW X7, which has them, starts at about **₹1.26 crore** — roughly **₹96 lakh more** than a ₹30 lakh Beacon.
-- **Expected price:** Reports differ — **₹20–30 lakh** (Autocar India) against **₹25–32 lakh** in other reports. Mahindra has announced no price. At ₹25 lakh, EMI is about **₹41,517 a month** with 20% down payment, a 5-year loan and 9% interest.
+- **Expected price:** Reports differ — **₹20–30 lakh** (Autocar India) against **₹25–32 lakh** in other reports. Mahindra has announced no price. At ₹25 lakh, EMI is about **₹48,242 a month** with 20% of the on-road price paid upfront, a 5-year loan and 9% interest.
 
 ## What the new teaser shows
 
@@ -30,11 +30,11 @@ This is the third luxury-style feature linked to the Beacon. An earlier teaser s
 
 Because price reports differ, here is the full picture at three possible starting points. This table is the part to keep until 11 January:
 
-| If Beacon starts at | EMI (20% down, 5 years, 9%) | Estimated on-road |
-|---|---:|---:|
-| ₹20 lakh | ₹33,213/month | About ₹23.40 lakh |
-| ₹25 lakh | ₹41,517/month | About ₹29.05 lakh |
-| ₹30 lakh | ₹49,820/month | About ₹34.50 lakh |
+| If Beacon starts at | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Estimated on-road |
+| --- | ---: | ---: | ---: |
+| ₹20 lakh | ₹38,860 | ₹4,68,000 | About ₹23.40 lakh |
+| ₹25 lakh | ₹48,242 | ₹5,81,000 | About ₹29.05 lakh |
+| ₹30 lakh | ₹57,293 | ₹6,90,000 | About ₹34.50 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (a tax collected at source on cars above ₹10 lakh) and about ₹1.2 lakh for insurance and other charges. Many states charge little or no road tax on electric cars, so your city price could be lower. Run your own numbers in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 

@@ -1,5 +1,5 @@
 ---
-title: "Car Discounts December 2026: Offers Ended, January Prices"
+title: "December car discounts have ended: what January buyers should do"
 description: "December 2026 car offers ended on 31 Dec — up to ₹3.35 lakh on Curvv EV was the biggest. January 2027 price hikes now apply; no extension found."
 pubDate: 2026-12-27T20:16:00+05:30
 updatedDate: 2027-01-01

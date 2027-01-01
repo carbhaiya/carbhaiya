@@ -1,12 +1,12 @@
 ---
-title: "New Creta Electric Spied First Time, 51.4 kWh Expected"
-description: "New Creta Electric spied testing for the first time in South Korea. Expected 42 and 51.4 kWh batteries, current price from ₹18.03 lakh, EMI ₹29,939 and wait-or-buy verdict."
+title: "New Creta Electric spied testing: should you wait for it?"
+description: "New Creta Electric spied testing for the first time in South Korea. Expected 42 and 51.4 kWh batteries, current price from ₹18.03 lakh, EMI ₹31,151 and wait-or-buy verdict."
 pubDate: 2026-12-31T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [new creta electric, creta electric, hyundai creta electric, electric suv india, car spied india]
-image: /images/new-creta-electric-spied-first-time-india.jpg
-imageAlt: "Current Hyundai Creta Electric in full front three-quarter view under a yellow banner reading New Creta Electric Spied"
+image: /images/new-creta-electric-spied-first-time-india-clean.jpg
+imageAlt: "Current Hyundai Creta Electric in full front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -18,7 +18,7 @@ The **new Creta Electric** has been spied testing for the first time. The test c
 
 - **Spied:** Next-generation Creta Electric testing has started in South Korea. India testing is reported to follow, but Hyundai has given no date.
 - **Expected batteries:** The same 42 kWh and 51.4 kWh packs as today's car may continue, with up to about 510 km claimed range on the bigger pack.
-- **Price today:** The current Creta Electric starts at ₹18.03 lakh ex-showroom. EMI starts at about ₹29,939 a month.
+- **Price today:** The current Creta Electric starts at ₹18.03 lakh ex-showroom. EMI starts at about ₹31,151 a month on a loan of 80% of the estimated on-road price (about ₹18.76 lakh in an EV tax-waiver state; upfront about ₹3,75,166).
 - **Our verdict:** Buy the current car only if you need an EV now. If you can wait, the new car should bring a fresh design and cabin — but there is no launch date to wait for yet.
 
 Ex-showroom is the price of the car alone. Road tax and insurance come on top. That total is the on-road price.
@@ -30,7 +30,7 @@ Ex-showroom is the price of the car alone. Road tax and insurance come on top. T
 | Expected battery | 42 kWh and 51.4 kWh (expected, not confirmed) |
 | Expected range | Up to about 510 km claimed (expected) |
 | Current price | ₹18.03 lakh to about ₹25.07 lakh ex-showroom |
-| EMI from | ₹29,939/month (20% down, 5 years, 9% interest) |
+| EMI from | ₹31,151/month (80% on-road loan, 5 years, 9% interest; est. on-road ₹18.76 lakh, upfront about ₹3,75,166) |
 | Launch date | Not announced by Hyundai |
 
 ## What the spy report shows
@@ -53,13 +53,13 @@ That matters because rivals are moving fast. The [Tata Safari EV](/blog/tata-saf
 
 Hyundai has announced no price for the new car. Use today's price as your guide, and remember Hyundai prices rise by up to ₹30,000 from January 2027, as shown in our [January 2027 price hike tracker](/car-price-hike-january-2027/).
 
-| Version | Ex-showroom price | Claimed range | EMI (20% down, 5 years, 9%) |
+| Version | Ex-showroom price | Claimed range | EMI (80% on-road loan, 5 years, 9%) |
 |---|---:|---:|---:|
-| 42 kWh entry | ₹18,02,800 | 420 km | ₹29,939/month |
-| 51.4 kWh Long Range entry | ₹19,99,900 | 510 km | ₹33,212/month |
-| Top version | About ₹25,07,100 | 510 km | ₹41,635/month |
+| 42 kWh entry | ₹18,02,800 | 420 km | ₹31,151/month |
+| 51.4 kWh Long Range entry | ₹19,99,900 | 510 km | ₹34,457/month |
+| Top version | About ₹25,07,100 | 510 km | ₹42,964/month |
 
-The step from the small battery to the Long Range entry version costs about ₹1.97 lakh extra, or ₹3,273 more EMI every month. For that, you get 90 km more claimed range. If your daily drive is under 60 km and you charge at home, the small pack is enough. If you do regular highway trips, the bigger pack earns its money.
+The step from the small battery to the Long Range entry version costs about ₹1.97 lakh extra, or ₹3,306 more EMI every month. For that, you get 90 km more claimed range. If your daily drive is under 60 km and you charge at home, the small pack is enough. If you do regular highway trips, the bigger pack earns its money.
 
 Run your own loan in our [EMI Calculator](/tools/emi-calculator/) and check the full cost in the [On-Road Price Calculator](/tools/on-road-price-calculator/). Electric car road tax is low or waived in many states, but not all — check your state in our [EV road tax guide](/blog/ev-road-tax-waiver-ends-31-december-2026-india/).
 
@@ -77,7 +77,7 @@ Do not pay any dealer a booking amount for the new Creta Electric. Official book
 Hyundai has not announced a launch date. The car was spied testing in South Korea on 31 December 2026, so it is still in development. Any 2027 date you see today is a guess, not a Hyundai promise.
 
 **What is the price of new Creta Electric?**
-No price is announced. Today's Creta Electric starts at ₹18.03 lakh ex-showroom and goes to about ₹25.07 lakh. Expect the new car to sit in a similar band, with EMI from about ₹29,939 a month at today's starting price.
+No price is announced. Today's Creta Electric starts at ₹18.03 lakh ex-showroom and goes to about ₹25.07 lakh. Expect the new car to sit in a similar band, with EMI from about ₹31,151 a month at today's starting price (80% on-road loan, 20% of on-road upfront).
 
 **What are the features of new Creta Electric?**
 Reports expect a Pleos touchscreen, digital driver display, ventilated seats, panoramic sunroof and rear-seat comfort features. Hyundai has confirmed none of these yet.

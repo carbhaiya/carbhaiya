@@ -43,7 +43,7 @@ const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
     <h2>Highlights</h2>
     <ul>{hub.highlights.map((h) => <li>{h}</li>)}</ul>
   </div>
-  <p class="hub-note">Prices are expected ex-showroom unless said otherwise. On-road price in your city will be higher after RTO and insurance — check with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a>. EMI is estimated with 20% down payment, 5 years, 9% interest on the starting expected price; try your own numbers in the <a href="/tools/emi-calculator/">EMI calculator</a>.</p>
+  <p class="hub-note">Prices are expected ex-showroom unless said otherwise. On-road price in your city will be higher after RTO and insurance — check with our <a href="/tools/on-road-price-calculator/">on-road price calculator</a>. EMI is estimated on a loan of 80% of the estimated on-road price (10% road tax, 1% TCS above ₹10 lakh, ₹55,000 insurance/other charges; 20% of on-road paid upfront as cash), 5 years, 9% interest, on the starting expected price; try your own numbers in the <a href="/tools/emi-calculator/">EMI calculator</a>.</p>
 
   <div class="section-head hub-head"><h2>Upcoming {hub.brand} cars in 2027</h2></div>
   <div class="grid">
@@ -53,7 +53,7 @@ const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
         <h3>{c.name}</h3>
         <p class="hub-price">Expected price: <strong>{c.price}</strong> ex-showroom</p>
         <p class="hub-launch">Expected launch: <strong>{c.launch}</strong></p>
-        <p class="hub-emi">EMI from <strong>{c.emi}/month</strong> <span>(20% down, 5 years, 9%)</span></p>
+        <p class="hub-emi">EMI from <strong>{c.emi}/month</strong> <span>(80% on-road loan, 20% upfront, 5 years, 9%)</span></p>
         <p>{c.line}{c.post && <> <a href={c.post}>{c.postLabel} →</a></>}</p>
       </div></article>
     ))}

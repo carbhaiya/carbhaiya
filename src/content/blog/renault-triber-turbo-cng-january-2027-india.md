@@ -1,12 +1,12 @@
 ---
-title: "Renault Triber Turbo CNG: 7 Seats, ₹8.65 Lakh Expected"
+title: "Renault Triber Turbo CNG: seven seats for growing families"
 description: "Renault Triber Turbo CNG reported for 21-22 January 2027: Renault's first factory CNG car, 7 seats, expected ₹8.65 lakh, with on-road and EMI maths."
 pubDate: 2026-12-31T07:30:00+05:30
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [renault triber cng, triber cng price, triber cng mileage, 7 seater cng car, upcoming cars january 2027]
-image: /images/renault-triber-turbo-cng-january-2027.jpg
-imageAlt: "Orange Renault Triber facelift front three-quarter view, whole car in frame, with a bold red Triber CNG Jan 2027 banner"
+image: /images/renault-triber-turbo-cng-january-2027-clean.jpg
+imageAlt: "Orange Renault Triber facelift front three-quarter view, whole car in frame"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -23,14 +23,14 @@ The **Renault Triber CNG** is reported to launch in **January 2027, likely on 21
 
 ## Renault Triber CNG price: on-road and EMI maths
 
-Reports put the CNG premium at ₹80,000–₹1,00,000 over the Triber Turbo petrol, which starts at ₹7.85 lakh (ex-showroom). Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest.
+Reports put the CNG premium at ₹80,000–₹1,00,000 over the Triber Turbo petrol, which starts at ₹7.85 lakh (ex-showroom). Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest.
 
-| Version | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Triber Turbo petrol (on sale now) | ₹7,85,000 | ₹9,18,500 | ₹15,253 |
-| Triber Turbo CNG (expected, low) | ₹8,65,000 | ₹10,06,500 | ₹16,715 |
-| Triber Turbo CNG (expected, high start) | ₹8,85,000 | ₹10,28,500 | ₹17,080 |
-| Maruti Ertiga VXi CNG (rival, Dec 2026) | ₹10,97,300 | ₹12,62,030 | ₹20,958 |
+| Version | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Triber Turbo petrol (on sale now) | ₹7,85,000 | ₹9,18,500 | ₹15,253 | ₹1,83,700 |
+| Triber Turbo CNG (expected, low) | ₹8,65,000 | ₹10,06,500 | ₹16,715 | ₹2,01,300 |
+| Triber Turbo CNG (expected, high start) | ₹8,85,000 | ₹10,28,500 | ₹17,080 | ₹2,05,700 |
+| Maruti Ertiga VXi CNG (rival, Dec 2026) | ₹10,97,300 | ₹12,62,030 | ₹20,958 | ₹2,52,406 |
 
 So the CNG Triber could cost about ₹88,000–₹1,10,000 more on-road than the Turbo petrol, and the EMI rises by roughly ₹1,460–₹1,830 a month. Against the Ertiga CNG, the saving is about ₹2.56 lakh on-road at the starting price — but the Ertiga is a bigger car with a 1.5-litre engine and a claimed 26.11 km/kg. Try your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 

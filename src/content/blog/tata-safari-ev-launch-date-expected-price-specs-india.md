@@ -1,6 +1,6 @@
 ---
-title: "Tata Safari EV Price: 13 Jan Launch, ₹22–32 Lakh"
-description: "Tata Safari EV launch reported for 13 January 2027 in Gurugram. Tata Safari EV price expected at ₹22–32 lakh, EMI from ₹36,535. Battery, range and rivals."
+title: "Tata Safari EV launches on 13 January: what to expect"
+description: "Tata Safari EV launch reported for 13 January 2027 in Gurugram. Tata Safari EV price expected at ₹22–32 lakh, EMI from ₹42,546. Battery, range and rivals."
 pubDate: 2026-12-25T15:14:00+05:30
 updatedDate: 2027-01-01
 category: Car News
@@ -16,7 +16,7 @@ featured: true
 
 - **Launch date:** The **Tata Safari EV** is reported to launch on **13 January 2027 in Gurugram**, from Tata's launch invitation. Tata has not yet published the price, battery or range.
 - **Expected price:** Reports put the Tata Safari EV price at **₹22–32 lakh ex-showroom** (the price of the car alone, before road tax and insurance). That is an estimate, not an official price.
-- At ₹22 lakh, the EMI works out to about **₹36,535 a month** with 20% down payment, a 5-year loan and 9% interest. At ₹32 lakh it is about **₹53,141 a month**.
+- At ₹22 lakh, the EMI works out to about **₹42,546 a month** with 20% of the on-road price paid upfront, a 5-year loan and 9% interest. At ₹32 lakh it is about **₹60,980 a month**.
 
 Here is the short answer. The Safari EV will be Tata's first three-row electric SUV, with 6- and 7-seat layouts expected. It arrives just two days after the [Mahindra Beacon unveil on 11 January](/blog/mahindra-beacon-launch-date-expected-price-specs-india/), so January will give 7-seater EV buyers two big choices almost together. If you were about to book a petrol or diesel 7-seater, waiting till 13 January costs you less than three weeks.
 
@@ -24,7 +24,7 @@ Here is the short answer. The Safari EV will be Tata's first three-row electric 
 |---|---|
 | Launch | 13 January 2027, Gurugram (reported from Tata's invite) |
 | Expected price | ₹22–32 lakh ex-showroom (expected, not announced) |
-| EMI from | About ₹36,535/month at ₹22 lakh (20% down, 5 years, 9%) |
+| EMI from | About ₹42,546/month at ₹22 lakh (20% of on-road upfront, 5 years, 9%) |
 | Seats | 6 or 7 (expected) |
 | Battery | 65kWh and 75kWh (expected, from the Harrier EV) |
 | Drive | Rear-wheel drive and dual-motor all-wheel drive (expected) |
@@ -43,10 +43,10 @@ Inside, reports expect a triple-screen dashboard, similar in idea to the Sierra 
 
 Price estimates differ by source, from about ₹22 lakh at the low end to ₹32 lakh at the top, after the undisguised sighting reported on 29 December. Our table uses that ₹22–32 lakh band:
 
-| Expected ex-showroom | EMI (20% down, 5 years, 9%) | Estimated on-road |
-|---|---:|---:|
-| ₹22 lakh | ₹36,535/month | About ₹25.62 lakh |
-| ₹32 lakh | ₹53,141/month | About ₹36.72 lakh |
+| Expected ex-showroom | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Estimated on-road |
+| --- | ---: | ---: | ---: |
+| ₹22 lakh | ₹42,546 | ₹5,12,400 | About ₹25.62 lakh |
+| ₹32 lakh | ₹60,980 | ₹7,34,400 | About ₹36.72 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (tax collected at source on cars above ₹10 lakh) and about ₹1.2 lakh for insurance and other charges. Many states charge little or no road tax on electric cars, so your on-road price could be lower. Check your city with our [on-road price calculator](/tools/on-road-price-calculator/) and loan with the [EMI calculator](/tools/emi-calculator/).
 
@@ -70,7 +70,7 @@ Reports from Tata's launch invitation point to 13 January 2027 in Gurugram. Tata
 
 ### What is the expected price of the Tata Safari EV?
 
-Reports put the Tata Safari EV price at ₹22–32 lakh ex-showroom. At ₹22 lakh, EMI is about ₹36,535 a month with 20% down payment, a 5-year loan and 9% interest. The official price comes at launch.
+Reports put the Tata Safari EV price at ₹22–32 lakh ex-showroom. At ₹22 lakh, EMI is about ₹42,546 a month with 20% of the on-road price paid upfront, a 5-year loan and 9% interest. The official price comes at launch.
 
 ### What battery and range will the Safari EV get?
 

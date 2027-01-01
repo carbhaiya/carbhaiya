@@ -1,12 +1,12 @@
 ---
-title: "Best CNG Car: Dzire 36.47 km/kg, ₹2.98/km Real Cost"
+title: "How cheap is the Dzire CNG to run every day?"
 description: "Best CNG car in India: Dzire CNG AMT at 36.47 km/kg, Swift, Wagon R and Punch compared on on-road price, EMI and real cost per km before January hikes."
 pubDate: 2026-12-30T20:16:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best cng car, cng car mileage, maruti dzire cng, maruti swift cng, tata punch cng]
-image: /images/best-cng-car-india-swift-dzire.jpg
-imageAlt: "Light green Maruti Suzuki Swift front three-quarter view with a bold yellow Best CNG Car banner"
+image: /images/best-cng-car-india-swift-dzire-clean.jpg
+imageAlt: "Light green Maruti Suzuki Swift front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -18,23 +18,23 @@ But the Dzire is not the cheapest way into CNG. If your budget is tight, the Wag
 
 **Highlights**
 
-- **Best overall:** Dzire CNG AMT — 36.47 km/kg claimed, est. on-road ₹10.04 lakh, EMI about ₹14,331/month.
-- **Cheapest to run per rupee spent:** Celerio CNG — 34.43 km/kg, est. on-road ₹7.13 lakh, EMI about ₹9,931/month.
+- **Best overall:** Dzire CNG AMT — 36.47 km/kg claimed, est. on-road ₹10.04 lakh, EMI about ₹16,678/month.
+- **Cheapest to run per rupee spent:** Celerio CNG — 34.43 km/kg, est. on-road ₹7.13 lakh, EMI about ₹11,837/month.
 - **Safest small SUV:** Tata Punch iCNG — 26.99 km/kg, est. on-road ₹8.09 lakh, twin-cylinder boot space.
 - **The catch:** CNG eats boot space, queues at CNG pumps are real in many cities, and Maruti, Hyundai and Tata prices rise from 1 January 2027 — check our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you book.
 
 ## Best CNG cars compared: price, EMI, cost per km
 
-Prices are December 2026 ex-showroom figures checked against published December price lists on 30 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Real cost per km assumes you get 80% of the claimed mileage in daily driving, at Delhi CNG ₹86.98/kg (30 December 2026). Your city price will differ.
+Prices are December 2026 ex-showroom figures checked against published December price lists on 30 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Real cost per km assumes you get 80% of the claimed mileage in daily driving, at Delhi CNG ₹86.98/kg (30 December 2026). Your city price will differ.
 
-| CNG car | Ex-showroom from | Claimed mileage | Est. on-road | EMI/month | Real cost/km |
-|---|---:|---:|---:|---:|---:|
-| Maruti Dzire CNG AMT | ₹8,63,000 | 36.47 km/kg | ₹10,04,300 | ₹14,331 | ₹2.98 |
-| Maruti Swift CNG AMT | ₹7,92,000 | 35.34 km/kg | ₹9,26,200 | ₹13,152 | ₹3.08 |
-| Maruti Baleno CNG AMT | ₹8,32,000 | 34.47 km/kg | ₹9,70,200 | ₹13,817 | ₹3.15 |
-| Maruti Celerio CNG | ₹5,98,000 | 34.43 km/kg | ₹7,12,800 | ₹9,931 | ₹3.16 |
-| Maruti Wagon R CNG | ₹5,99,000 | 33.47 km/kg | ₹7,13,900 | ₹9,947 | ₹3.25 |
-| Tata Punch iCNG | ₹6,85,000 | 26.99 km/kg | ₹8,08,500 | ₹11,375 | ₹4.03 |
+| CNG car | Ex-showroom from | Claimed mileage | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Real cost/km |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Maruti Dzire CNG AMT | ₹8,63,000 | 36.47 km/kg | ₹10,04,300 | ₹16,678 | ₹2,00,860 | ₹2.98 |
+| Maruti Swift CNG AMT | ₹7,92,000 | 35.34 km/kg | ₹9,26,200 | ₹15,381 | ₹1,85,240 | ₹3.08 |
+| Maruti Baleno CNG AMT | ₹8,32,000 | 34.47 km/kg | ₹9,70,200 | ₹16,112 | ₹1,94,040 | ₹3.15 |
+| Maruti Celerio CNG | ₹5,98,000 | 34.43 km/kg | ₹7,12,800 | ₹11,837 | ₹1,42,560 | ₹3.16 |
+| Maruti Wagon R CNG | ₹5,99,000 | 33.47 km/kg | ₹7,13,900 | ₹11,856 | ₹1,42,780 | ₹3.25 |
+| Tata Punch iCNG | ₹6,85,000 | 26.99 km/kg | ₹8,08,500 | ₹13,427 | ₹1,61,700 | ₹4.03 |
 
 One number most lists hide: at 15,000 km a year, the Dzire CNG burns about **₹44,700 of CNG**, while a petrol car at a real 20 kmpl burns about **₹76,600 of petrol** (Delhi petrol ₹102.12/litre). That is a saving of roughly **₹31,900 a year** — before you count the higher price of the CNG version itself.
 

@@ -1,8 +1,8 @@
 ---
-title: "Skoda Peaq Spied in India: 647km Range, Expected Price, EMI"
-description: "Skoda Peaq spied in India: expected price ₹60–70 lakh, up to 647km range, EMI from ₹99,640. What is confirmed and what is still expected."
+title: "Skoda Peaq spied in India: the big electric SUV explained"
+description: "Skoda Peaq spied in India: expected price ₹60–70 lakh, up to 647km range, EMI from ₹1,13,092. What is confirmed and what is still expected."
 pubDate: 2026-12-25T07:30:00+05:30
-updatedDate: 2026-12-25
+updatedDate: 2027-01-01
 category: Car News
 tags: [skoda peaq, skoda peaq india, skoda peaq price, 7 seater electric suv, upcoming skoda cars, kia ev9 rival]
 image: /images/skoda-peaq-spied-india-2027.jpg
@@ -16,7 +16,7 @@ featured: true
 
 - **Spied:** The **Skoda Peaq**, Skoda's biggest electric SUV, was seen testing in India for the first time on **24 December 2026**, under heavy camouflage.
 - **Expected:** Reports put the India launch in **Q2 2027 (April–June)** as a full import (CBU, meaning the car is built abroad and shipped here), at an expected **₹60–70 lakh ex-showroom**. Skoda India has **not** confirmed the launch, price or variants yet.
-- At ₹60 lakh, the EMI works out to about **₹99,640 a month** with 20% down payment, a 5-year loan and 9% interest. At ₹70 lakh it is about **₹1,16,247 a month**.
+- At ₹60 lakh, the EMI works out to about **₹1,13,092 a month** with 20% of the on-road price paid upfront, a 5-year loan and 9% interest. At ₹70 lakh it is about **₹1,31,525 a month**.
 
 Here is the short answer. The Peaq is a seven-seat electric SUV with up to **647km of claimed range** in its global form. If it really lands near ₹60–70 lakh, it will cost about half of a Kia EV9. But reports differ on price and timing, so do not plan a purchase around it yet — wait for Skoda's own announcement.
 
@@ -25,7 +25,7 @@ Here is the short answer. The Peaq is a seven-seat electric SUV with up to **647
 | Status | Spied in India on 24 December 2026; India launch not confirmed by Skoda |
 | Expected launch | Q2 2027 in most reports; one report says late 2027 |
 | Expected price | ₹60–70 lakh ex-showroom (expected); one report says ₹70–90 lakh |
-| EMI from | About ₹99,640/month at ₹60 lakh (20% down, 5 years, 9%) |
+| EMI from | About ₹1,13,092/month at ₹60 lakh (20% of on-road upfront, 5 years, 9%) |
 | Battery (global) | 63kWh and 91kWh |
 | Claimed range (global) | Up to 647km (WLTP test) |
 | Seats | 5 or 7, depending on version |
@@ -54,10 +54,10 @@ The Peaq is **4,874mm long** with a **2,965mm wheelbase** (the distance between 
 
 Ex-showroom means the price of the car alone, before road tax and insurance. Here is our maths on the expected band:
 
-| Expected ex-showroom | EMI (20% down, 5 years, 9%) | Estimated on-road |
-|---|---:|---:|
-| ₹60 lakh | ₹99,640/month | About ₹68.10 lakh |
-| ₹70 lakh | ₹1,16,247/month | About ₹79.20 lakh |
+| Expected ex-showroom | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Estimated on-road |
+| --- | ---: | ---: | ---: |
+| ₹60 lakh | ₹1,13,092 | ₹13,62,000 | About ₹68.10 lakh |
+| ₹70 lakh | ₹1,31,525 | ₹15,84,000 | About ₹79.20 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (tax collected at source on cars above ₹10 lakh) and about ₹1.5 lakh for insurance and other charges. Many states charge little or no road tax on electric cars, so your on-road price could be several lakh lower. Check your city with our [on-road price calculator](/tools/on-road-price-calculator/) and loan with the [EMI calculator](/tools/emi-calculator/).
 
@@ -81,7 +81,7 @@ Most reports expect Q2 2027 (April–June), after the car was spied testing in I
 
 ### What is the expected price of the Skoda Peaq in India?
 
-Reports put it at ₹60–70 lakh ex-showroom as a full import, while one report estimates ₹70–90 lakh. At ₹60 lakh, EMI is about ₹99,640 a month with 20% down payment, a 5-year loan and 9% interest.
+Reports put it at ₹60–70 lakh ex-showroom as a full import, while one report estimates ₹70–90 lakh. At ₹60 lakh, EMI is about ₹1,13,092 a month with 20% of the on-road price paid upfront, a 5-year loan and 9% interest.
 
 ### What is the range of the Skoda Peaq?
 

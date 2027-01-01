@@ -1,5 +1,5 @@
 ---
-title: "New Tata Cars Coming in 2027: Safari EV, Nexon, Avinya Launch Dates, Expected Prices"
+title: "New Tata cars coming in 2027: which launch should you wait for?"
 description: "Tata has five big launches and updates planned for 2027, starting with the Safari EV in January. Expected prices, launch timing, EMI and who should wait."
 pubDate: 2026-12-22T07:30:00+05:30
 updatedDate: 2027-01-01
@@ -32,7 +32,7 @@ The Safari EV is the one to watch first. Reports this week point to a launch eve
 
 It is expected to share its base with the Harrier EV, so the same 65 kWh and 75 kWh battery packs are likely. The Harrier EV claims up to 627 km range in lab tests. The Safari EV is bigger and heavier, so expect a slightly lower claim, and real-world range will be lower still — plan for about 75–80% of any lab figure.
 
-At an expected ₹23 lakh starting price, with 20% down payment and a 5-year loan at 9% interest, the EMI comes to about **₹38,195 a month**. Check your own numbers with our [EMI calculator](/tools/emi-calculator/).
+At an expected ₹23 lakh starting price (estimated on-road about ₹26.08 lakh), paying 20% of on-road upfront (about ₹5,21,600) with a 5-year loan at 9% interest, the EMI comes to about **₹43,310 a month**. Check your own numbers with our [EMI calculator](/tools/emi-calculator/).
 
 **Who should wait:** families who want a 7-seater EV. Its main rival will be the Mahindra XEV 9S, and Mahindra's own [Beacon 7-seater EV](/blog/mahindra-beacon-launch-date-expected-price-specs-india/) is unveiled on 11 January, so January will give you both options to compare.
 
@@ -44,7 +44,7 @@ The Nexon is Tata's best-selling small SUV, and a fully new generation is expect
 
 Petrol and CNG versions are expected to continue. The diesel's future is less certain, because new emission rules make small diesels costly to update. A Nexon EV update is also expected alongside.
 
-At an expected ₹8 lakh starting price, the EMI with 20% down over 5 years at 9% is about **₹13,285 a month**.
+At an expected ₹8 lakh starting price (estimated on-road about ₹9.35 lakh), the EMI with 20% of on-road paid upfront over 5 years at 9% is about **₹15,527 a month**.
 
 **Who should wait:** anyone planning to buy a Venue, Sonet or Kylaq in the next few months. The new Nexon could change what you get for your money. But remember, most brands are also [raising prices from January 2027](/blog/car-price-hike-january-2027-india/), so waiting has a cost too.
 
@@ -64,7 +64,7 @@ The biggest change is expected inside: a three-screen dashboard, like the Sierra
 
 Avinya is Tata's new premium electric brand. Its first car is expected in late 2027, priced above the Harrier EV. Reports say it will use a platform shared with Jaguar Land Rover's partners, built at Tata's new plant in Tamil Nadu, with battery options around 65–80 kWh.
 
-At an expected ₹35 lakh, the EMI with 20% down over 5 years at 9% works out to about **₹58,123 a month**. This is a premium car for buyers who would otherwise look at luxury brands.
+At an expected ₹35 lakh (estimated on-road about ₹39.40 lakh), the EMI with 20% of on-road paid upfront over 5 years at 9% works out to about **₹65,430 a month**. This is a premium car for buyers who would otherwise look at luxury brands.
 
 **Who should wait:** only buyers with a ₹35 lakh-plus EV budget and no hurry. Everyone else has closer options.
 

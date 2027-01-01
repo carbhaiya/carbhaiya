@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getCollection, render } from 'astro:content';
-import { categorySlug, fmtDate, fmtDateTimeIST, readingTime } from '../../lib/site';
+import { categoryUrl, fmtDate, fmtDateTimeIST, readingTime } from '../../lib/site';
 import { webpSrcset } from '../../lib/images';
 
 export async function getStaticPaths() {
@@ -24,7 +24,7 @@ const istDay = (d) => d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' }
 const showUpdated = updated && istDay(updated) !== istDay(post.data.pubDate);
 const breadcrumbs = [
   { name: 'Home', url: '/' },
-  { name: post.data.category, url: `/category/${categorySlug(post.data.category)}/` },
+  { name: post.data.category, url: categoryUrl(post.data.category) },
   { name: post.data.title, url: `/blog/${post.id}/` },
 ];
 const shareUrl = encodeURIComponent(`https://carbhaiya.in/blog/${post.id}/`);

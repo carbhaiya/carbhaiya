@@ -1,8 +1,8 @@
 ---
-title: "Scorpio N On-Road Price: EMI ₹22,307, ₹5 Lakh Down"
+title: "Mahindra Scorpio N on-road price and EMI with ₹5 lakh down"
 description: "Scorpio N on-road price and EMI: Z2 petrol EMI ₹22,307, Z6 diesel ₹30,325 with ₹5 lakh down. Variant-wise price and January hike impact."
 pubDate: 2026-12-24T20:16:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [mahindra scorpio n emi 5 lakh down payment, mahindra scorpio n on road price, scorpio n emi, scorpio n down payment, mahindra scorpio n price india]
 image: /images/mahindra-scorpio-n-emi-5-lakh-down-payment.jpg

@@ -1,5 +1,5 @@
 ---
-title: "Celerio 26.68 kmpl, Dzire 36.47: Best Mileage Car Picks"
+title: "Best mileage cars in India: Celerio or Dzire for your daily drive?"
 description: "Best mileage car in India: Dzire CNG AMT claims 36.47 km/kg at ₹2.47/km, Celerio petrol 26.68 kmpl. On-road price, EMI and monthly fuel maths inside."
 pubDate: 2026-12-28T20:16:00+05:30
 updatedDate: 2027-01-01
@@ -23,15 +23,15 @@ The **best mileage car** in India depends on fuel. On CNG, the Maruti Dzire auto
 
 ## Best mileage car table: price, EMI and fuel cost per km
 
-Mileage below is the maker's claimed test figure, not a road guarantee. Real mileage in traffic with the AC on will be lower. Fuel maths uses round prices so you can redo it for your city: petrol at ₹102/litre and CNG at ₹90/kg. On-road estimate adds 10% road tax and ₹55,000 for insurance and fees. EMI is 20% down payment, 5 years, 9% interest.
+Mileage below is the maker's claimed test figure, not a road guarantee. Real mileage in traffic with the AC on will be lower. Fuel maths uses round prices so you can redo it for your city: petrol at ₹102/litre and CNG at ₹90/kg. On-road estimate adds 10% road tax and ₹55,000 for insurance and fees. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest.
 
-| Car and variant | Claimed mileage | Ex-showroom | Est. on-road | EMI/month | Fuel cost/km | Fuel for 1,500 km/month |
-|---|---:|---:|---:|---:|---:|---:|
-| Dzire VXi CNG AMT | 36.47 km/kg | ₹8,53,100 | ₹9,93,410 | ₹16,497 | ₹2.47 | ₹3,702 |
-| Swift VXi CNG AMT | 35.34 km/kg | ₹7,92,400 | ₹9,26,640 | ₹15,388 | ₹2.55 | ₹3,820 |
-| Celerio VXi CNG manual | 34.43 km/kg | ₹5,98,000 | ₹7,12,800 | ₹11,837 | ₹2.61 | ₹3,921 |
-| Victoris VXi strong hybrid | 28.65 kmpl | ₹16,42,900 | ₹18,62,190 | ₹30,925 | ₹3.56 | ₹5,340 |
-| Celerio VXi AMT petrol | 26.68 kmpl | ₹5,63,000 | ₹6,74,300 | ₹11,198 | ₹3.82 | ₹5,735 |
+| Car and variant | Claimed mileage | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Fuel cost/km | Fuel for 1,500 km/month |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Dzire VXi CNG AMT | 36.47 km/kg | ₹8,53,100 | ₹9,93,410 | ₹16,497 | ₹1,98,682 | ₹2.47 | ₹3,702 |
+| Swift VXi CNG AMT | 35.34 km/kg | ₹7,92,400 | ₹9,26,640 | ₹15,388 | ₹1,85,328 | ₹2.55 | ₹3,820 |
+| Celerio VXi CNG manual | 34.43 km/kg | ₹5,98,000 | ₹7,12,800 | ₹11,837 | ₹1,42,560 | ₹2.61 | ₹3,921 |
+| Victoris VXi strong hybrid | 28.65 kmpl | ₹16,42,900 | ₹18,62,190 | ₹30,925 | ₹3,72,438 | ₹3.56 | ₹5,340 |
+| Celerio VXi AMT petrol | 26.68 kmpl | ₹5,63,000 | ₹6,74,300 | ₹11,198 | ₹1,34,860 | ₹3.82 | ₹5,735 |
 
 Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/). Road tax differs by state, so your on-road price will differ from this estimate.
 

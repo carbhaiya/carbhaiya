@@ -1,12 +1,12 @@
 ---
-title: "Mahindra Beacon Price: 11 Jan Unveil, ₹25–32 Lakh"
+title: "Mahindra Beacon unveils on 11 January: what to expect"
 description: "Mahindra Beacon (BE.07) will be unveiled on 11 January 2027 in Udaipur. Expected price, battery, range, EMI and whether you should wait — explained clearly."
 pubDate: 2026-12-21T15:14:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [mahindra beacon, mahindra be 07, upcoming cars, electric suv, 7 seater ev, car launch india]
-image: /images/mahindra-beacon-2027.jpg
-imageAlt: "Representative image of a large dark teal 7-seater electric SUV with a Mahindra Beacon 11 Jan 2027 banner"
+image: /images/mahindra-beacon-2027-clean.jpg
+imageAlt: "Representative image of a large dark teal 7-seater electric SUV"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -23,7 +23,7 @@ Here is the short answer first. The Beacon is a 7-seater electric SUV, over 4.7 
 | Launch | Expected in the first half of 2027 |
 | Body style | 7-seater electric SUV |
 | Fuel | Electric only |
-| EMI from | ₹41,517/month (20% down, 5 years, 9% interest, on ₹25 lakh) |
+| EMI from | ₹48,076/month (80% on-road loan, 5 years, 9% interest; est. on-road ₹28.95 lakh, upfront about ₹5,79,000) |
 
 ## What has Mahindra confirmed?
 
@@ -52,7 +52,7 @@ A lab range of 650 km does not mean 650 km on the road. In real city and highway
 
 If the starting price is ₹25 lakh ex-showroom, your on-road price will be higher. On-road price adds road tax, insurance and registration. Many states give EVs a road-tax discount, so your city matters a lot.
 
-With 20% down payment (₹5 lakh) and a 5-year loan at 9%, the EMI comes to about **₹41,517 a month**. Check your own numbers with our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
+On an estimated on-road price of about ₹28.95 lakh (10% road tax, 1% TCS, ₹55,000 insurance/other charges — EV tax waivers can lower it), paying 20% of on-road upfront (about ₹5,79,000) with a 5-year loan at 9% gives an EMI of about **₹48,076 a month**. Check your own numbers with our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 
 ## Rivals
 

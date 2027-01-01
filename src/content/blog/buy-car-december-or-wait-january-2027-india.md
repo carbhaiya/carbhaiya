@@ -1,5 +1,5 @@
 ---
-title: "Car Price Hike January 2027: December Saving Was ₹88,800"
+title: "Car prices rose in January: what December buyers saved"
 description: "Car price hike January 2027: December buying saved ₹88,800 on a ₹10 lakh example. January on-road and EMI maths and invoice trap inside."
 pubDate: 2026-12-25T20:16:00+05:30
 updatedDate: 2027-01-01
@@ -22,13 +22,14 @@ December 2026 has ended and January 2027 prices now apply. Here is the maths on 
 
 ## December discount vs January hike: the ₹10 lakh example
 
-Take a car priced at ₹10,00,000 ex-showroom (the price of the car alone, before road tax and insurance). Suppose your variant got a real December benefit of ₹50,000, and its January hike is the full ₹30,000 that Maruti Suzuki and Hyundai have announced as their maximum. On-road price here means ex-showroom plus 10% road tax, 1% TCS (tax collected at source) and ₹55,000 for insurance and other charges. EMI is worked out with 20% down payment, a 5-year loan and 9% interest.
+Take a car priced at ₹10,00,000 ex-showroom (the price of the car alone, before road tax and insurance). Suppose your variant got a real December benefit of ₹50,000, and its January hike is the full ₹30,000 that Maruti Suzuki and Hyundai have announced as their maximum. On-road price here means ex-showroom plus 10% road tax, 1% TCS (tax collected at source) and ₹55,000 for insurance and other charges. EMI is worked out on a loan of 80% of the estimated on-road price (20% of on-road paid upfront as cash), a 5-year loan and 9% interest.
 
 | | Bought in December | Buying in January |
 |---|---:|---:|
 | Ex-showroom after offer/hike | ₹9,50,000 | ₹10,30,000 |
 | On-road price (estimate) | ₹11,09,500 | ₹11,98,300 |
-| EMI (20% down, 5 years, 9%) | ₹18,425/month | ₹19,900/month |
+| Upfront cash (20% on-road) | ₹2,21,900 | ₹2,39,660 |
+| EMI (80% on-road loan, 5 years, 9%) | ₹18,425/month | ₹19,900/month |
 
 The gap is **₹88,800 on-road**, or **₹1,475 a month** on EMI. Even with no December discount at all, the ₹30,000 hike alone adds about ₹33,300 on-road and about ₹553 a month to the EMI. Try your own variant, city tax and bank rate in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 

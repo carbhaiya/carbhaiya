@@ -1,12 +1,12 @@
 ---
-title: "JSW Combat Test Drives Begin at ₹40.99 Lakh: JX5 vs JX7, EMI, Specs"
+title: "JSW Combat test drives begin: JX5 or JX7 for your family?"
 description: "JSW Combat test drives started on 21 December 2026. JX5 and JX7 prices, EMI, 89 km electric range, specs and which variant makes sense — explained clearly."
 pubDate: 2026-12-21T20:16:00+05:30
-updatedDate: 2026-12-21
+updatedDate: 2027-01-01
 category: Car News
 tags: [jsw combat, jsw motors, plug-in hybrid suv, car price india, car emi, upcoming cars]
-image: /images/jsw-combat-test-drive.jpg
-imageAlt: "Representative image of a dark green boxy plug-in hybrid SUV with a JSW Combat test drives begin banner"
+image: /images/jsw-combat-test-drive-clean.jpg
+imageAlt: "Representative image of a dark green boxy plug-in hybrid SUV"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -25,18 +25,18 @@ Here is the short answer first. The Combat is a 5-seater plug-in hybrid SUV. Plu
 | Booking amount | ₹21,000 |
 | Fuel | Petrol + electric (plug-in hybrid) |
 | Seats | 5 |
-| EMI from | ₹68,071/month (20% down, 5 years, 9% interest, on ₹40.99 lakh) |
+| EMI from | ₹76,472/month (80% on-road loan, 5 years, 9% interest; est. on-road ₹46.05 lakh, upfront about ₹9,20,978) |
 
 ## JX5 vs JX7: what changes?
 
 Both variants use the same engine, battery and safety kit. So the extra ₹2 lakh for the JX7 does not buy more power or more range. It buys extra comfort features, such as a panoramic sunroof and a premium sound system, as reported from the variant list.
 
-| Variant | Price (ex-showroom) | Down payment (20%) | EMI (5 years, 9%) |
-|---|---|---|---|
-| JX5 | ₹40.99 lakh | ₹8.20 lakh | ₹68,071/month |
-| JX7 | ₹42.99 lakh | ₹8.60 lakh | ₹71,392/month |
+| Variant | Price (ex-showroom) | Est. on-road | Upfront cash (20% on-road) | EMI (80% on-road loan, 5 years, 9%) |
+|---|---|---|---|---|
+| JX5 | ₹40.99 lakh | ₹46.05 lakh | ₹9,20,978 | ₹76,472/month |
+| JX7 | ₹42.99 lakh | ₹48.27 lakh | ₹9,65,378 | ₹80,159/month |
 
-The EMI gap is about **₹3,321 a month**. Before you book, ask the dealer for the full variant feature list in writing and check it against the brochure. Feature lists can change, and your booking should not depend on a verbal promise.
+The EMI gap is about **₹3,687 a month**. Estimated on-road adds 10% road tax, 1% TCS and ₹55,000 insurance/other charges; your state tax will change it. Before you book, ask the dealer for the full variant feature list in writing and check it against the brochure. Feature lists can change, and your booking should not depend on a verbal promise.
 
 Your on-road price will be higher than these figures. On-road price adds road tax, insurance and registration, and it changes from state to state. Use our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/) with your own city and loan details.
 

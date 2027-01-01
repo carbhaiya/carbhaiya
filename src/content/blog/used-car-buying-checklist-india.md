@@ -5,8 +5,8 @@ pubDate: 2026-12-20
 updatedDate: 2026-12-30
 category: Buying Guide
 tags: [used car buying checklist, used car, second hand car, rc transfer, india]
-image: /images/used-car-checklist-v2.jpg
-imageAlt: "A buyer and mechanic inspecting a used car with the bonnet open, under a yellow 12 used-car checks banner"
+image: /images/used-car-checklist-v2-clean.jpg
+imageAlt: "A buyer and mechanic inspecting a used car with the bonnet open"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false

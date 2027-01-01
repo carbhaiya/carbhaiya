@@ -1,8 +1,8 @@
 ---
-title: "Tata Beats Mahindra: 7.10 Lakh Cars, Sierra 11% Share"
+title: "Tata beats Mahindra in sales: what it means for car buyers"
 description: "Tata car sales crossed 7.10 lakh in Jan-Nov 2026, ahead of Mahindra. Punch, Nexon and Sierra prices, on-road cost and EMI compared for buyers."
 pubDate: 2026-12-30T15:14:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Car News
 tags: [tata car sales, tata punch, tata nexon, tata sierra, mahindra]
 image: /images/tata-car-sales-710-lakh-sierra-india.jpg
@@ -25,13 +25,13 @@ This is wholesale data, meaning cars sent from the factory to dealers, not final
 
 ## Tata's top sellers: price, on-road cost and EMI
 
-December 2026 starting ex-showroom prices are below. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure. Redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+December 2026 starting ex-showroom prices are below. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure. Redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Tata model (Jan-Nov sales) | Starts at (ex-showroom) | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Punch — 2,19,658 units | ₹5.80 lakh | ₹6.93 lakh | ₹11,508 |
-| Nexon — 2,14,810 units | ₹7.45 lakh | ₹8.75 lakh | ₹14,523 |
-| Sierra — 76,180 units | ₹11.59 lakh | ₹13.30 lakh | ₹22,085 |
+| Tata model (Jan-Nov sales) | Starts at (ex-showroom) | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Punch — 2,19,658 units | ₹5.80 lakh | ₹6.93 lakh | ₹11,508 | ₹1,38,600 |
+| Nexon — 2,14,810 units | ₹7.45 lakh | ₹8.75 lakh | ₹14,531 | ₹1,75,000 |
+| Sierra — 76,180 units | ₹11.59 lakh | ₹13.30 lakh | ₹22,087 | ₹2,66,000 |
 
 The Punch leads the Nexon by only 4,848 units, so the top spot can swap in any month. Both are five-star Bharat NCAP cars, which is a big reason families trust them. If safety is your first filter, see our [safest cars under ₹10 lakh list](/blog/safest-car-under-10-lakh-on-road-price-india/).
 
@@ -59,7 +59,7 @@ Yes, for January-November 2026. Tata dispatched 7,09,835 cars and SUVs against M
 
 ### How much does the Tata Sierra cost on-road?
 
-The Sierra starts at ₹11.59 lakh ex-showroom in December 2026. In our estimate that is about ₹13.30 lakh on-road, with an EMI of about ₹22,085 a month at 20% down, 5 years and 9% interest.
+The Sierra starts at ₹11.59 lakh ex-showroom in December 2026. In our estimate that is about ₹13.30 lakh on-road, with an EMI of about ₹22,085 a month with 20% of the on-road price paid upfront, 5 years and 9% interest.
 
 ### Will Tata car prices rise in January 2027?
 

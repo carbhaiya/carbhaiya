@@ -1,12 +1,12 @@
 ---
-title: "Hyundai Fortuner Rival Spied in India: 245hp Hybrid, ₹27 Lakh"
+title: "Hyundai's Fortuner rival spied in India: what we know so far"
 description: "Hyundai Ni1i price is expected from about ₹27 lakh. Hyundai's Fortuner rival was spied in India for the first time today, with a 245hp strong hybrid expected."
 pubDate: 2026-12-29T18:00:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [hyundai ni1i, hyundai ni1i price, hyundai fortuner rival, hyundai 7 seater suv, upcoming hyundai cars]
-image: /images/hyundai-ni1i-spied-india-first-time-2027.jpg
-imageAlt: "Large boxy blue three-row SUV on a Himalayan mountain road, yellow banner reading Hyundai Ni1i first spied, representative image"
+image: /images/hyundai-ni1i-spied-india-first-time-2027-clean.jpg
+imageAlt: "Large boxy blue three-row SUV on a Himalayan mountain road, representative image"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -18,7 +18,7 @@ The **Hyundai Ni1i price** is expected to start at about **₹27 lakh** ex-showr
 
 - **First India sighting:** A heavily camouflaged test car was photographed in India and reported today, 29 December 2026. Earlier test cars were seen only abroad.
 - **Strong hybrid expected:** Global test cars carry an HEV badge. HEV means a petrol engine plus an electric motor that charges itself — no plug needed. Reports point to a 1.6-litre turbo-petrol hybrid with about **245hp** combined.
-- **Expected price:** About **₹27 lakh onwards** ex-showroom (expected, not announced by Hyundai). At ₹27 lakh, EMI is about **₹44,838 a month** with 20% down payment, a 5-year loan and 9% interest.
+- **Expected price:** About **₹27 lakh onwards** ex-showroom (expected, not announced by Hyundai). At ₹27 lakh, EMI is about **₹52,261 a month** with 20% of the on-road price paid upfront, a 5-year loan and 9% interest.
 
 ## What the first India spy shots show
 
@@ -32,11 +32,11 @@ One honest limit: Hyundai has published no price, engine or launch date. Everyth
 
 Price estimates in reports vary widely, from ₹20 lakh to ₹40 lakh, because Hyundai has said nothing. The most common recent estimate is a start around **₹27–30 lakh**. Here is what that means for your pocket:
 
-| Expected ex-showroom | EMI (20% down, 5 years, 9%) | Estimated on-road |
-|---|---:|---:|
-| ₹27 lakh | ₹44,838/month | About ₹31.47 lakh |
-| ₹30 lakh | ₹49,820/month | About ₹34.80 lakh |
-| ₹40 lakh (top, if estimates run high) | ₹66,427/month | About ₹45.90 lakh |
+| Expected ex-showroom | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) | Estimated on-road |
+| --- | ---: | ---: | ---: |
+| ₹27 lakh | ₹52,261 | ₹6,29,400 | About ₹31.47 lakh |
+| ₹30 lakh | ₹57,791 | ₹6,96,000 | About ₹34.80 lakh |
+| ₹40 lakh (top, if estimates run high) | ₹76,225 | ₹9,18,000 | About ₹45.90 lakh |
 
 The on-road estimate adds 10% road tax, 1% TCS (a tax collected at source on cars above ₹10 lakh) and about ₹1.5 lakh for insurance and other charges. Your state tax will change the final figure. Run your own numbers in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 
@@ -55,7 +55,7 @@ Rivals named in reports are the Toyota Fortuner, Kia Sorento, Skoda Kodiaq, Volk
 ## People also ask
 
 **What is the price of Hyundai Ni1i in India?**
-The Hyundai Ni1i price is expected to start at about ₹27 lakh ex-showroom, with some reports saying ₹30 lakh. Hyundai has not announced any price. At ₹27 lakh, EMI works out to about ₹44,838 a month with 20% down payment, 5 years and 9% interest.
+The Hyundai Ni1i price is expected to start at about ₹27 lakh ex-showroom, with some reports saying ₹30 lakh. Hyundai has not announced any price. At ₹27 lakh, EMI works out to about ₹52,261 a month with 20% of the on-road price paid upfront, 5 years and 9% interest.
 
 **When will Hyundai Ni1i launch in India?**
 The Hyundai Ni1i is expected to debut by late 2027, possibly early 2028. A test car was spied in India for the first time on 29 December 2026, which shows testing has started, but Hyundai has given no launch date.

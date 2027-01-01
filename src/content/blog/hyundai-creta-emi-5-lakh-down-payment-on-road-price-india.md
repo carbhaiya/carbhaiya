@@ -1,5 +1,5 @@
 ---
-title: "Creta On-Road Price ₹12.71 Lakh in December, January Hike ₹30,000"
+title: "Hyundai Creta on-road price and EMI: what January buyers pay"
 description: "Creta on-road price was an estimated ₹12.71 lakh in December 2026. January 2027 hike up to ₹30,000: variant-wise on-road price and EMI inside."
 pubDate: 2026-12-23T20:16:00+05:30
 updatedDate: 2027-01-01
@@ -28,8 +28,8 @@ Here is the short answer. If you have ₹5 lakh ready, the Creta S(O) is the swe
 | Down payment used here | ₹5,00,000 |
 | Loan | Estimated on-road price minus ₹5 lakh |
 | EMI terms | 5 years, 9% interest |
-| Base E on-road (est.) | ₹12,71,227; EMI ₹21,111/month at 20% down |
-| S(O) petrol manual EMI | About ₹23,613/month with ₹5 lakh down; ₹27,194 at 20% down |
+| Base E on-road (est.) | ₹12,71,227; EMI ₹21,111/month with 20% of on-road upfront |
+| S(O) petrol manual EMI | About ₹23,613/month with ₹5 lakh down; ₹27,194 with 20% of on-road upfront |
 | S(O) petrol automatic EMI | About ₹26,954/month |
 | January 2027 price rise | Up to ₹30,000 announced by Hyundai |
 

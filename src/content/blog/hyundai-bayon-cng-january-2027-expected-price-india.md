@@ -1,12 +1,12 @@
 ---
-title: "Hyundai Bayon CNG in January 2027: 505L Boot, ₹11 Lakh Expected"
+title: "Hyundai Bayon CNG is coming: what families should expect"
 description: "Hyundai Bayon CNG is confirmed for January 2027, Hyundai's first CNG mid-size SUV. Expected ₹11–15 lakh price, EMI, running cost and wait-or-buy verdict."
 pubDate: 2026-12-27T18:00:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [hyundai bayon cng, bayon cng price, cng cars, upcoming cars, bayon mileage]
-image: /images/hyundai-bayon-cng-january-2027.jpg
-imageAlt: "Representative green compact SUV front three-quarter view under a bold yellow banner reading Bayon CNG Jan 2027"
+image: /images/hyundai-bayon-cng-january-2027-clean.jpg
+imageAlt: "Representative green compact SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -17,19 +17,19 @@ The **Hyundai Bayon CNG** will launch in India in **January 2027**, and Hyundai 
 **Highlights**
 
 - **Status: Confirmed timing.** Hyundai confirmed the January 2027 CNG launch when the petrol Bayon went on sale on 26 October 2026 at ₹9,99,900.
-- **Expected price:** About **₹11–15 lakh** ex-showroom, a small premium over the petrol Bayon. Expected EMI from **₹18,267 a month** at ₹11 lakh (20% down payment, 5 years, 9% interest).
+- **Expected price:** About **₹11–15 lakh** ex-showroom, a small premium over the petrol Bayon. Expected EMI from **₹21,190 a month** at ₹11 lakh (20% of on-road paid upfront, 5 years, 9% interest).
 - **The big promise:** The CNG tank is expected under the floor, so the **505-litre boot** should stay usable — rare in a CNG SUV.
 - **Our verdict:** Wait for January if you drive 1,500 km a month or more and have CNG pumps on your route. Buy the petrol Bayon now only if you need the car this month.
 
 ## Hyundai Bayon CNG price: expected on-road and EMI
 
-Ex-showroom is the price before road tax and insurance. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges (no TCS below ₹10 lakh; 1% TCS applies above it). EMI uses a 20% down payment, a 5-year loan and 9% interest. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Ex-showroom is the price before road tax and insurance. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges (no TCS below ₹10 lakh; 1% TCS applies above it). EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Bayon | Status | Ex-showroom | Est. on-road | EMI |
-|---|---|---:|---:|---:|
-| Petrol HX2 manual | On sale now | ₹10.00 lakh | ₹11.55 lakh | ₹16,607/month |
-| CNG (expected starting price) | January 2027 | ₹11.00 lakh | ₹12.76 lakh | ₹18,267/month |
-| CNG (expected top end) | January 2027 | ₹15.00 lakh | ₹17.20 lakh | ₹24,910/month |
+| Bayon | Status | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Petrol HX2 manual | On sale now | ₹10.00 lakh | ₹11.55 lakh | ₹19,181 | ₹2,31,000 |
+| CNG (expected starting price) | January 2027 | ₹11.00 lakh | ₹12.76 lakh | ₹21,190 | ₹2,55,200 |
+| CNG (expected top end) | January 2027 | ₹15.00 lakh | ₹17.20 lakh | ₹28,563 | ₹3,44,000 |
 
 Hyundai also plans a January 2027 price rise of up to ₹30,000 across its range, so the final CNG price list may sit a little higher. See our [January 2027 price hike tracker](/car-price-hike-january-2027/) before you book.
 

@@ -1,8 +1,8 @@
 ---
-title: "Car Insurance in India: Third-Party From ₹2,471, Comprehensive, IDV"
+title: "Car insurance in India: what cover do you actually need?"
 description: "Car insurance in India: third-party cover from ₹2,471 a year, comprehensive vs third-party, IDV, NCB, add-ons and the new 15 December 2026 policy format."
 pubDate: 2026-12-20
-updatedDate: 2026-12-28
+updatedDate: 2027-01-01
 category: Car Tips
 tags: [car insurance, comprehensive, third party, idv, ncb, india]
 image: /images/car-insurance.jpg

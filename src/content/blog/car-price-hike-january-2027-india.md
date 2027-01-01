@@ -1,5 +1,5 @@
 ---
-title: "Car Prices Rose From 1 January 2027: Hikes Up to ₹35,000"
+title: "Car prices rose from 1 January: how much more will you pay?"
 description: "Car price hike January 2027: Maruti, Hyundai, Tata hikes up to ₹35,000 now apply. What January buyers pay on-road and in EMI."
 pubDate: 2026-12-21T08:00:00+05:30
 updatedDate: 2027-01-01
@@ -44,7 +44,7 @@ Road tax is a percentage of the car price. So when the car price goes up, the ta
 
 Here is a simple example. Say the car price rises by ₹35,000. Road tax is 10% in your state. Then you pay about ₹38,500 extra in total, not ₹35,000.
 
-Taking a loan? This extra amount will add about ₹799 to your monthly EMI. That is for a 5-year loan at 9% interest.
+Taking a loan? Financing 80% of this extra amount (20% paid upfront) will add about ₹639 to your monthly EMI, on a 5-year loan at 9% interest.
 
 Check your own numbers with our [on-road price calculator](/tools/on-road-price-calculator/) and [EMI calculator](/tools/emi-calculator/).
 

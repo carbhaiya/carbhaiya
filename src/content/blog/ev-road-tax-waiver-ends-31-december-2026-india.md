@@ -1,12 +1,12 @@
 ---
-title: "EV Road Tax Waiver: Telangana to 2027, Odisha Ended"
+title: "EV road tax waiver: Telangana extends it, Odisha lets it end"
 description: "Telangana extended its 100% EV road tax waiver to 31 Dec 2027. Odisha waiver ended 31 Dec 2026, no extension order found on 1 Jan."
 pubDate: 2026-12-28T18:00:00+05:30
 updatedDate: 2027-01-01
 category: Electric Cars
 tags: [ev road tax, electric car, telangana ev, odisha ev subsidy, car buying]
-image: /images/ev-road-tax-waiver-ends-31-december-2026-v3.jpg
-imageAlt: "White MG ZS EV electric SUV front three-quarter view under a bold green banner reading Waiver extended to 2027"
+image: /images/ev-road-tax-waiver-ends-31-december-2026-v3-clean.jpg
+imageAlt: "White MG ZS EV electric SUV front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true

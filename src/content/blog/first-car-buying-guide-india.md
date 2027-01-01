@@ -1,5 +1,5 @@
 ---
-title: "First Car Buying Guide in India: ₹8 Lakh On-Road, EMI ₹13,285"
+title: "First car buying guide: how to pick a car that fits your budget"
 description: "First car buying guide for India: fix the on-road budget first (₹8 lakh on-road means about ₹13,285 EMI), then fuel, variant and safety — in that order."
 pubDate: 2026-12-20
 updatedDate: 2027-01-01

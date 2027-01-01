@@ -17,7 +17,7 @@ You saw a headline that car prices have gone up. Do not panic, and do not rush t
 **Highlights**
 
 - Maruti, Hyundai and Tata have announced January 2027 price hikes of up to **₹35,000** — details in our [January 2027 price hike post](/blog/car-price-hike-january-2027-india/).
-- A ₹35,000 ex-showroom hike means roughly **₹38,500 more on-road** once road tax and insurance rise with it. Financing that extra amount over 5 years at 9% adds about **₹799 a month** in EMI.
+- A ₹35,000 ex-showroom hike means roughly **₹38,500 more on-road** once road tax and insurance rise with it. Financing 80% of that extra amount (20% paid upfront) over 5 years at 9% adds about **₹639 a month** in EMI.
 - Your variant may rise less, or not at all. Check the exact variant price and your booking terms before rushing.
 
 A variant is one version of the same car. Many headlines sound bigger than your car's real change. Written booking terms finally matter.

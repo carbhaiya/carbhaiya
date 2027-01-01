@@ -1,11 +1,11 @@
 ---
-title: "Mahindra BE 6 Gets New 70 kWh Battery, From ₹19.85 Lakh"
+title: "Mahindra BE 6 gets a bigger battery: should you wait for it?"
 description: "Mahindra BE 6 price from 1 January 2027: new 70 kWh and 79 kWh battery options, XEV 9S from ₹22.35 lakh, on-road price and EMI compared."
 pubDate: 2027-01-01T07:30:00+05:30
 category: Car News
 tags: [mahindra be 6 price, mahindra xev 9s, electric suv, mahindra]
-image: /images/mahindra-be-6-new-battery-price-january-2027.jpg
-imageAlt: "Orange Mahindra BE 6 electric SUV full front three-quarter view under a yellow BE 6 New Battery banner"
+image: /images/mahindra-be-6-new-battery-price-january-2027-clean.jpg
+imageAlt: "Orange Mahindra BE 6 electric SUV full front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -20,7 +20,7 @@ Mahindra announced this revised line-up in December, and the new prices take eff
 - **BE 6 from ₹19.85 lakh:** One 59 kWh at ₹19.85 lakh, up ₹40,000; top Four 79 kWh at ₹27.45 lakh.
 - **New battery options:** BE 6 Two 70 kWh at ₹22.45 lakh and Three 79 kWh at ₹24.65 lakh — each step up costs ₹1.10 lakh.
 - **XEV 9S from ₹22.35 lakh:** the 59 kWh version is dropped, so the entry price jumps ₹1.70 lakh; top version is ₹30.85 lakh.
-- **EMI from ₹37,504/month:** our estimate for the BE 6 One, explained below.
+- **EMI from ₹37,498/month:** our estimate for the BE 6 One, explained below.
 
 ## Mahindra BE 6 price from 1 January 2027
 
@@ -52,15 +52,15 @@ The old entry version, Pack One Above 59 kWh at ₹20.65 lakh, is dropped. That 
 
 ## On-road price and EMI: our maths
 
-Our estimate adds 10% road tax, 1% TCS (tax collected at source, on cars above ₹10 lakh) and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure — redo it for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our estimate adds 10% road tax, 1% TCS (tax collected at source, on cars above ₹10 lakh) and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure — redo it for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Model | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| BE 6 One 59 kWh | ₹19.85 lakh | ₹22.58 lakh | ₹37,504 |
-| BE 6 Two 70 kWh (new) | ₹22.45 lakh | ₹25.47 lakh | ₹42,296 |
-| BE 6 Three 79 kWh (new) | ₹24.65 lakh | ₹27.91 lakh | ₹46,352 |
-| XEV 9S One Above 70 kWh | ₹22.35 lakh | ₹25.36 lakh | ₹42,112 |
-| XEV 9S Three Above 79 kWh | ₹30.85 lakh | ₹34.79 lakh | ₹57,780 |
+| Model | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| BE 6 One 59 kWh | ₹19.85 lakh | ₹22.58 lakh | ₹37,498 | ₹4,51,600 |
+| BE 6 Two 70 kWh (new) | ₹22.45 lakh | ₹25.47 lakh | ₹42,297 | ₹5,09,400 |
+| BE 6 Three 79 kWh (new) | ₹24.65 lakh | ₹27.91 lakh | ₹46,349 | ₹5,58,200 |
+| XEV 9S One Above 70 kWh | ₹22.35 lakh | ₹25.36 lakh | ₹42,115 | ₹5,07,200 |
+| XEV 9S Three Above 79 kWh | ₹30.85 lakh | ₹34.79 lakh | ₹57,775 | ₹6,95,800 |
 
 ## Which battery should you buy?
 

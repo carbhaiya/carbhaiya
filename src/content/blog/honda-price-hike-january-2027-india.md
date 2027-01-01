@@ -1,5 +1,5 @@
 ---
-title: "Honda Price Hike: Up to ₹29,000 From 1 January 2027"
+title: "Honda prices rise in January: what Amaze, City and Elevate buyers pay"
 description: "Honda price hike up to ₹29,000 from 1 January 2027. Amaze, City and Elevate on-road price, EMI impact and buy-now-or-wait verdict."
 pubDate: 2026-12-24T15:15:00+05:30
 updatedDate: 2027-01-01
@@ -16,7 +16,7 @@ featured: true
 
 - **Confirmed:** Honda Cars India said on **24 December 2026** that prices rise by **up to ₹29,000 from 1 January 2027**, because input costs keep rising.
 - "Up to" is the maximum. Honda has **not** shared the model-wise rise yet, so your Amaze, City or Elevate may rise by less.
-- At the full ₹29,000, the extra on-road cost is about **₹31,900–₹32,190** and EMI rises by about **₹482 a month** (20% down payment, 5-year loan, 9% interest).
+- At the full ₹29,000, the extra on-road cost is about **₹31,900–₹32,190** and EMI rises by about **₹530–₹535 a month** (loan of 80% of the on-road price, 20% of on-road paid upfront, 5-year loan, 9% interest).
 
 Here is the short answer. December offers ended on 31 December 2026 and Honda's hike of up to ₹29,000 applies from 1 January 2027, so January buyers should confirm their variant's exact January price in writing. If you are still deciding, do not rush only for this hike — ₹482 a month is real money, but the wrong variant costs far more.
 
@@ -35,11 +35,11 @@ The table uses December 2026 starting ex-showroom prices. Ex-showroom means the 
 
 | Model (base) | Price now | If full ₹29,000 added | EMI now | EMI after full rise |
 |---|---:|---:|---:|---:|
-| Honda Amaze | ₹7,65,400 | ₹7,94,400 | ₹12,711/month | ₹13,192/month |
-| Honda Elevate | ₹11,80,000 | ₹12,09,000 | ₹19,596/month | ₹20,077/month |
-| Honda City | ₹11,99,900 | ₹12,28,900 | ₹19,926/month | ₹20,408/month |
+| Honda Amaze | ₹7,65,400 | ₹7,94,400 | ₹14,894/month | ₹15,424/month |
+| Honda Elevate | ₹11,80,000 | ₹12,09,000 | ₹22,662/month | ₹23,197/month |
+| Honda City | ₹11,99,900 | ₹12,28,900 | ₹23,029/month | ₹23,564/month |
 
-EMI here means the monthly loan payment, worked out with 20% down payment, a 5-year loan and 9% interest on the ex-showroom price. On-road, the rise grows a little: road tax is a percentage of the car price, so with 10% road tax a ₹29,000 rise becomes about ₹31,900 extra, and about ₹32,190 on cars above ₹10 lakh where 1% TCS (tax collected at source) also applies. Try your own city and rate in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
+EMI here means the monthly loan payment, worked out on a loan of 80% of the estimated on-road price (10% road tax, 1% TCS above ₹10 lakh, ₹55,000 insurance/other charges; 20% of on-road paid upfront as cash), a 5-year loan and 9% interest. On-road, the rise grows a little: road tax is a percentage of the car price, so with 10% road tax a ₹29,000 rise becomes about ₹31,900 extra, and about ₹32,190 on cars above ₹10 lakh where 1% TCS (tax collected at source) also applies. Try your own city and rate in our [EMI calculator](/tools/emi-calculator/) and [on-road price calculator](/tools/on-road-price-calculator/).
 
 ## December offers were bigger than the hike — and have ended
 
@@ -53,7 +53,7 @@ Honda is not alone. Tata has announced up to **₹35,000**, Maruti Suzuki, Hyund
 
 ## Our verdict for January buyers
 
-**Buy now if** you have picked the model and variant and the dealer confirms the exact January price in writing. **Wait if** you are still choosing between cars or your colour or variant is not in stock — the right variant beats a rushed buy, and the EMI difference at the full hike is about ₹482 a month.
+**Buy now if** you have picked the model and variant and the dealer confirms the exact January price in writing. **Wait if** you are still choosing between cars or your colour or variant is not in stock — the right variant beats a rushed buy, and the EMI difference at the full hike is about ₹530–₹535 a month.
 
 ## Honda price hike: common questions
 
@@ -71,6 +71,6 @@ Not always. You usually pay the price on the billing or delivery day. If you boo
 
 ### How much extra EMI does the Honda hike add?
 
-At the full ₹29,000 rise, about ₹482 a month more, with 20% down payment, a 5-year loan and 9% interest. A smaller rise on your variant means a smaller EMI change.
+At the full ₹29,000 rise, about ₹530–₹535 a month more, on a loan of 80% of the on-road price with 20% of on-road paid upfront, a 5-year loan and 9% interest. A smaller rise on your variant means a smaller EMI change.
 
 *Photo: Hulchul TV, CC BY 3.0, via Wikimedia Commons — Honda Elevate shown, cropped with banner added. Hike confirmed from Honda Cars India's statement of 24 December 2026, as reported the same day; starting prices and December offers checked against Honda's listed prices and offers in December 2026. On-road and EMI figures are our estimates with the assumptions stated above; your dealer quote and bank rate will differ.*

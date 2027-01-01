@@ -1,12 +1,12 @@
 ---
-title: "Automatic vs Manual Car: ₹996 EMI Gap, Mileage Truth"
+title: "Automatic vs manual car: which one suits your daily drive?"
 description: "Automatic vs manual car in India: city comfort, mileage truth, maintenance cost and the ₹996/month EMI gap on a ₹60,000 price difference."
 pubDate: 2026-12-20
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Car Tips
 tags: [automatic car, manual car, gearbox, car buying guide, india]
-image: /images/automatic-vs-manual-v2.jpg
-imageAlt: "Automatic car interior and gear lever in Indian city traffic, under a yellow banner asking auto or manual"
+image: /images/automatic-vs-manual-v2-clean.jpg
+imageAlt: "Automatic car interior and gear lever in Indian city traffic"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: false

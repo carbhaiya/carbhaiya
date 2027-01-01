@@ -1,5 +1,5 @@
 ---
-title: "2027 Brezza, Victoris Booking Offer Ended, January Hike ₹30,000"
+title: "Brezza and Victoris prices rise in January: what buyers pay now"
 description: "2027 Brezza Victoris booking offer ended 29 Dec. Brezza ₹13.60 lakh, Victoris ₹15.48 lakh, on-road price, EMI and January hike maths."
 pubDate: 2026-12-26T15:14:00+05:30
 updatedDate: 2027-01-01
@@ -29,12 +29,12 @@ That "sold out" line does not prove every Brezza and Victoris in India has run o
 
 ## Brezza on road price and Victoris price, with EMI
 
-Our estimate adds 10% road tax, 1% TCS (tax collected at source, on cars above ₹10 lakh ex-showroom) and ₹55,000 for insurance and other charges. EMI uses 20% down payment, 5 years and 9% interest. Your state tax and insurance quote can change the final figure. Check your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our estimate adds 10% road tax, 1% TCS (tax collected at source, on cars above ₹10 lakh ex-showroom) and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax and insurance quote can change the final figure. Check your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Variant in the offer | Ex-showroom (2026 price) | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Maruti Brezza ZXi+ 1.5 petrol AT | ₹13,59,900 | ₹15,64,489 | ₹25,981 |
-| Maruti Victoris ZXi+ (O) 1.5 petrol MT | ₹15,48,000 | ₹17,73,280 | ₹29,448 |
+| Variant in the offer | Ex-showroom (2026 price) | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Maruti Brezza ZXi+ 1.5 petrol AT | ₹13,59,900 | ₹15,64,489 | ₹25,981 | ₹3,12,898 |
+| Maruti Victoris ZXi+ (O) 1.5 petrol MT | ₹15,48,000 | ₹17,73,280 | ₹29,448 | ₹3,54,656 |
 
 If the full ₹30,000 January hike lands on these variants, the on-road price rises by about **₹33,300** with tax, and the EMI by about **₹553/month**. Maruti has not said which models get how much of the hike — "up to ₹30,000" is the maximum, from its 15 December 2026 stock-exchange filing. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise.
 
@@ -55,7 +55,7 @@ No. The booking window was 24–29 December 2026, so it closed on 29 December. M
 Possibly. Maruti told the stock exchanges on 15 December 2026 that select models will rise by up to ₹30,000 from January 2027. It has not named the models, so the exact Brezza rise is not confirmed yet.
 
 **What is the Brezza on road price for the ZXi+ automatic?**
-The Brezza ZXi+ AT is ₹13,59,900 ex-showroom. With 10% road tax, 1% TCS and ₹55,000 insurance and other charges, our estimated on-road price is ₹15,64,489, with EMI of about ₹25,981/month (20% down, 5 years, 9%).
+The Brezza ZXi+ AT is ₹13,59,900 ex-showroom. With 10% road tax, 1% TCS and ₹55,000 insurance and other charges, our estimated on-road price is ₹15,64,489, with EMI of about ₹25,981/month (20% of on-road upfront, 5 years, 9%).
 
 **Which Victoris variant is in the 2027-at-2026-price offer?**
 Only the Victoris ZXi+ (O) 1.5 petrol manual, at ₹15,48,000 ex-showroom, in select colours. Its booking window was 24–29 December 2026 and has now ended.

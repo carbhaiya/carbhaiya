@@ -1,5 +1,5 @@
 ---
-title: "Venue 31.15/32: 9 Safest Cars Under ₹10 Lakh On-Road"
+title: "Safest cars under ₹10 lakh on-road: nine picks with crash-test scores"
 description: "Safest car under 10 lakh on-road in India: Hyundai Venue scores 31.15/32 in Bharat NCAP. 9 five-star cars compared with on-road price and EMI."
 pubDate: 2026-12-29T11:00:00+05:30
 updatedDate: 2027-01-01
@@ -25,19 +25,19 @@ Most "under ₹10 lakh" lists use the ex-showroom price and quietly forget tax a
 
 ## Safest cars under ₹10 lakh on-road, compared
 
-Scores are Bharat NCAP's published adult occupant protection (out of 32) and child occupant protection (out of 49) results. Prices are December 2026 starting ex-showroom figures. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote.
+Scores are Bharat NCAP's published adult occupant protection (out of 32) and child occupant protection (out of 49) results. Prices are December 2026 starting ex-showroom figures. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote.
 
-| Car | Adult score /32 | Child score /49 | Ex-showroom from | Est. on-road | EMI/month |
-|---|---:|---:|---:|---:|---:|
-| Hyundai Venue | 31.15 | 44.46 | ₹8,00,000 | ₹9,35,000 | ₹15,527 |
-| Skoda Kylaq | 30.88 | 45.00 | ₹7,59,000 | ₹8,89,900 | ₹14,778 |
-| Tata Punch | 30.58 | 45.00 | ₹5,80,000 | ₹6,93,000 | ₹11,508 |
-| Maruti Brezza | 30.41 | 43.00 | ₹7,55,000 | ₹8,85,500 | ₹14,705 |
-| Kia Syros | 30.21 | 44.42 | ₹8,42,000 | ₹9,81,200 | ₹16,294 |
-| Tata Altroz | 29.65 | 44.90 | ₹6,00,000 | ₹7,15,000 | ₹11,874 |
-| Maruti Dzire | 29.46 | 41.57 | ₹6,34,000 | ₹7,52,400 | ₹12,495 |
-| Tata Nexon | 29.41 | 43.83 | ₹7,45,000 | ₹8,74,500 | ₹14,523 |
-| Mahindra XUV 3XO | 29.36 | 43.00 | ₹7,79,000 | ₹9,11,900 | ₹15,144 |
+| Car | Adult score /32 | Child score /49 | Ex-showroom from | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Hyundai Venue | 31.15 | 44.46 | ₹8,00,000 | ₹9,35,000 | ₹15,527 | ₹1,87,000 |
+| Skoda Kylaq | 30.88 | 45.00 | ₹7,59,000 | ₹8,89,900 | ₹14,778 | ₹1,77,980 |
+| Tata Punch | 30.58 | 45.00 | ₹5,80,000 | ₹6,93,000 | ₹11,508 | ₹1,38,600 |
+| Maruti Brezza | 30.41 | 43.00 | ₹7,55,000 | ₹8,85,500 | ₹14,705 | ₹1,77,100 |
+| Kia Syros | 30.21 | 44.42 | ₹8,42,000 | ₹9,81,200 | ₹16,294 | ₹1,96,240 |
+| Tata Altroz | 29.65 | 44.90 | ₹6,00,000 | ₹7,15,000 | ₹11,874 | ₹1,43,000 |
+| Maruti Dzire | 29.46 | 41.57 | ₹6,34,000 | ₹7,52,400 | ₹12,495 | ₹1,50,480 |
+| Tata Nexon | 29.41 | 43.83 | ₹7,45,000 | ₹8,74,500 | ₹14,523 | ₹1,74,900 |
+| Mahindra XUV 3XO | 29.36 | 43.00 | ₹7,79,000 | ₹9,11,900 | ₹15,144 | ₹1,82,380 |
 
 Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
@@ -57,7 +57,7 @@ One car misses this list on purpose. The Tata Punch EV scored 31.09/32 — secon
 
 ## The January price-rise warning
 
-Tata, Maruti and Hyundai have announced January 2027 price rises of up to ₹30,000–₹35,000 on select models. The exact rise for each car here is not announced, so this is a warning, not a promise. But the maths is tight: with 10% road tax and ₹55,000 of other charges, any ex-showroom price above about ₹8,59,091 crosses ₹10 lakh on-road. The Syros base variant is already close to that line.
+**Update, 1 January 2027:** January prices now apply, but no maker had published a variant-wise January price list when we checked on 1 January — only announced "up to" rises. The table is December 2026 starting prices, labelled as such. At the full announced rise, every starting variant here stays under ₹10 lakh on-road in our estimate — the closest is the Kia Syros base at about ₹9,99,724, under the line by only about ₹276, so a higher insurance quote can push it over. Tata, Maruti and Hyundai have announced January 2027 price rises of up to ₹30,000–₹35,000 on select models. The exact rise for each car here is not announced, so this is a warning, not a promise. But the maths is tight: with 10% road tax and ₹55,000 of other charges, any ex-showroom price above about ₹8,59,091 crosses ₹10 lakh on-road. The Syros base variant is already close to that line.
 
 December offers ended on 31 December 2026 and January 2027 hikes now apply, so ask the dealer in writing for your variant's exact January price. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every announced rise, and our [December discounts expiry update](/blog/car-discounts-december-2026-india/) explains what ended.
 

@@ -1,12 +1,12 @@
 ---
-title: "VinFast VF5 Spied Again in India: ₹12 Lakh Expected"
-description: "VinFast VF5 spied testing in India again, with a design patent filed. Expected ₹12 lakh price, 370km range, EMI ₹19,928 and rivals compared."
+title: "VinFast VF5 spied testing in India again: what to expect"
+description: "VinFast VF5 spied testing in India again, with a design patent filed. Expected ₹12 lakh price, 370km range, EMI ₹21,041 and rivals compared."
 pubDate: 2026-12-30T18:00:00+05:30
 updatedDate: 2027-01-01
 category: Car News
 tags: [vinfast vf5, vinfast vf5 price, electric cars, upcoming cars]
-image: /images/vinfast-vf5-spied-again-india-expected-price.jpg
-imageAlt: "Blue VinFast VF5 front three-quarter view with a bold yellow VF5 Spied Again banner"
+image: /images/vinfast-vf5-spied-again-india-expected-price-clean.jpg
+imageAlt: "Blue VinFast VF5 front three-quarter view"
 author: Car Bhaiya Editorial Team
 draft: false
 featured: true
@@ -19,7 +19,7 @@ The **VinFast VF5 price** in India is expected to start at about **₹12 lakh** 
 - **Spied again:** a fresh sighting was reported today, 30 December, along with a recent design patent filing in India.
 - **Expected price:** about ₹12 lakh to start in most reports; some say ₹10–12 lakh, a few say ₹15–17 lakh. Reports differ.
 - **Range:** the facelifted global model claims 370km (NEDC) from a 43kWh battery. India-spec details are not confirmed.
-- **EMI:** at ₹12 lakh, EMI works out to ₹19,928/month (20% down, 5 years, 9% interest).
+- **EMI:** at ₹12 lakh, EMI works out to ₹21,041/month (80% on-road loan, 20% of on-road upfront, 5 years, 9% interest).
 
 ## What happened today
 
@@ -43,13 +43,13 @@ NEDC range figures look better than real-world range. If the 43kWh version comes
 
 Price reports do not agree. Today's report expects ₹10–12 lakh. Other trackers expect a start around ₹12 lakh, and one list says ₹15–17 lakh. Until VinFast speaks, plan with scenarios. Our on-road estimate adds ₹55,000 for insurance and other charges plus 1% TCS above ₹10 lakh, with road tax at ₹0 under EV waiver rules in some states. Waivers differ by state — Odisha's ended on 31 December 2026 while Telangana extended to 31 December 2027 — read our [EV road tax waiver guide](/blog/ev-road-tax-waiver-ends-31-december-2026-india/) before you assume ₹0 tax.
 
-| If VF5 starts at (expected) | Est. on-road (tax waiver) | EMI/month |
-| --- | --- | --- |
-| ₹10,00,000 | ₹10,55,000 | ₹16,607 |
-| ₹12,00,000 | ₹12,67,000 | ₹19,928 |
-| ₹15,00,000 | ₹15,70,000 | ₹24,910 |
+| If VF5 starts at (expected) | Est. on-road (tax waiver) | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | --- | --- | ---: |
+| ₹10,00,000 | ₹10,55,000 | ₹17,520 | ₹2,11,000 |
+| ₹12,00,000 | ₹12,67,000 | ₹21,041 | ₹2,53,400 |
+| ₹15,00,000 | ₹15,70,000 | ₹26,072 | ₹3,14,000 |
 
-EMI uses a 20% down payment, 5 years and 9% interest on the ex-showroom price. Check your own numbers with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Check your own numbers with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
 ## Rivals you can buy today
 

@@ -1,6 +1,6 @@
 ---
-title: "BYD Sealion 7 Price ₹42.90 Lakh: Dynamic Up ₹1 Lakh"
-description: "Sealion 7 price in India now starts at ₹42.90 lakh. Dynamic rose ₹1 lakh on 1 Jan 2027; EMI ₹71,243 and on-road maths inside."
+title: "BYD Sealion 7 price rises by ₹1 lakh: is it still worth it?"
+description: "Sealion 7 price in India now starts at ₹42.90 lakh. Dynamic rose ₹1 lakh on 1 Jan 2027; EMI ₹74,614 and on-road maths inside."
 pubDate: 2026-12-28T07:30:00+05:30
 updatedDate: 2027-01-01
 category: Car News
@@ -18,7 +18,7 @@ The **Sealion 7 price** in India now starts at **₹42.90 lakh** ex-showroom. BY
 
 - **Confirmed:** Sealion 7 Dynamic is ₹42.90 lakh (ex-showroom) from 1 January 2027, Dynamic variant only; it was ₹41.90 lakh till 31 December 2026 (BYD India announcement, 31 December 2026).
 - **Exact figure:** The rise is ₹1,00,000, less than the up-to-5% ceiling BYD spoke of earlier. No other BYD model or variant changes price.
-- **EMI:** ₹71,243/month at the new price vs ₹69,582/month at the old price (20% down, 5 years, 9% interest) — ₹1,661/month more for the same car.
+- **EMI:** ₹74,614/month at the new price vs ₹72,937/month at the old price (loan of 80% of the estimated on-road price, 20% of on-road paid upfront, 5 years, 9% interest) — ₹1,677/month more for the same car.
 - **Our verdict:** At ₹42.90 lakh, compare the Dynamic against the Premium again — the gap is now ₹7.00 lakh. Premium and Performance prices are unchanged.
 
 ## Sealion 7 price: what changed on 1 January
@@ -35,14 +35,14 @@ One number worth noticing: after the rise, the gap between the Dynamic and the P
 
 ## The real maths: EMI and on-road price
 
-Here is what the rise does to your monthly payment and total cost. EMI uses 20% down payment, 5-year loan, 9% interest. On-road estimates add 1% TCS and about ₹1.60 lakh insurance and registration; road tax on electric cars is waived or low in many states, but where a full 10% tax applies, add roughly ₹4.19 lakh more.
+Here is what the rise does to your monthly payment and total cost. EMI uses a loan of 80% of the estimated on-road price (20% of on-road paid upfront as cash), 5-year loan, 9% interest. On-road estimates add 1% TCS and about ₹1.60 lakh insurance and registration; road tax on electric cars is waived or low in many states, but where a full 10% tax applies, add roughly ₹4.19 lakh more.
 
 | | Till 31 Dec 2026 | From 1 Jan 2027 |
 |---|---:|---:|
 | Ex-showroom price | ₹41,90,000 | ₹42,90,000 |
-| EMI (20% down, 5 years, 9%) | ₹69,582/month | ₹71,243/month |
+| EMI (80% on-road loan, 5 years, 9%) | ₹72,937/month | ₹74,614/month |
 | Est. on-road (EV tax-waiver state) | About ₹43.92 lakh | About ₹44.93 lakh |
-| Extra over the old price | — | About ₹1.01 lakh on-road, ₹1,661/month EMI |
+| Extra over the old price | — | About ₹1.01 lakh on-road, ₹1,677/month EMI |
 
 Run your own numbers with a different down payment in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
@@ -61,7 +61,7 @@ The Sealion 7 price in India is ₹42.90 lakh to ₹55.90 lakh ex-showroom from 
 It is already on sale in India. The Premium and Performance came first, and the cheaper Dynamic variant joined in August 2026 at an introductory ₹41.90 lakh, which BYD extended till 31 December 2026 before the January rise.
 
 **Is Sealion 7 worth it?**
-At ₹42.90 lakh the Dynamic remains a premium electric SUV with a 71.8 kWh battery and 520 km claimed NEDC range, and its EMI works out to ₹71,243/month (20% down, 5 years, 9%). After the January rise the gap to the bigger-battery Premium is ₹7.00 lakh, so compare both before deciding.
+At ₹42.90 lakh the Dynamic remains a premium electric SUV with a 71.8 kWh battery and 520 km claimed NEDC range, and its EMI works out to ₹74,614/month (80% on-road loan, 20% of on-road upfront, 5 years, 9%). After the January rise the gap to the bigger-battery Premium is ₹7.00 lakh, so compare both before deciding.
 
 **Is Sealion 7 a 7 seater car?**
 No. Despite the name, the Sealion 7 is a 5-seater electric SUV. The "7" is part of BYD's model naming, not the seat count.

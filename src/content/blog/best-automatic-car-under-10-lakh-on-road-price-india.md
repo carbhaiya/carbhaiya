@@ -1,8 +1,8 @@
 ---
-title: "5 Automatic Cars Under ₹10 Lakh On-Road, EMI ₹14,119"
+title: "Automatic cars under ₹10 lakh on-road: which one fits your budget?"
 description: "Best automatic car under 10 lakh on-road in India: Baleno AMT at ₹8.80 lakh, Dzire, Punch and Grand i10 Nios compared with EMI and January hike warning."
 pubDate: 2026-12-30T11:00:00+05:30
-updatedDate: 2026-12-30
+updatedDate: 2027-01-01
 category: Buying Guide
 tags: [best automatic car, automatic car under 10 lakh, maruti baleno amt, maruti dzire amt, tata punch amt]
 image: /images/best-automatic-car-under-10-lakh-baleno-india.jpg
@@ -25,15 +25,15 @@ Most "automatic under ₹10 lakh" lists use the ex-showroom price. That is misle
 
 ## Best automatic cars under ₹10 lakh on-road, compared
 
-Prices are December 2026 ex-showroom figures checked against published December price lists on 30 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a 20% down payment, 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote. You can redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Prices are December 2026 ex-showroom figures checked against published December price lists on 30 December 2026. Our on-road estimate adds 10% road tax and ₹55,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure, so treat this as a planning estimate, not a dealer quote. You can redo the maths for your city with our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Car (automatic variant) | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| Hyundai Grand i10 Nios Corporate AMT | ₹7,22,900 | ₹8,50,190 | ₹14,119 |
-| Maruti Baleno Delta AMT | ₹7,49,900 | ₹8,79,890 | ₹14,612 |
-| Maruti Dzire VXi AMT | ₹7,75,100 | ₹9,07,610 | ₹15,072 |
-| Tata Punch Pure+ AMT | ₹7,79,990 | ₹9,12,989 | ₹15,162 |
-| Maruti Baleno Zeta AMT | ₹8,49,900 | ₹9,89,890 | ₹16,439 |
+| Car (automatic variant) | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| Hyundai Grand i10 Nios Corporate AMT | ₹7,22,900 | ₹8,50,190 | ₹14,119 | ₹1,70,038 |
+| Maruti Baleno Delta AMT | ₹7,49,900 | ₹8,79,890 | ₹14,612 | ₹1,75,978 |
+| Maruti Dzire VXi AMT | ₹7,75,100 | ₹9,07,610 | ₹15,072 | ₹1,81,522 |
+| Tata Punch Pure+ AMT | ₹7,79,990 | ₹9,12,989 | ₹15,162 | ₹1,82,598 |
+| Maruti Baleno Zeta AMT | ₹8,49,900 | ₹9,89,890 | ₹16,439 | ₹1,97,978 |
 
 One number decides this whole list: to stay under ₹10 lakh on-road with our assumptions, the ex-showroom price must be **₹8,59,091 or less**. That is why the Dzire ZXi AMT (₹8,75,700 ex-showroom, about ₹10,18,270 on-road) and the Baleno Alpha AMT miss out, even though both look "under ₹10 lakh" in advertisements.
 
@@ -47,9 +47,11 @@ One number decides this whole list: to stay under ₹10 lakh on-road with our as
 
 **Tata Punch Pure+ AMT** is for buyers who want a tall, SUV-like seating position and high ground clearance for bad roads. It is five-star rated too (30.58/32), but its claimed AMT mileage of 18.8 kmpl is well below the Baleno's, so running costs will be higher. Safety-first buyers should also see our [safest cars under ₹10 lakh list](/blog/safest-car-under-10-lakh-on-road-price-india/).
 
-## Buy now or wait for January?
+## January 2027 prices: what changes?
 
-Maruti Suzuki has announced a January 2027 price rise of up to ₹30,000 on select models, and Hyundai has announced up to ₹30,000 as well. If the full rise lands on the Baleno Zeta AMT, its on-road price crosses ₹10 lakh. The Delta AMT, Dzire VXi AMT and Grand i10 Nios Corporate AMT have enough headroom to stay under the line. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. If you have decided on the Zeta AMT, booking in December protects you only if the invoice is also raised in December — confirm this with the dealer in writing.
+**Update, 1 January 2027:** January prices now apply, but no maker had published a variant-wise January price list when we checked on 1 January — only announced "up to" rises. The table is December 2026 prices, labelled as such. At the full announced rise, four of these five stay under ₹10 lakh on-road (Grand i10 Nios Corporate AMT about ₹8,83,190, Baleno Delta AMT about ₹9,12,890, Dzire VXi AMT about ₹9,40,610, Punch Pure+ AMT about ₹9,51,489); only the Baleno Zeta AMT crosses, to about ₹10,22,890.
+
+Maruti Suzuki has announced a January 2027 price rise of up to ₹30,000 on select models, and Hyundai has announced up to ₹30,000 as well. If the full rise lands on the Baleno Zeta AMT, its on-road price crosses ₹10 lakh. The Delta AMT, Dzire VXi AMT and Grand i10 Nios Corporate AMT have enough headroom to stay under the line. Our [January 2027 price hike tracker](/car-price-hike-january-2027/) lists every brand's announced rise. December prices have ended — confirm your variant's exact January price and invoice date with the dealer in writing.
 
 ## Frequently asked questions
 

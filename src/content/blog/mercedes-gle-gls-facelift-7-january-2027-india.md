@@ -1,5 +1,5 @@
 ---
-title: "Mercedes GLE Facelift 7 Jan: 3,000 New Parts, ₹1.05 Crore"
+title: "Mercedes GLE facelift arrives in January: what changes inside"
 description: "Mercedes GLE price is expected from ₹1.05 crore when the facelift launches on 7 January 2027 with the GLS. On-road price, EMI and wait-or-buy verdict."
 pubDate: 2026-12-29T07:30:00+05:30
 updatedDate: 2027-01-01
@@ -23,15 +23,15 @@ The **Mercedes GLE price** is expected to start at about **₹1.05 crore** when 
 
 ## Mercedes GLE price, on-road price and EMI
 
-Our on-road estimate adds 10% road tax, 1% TCS and ₹3,50,000 for insurance and other charges on a car at this price. Your state tax and insurance quote can change the total a lot, so treat it as an estimate. EMI uses a 20% down payment, 5 years and 9% interest on the ex-showroom price. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Our on-road estimate adds 10% road tax, 1% TCS and ₹3,50,000 for insurance and other charges on a car at this price. Your state tax and insurance quote can change the total a lot, so treat it as an estimate. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Model | Ex-showroom | Est. on-road | EMI/month |
-|---|---:|---:|---:|
-| GLE current base | ₹1,00,00,000 | ₹1,14,50,000 | ₹1,66,067 |
-| GLE facelift expected base | ₹1,05,00,000 | ₹1,20,05,000 | ₹1,74,370 |
-| GLE facelift expected top | ₹1,40,00,000 | ₹1,58,90,000 | ₹2,32,494 |
-| GLS current base | ₹1,37,00,000 | ₹1,55,57,000 | ₹2,27,512 |
-| GLS facelift expected | ₹1,60,00,000 | ₹1,81,10,000 | ₹2,65,707 |
+| Model | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | ---: | ---: | ---: | ---: |
+| GLE current base | ₹1,00,00,000 | ₹1,14,50,000 | ₹1,90,147 | ₹22,90,000 |
+| GLE facelift expected base | ₹1,05,00,000 | ₹1,20,05,000 | ₹1,99,363 | ₹24,01,000 |
+| GLE facelift expected top | ₹1,40,00,000 | ₹1,58,90,000 | ₹2,63,880 | ₹31,78,000 |
+| GLS current base | ₹1,37,00,000 | ₹1,55,57,000 | ₹2,58,350 | ₹31,11,400 |
+| GLS facelift expected | ₹1,60,00,000 | ₹1,81,10,000 | ₹3,00,747 | ₹36,22,000 |
 
 So waiting for the new GLE could cost about ₹5,00,000 more at the base, or roughly ₹8,303/month more EMI on our terms. One more cost to note: Mercedes-Benz is raising prices of its locally made models by up to 2.5% from 1 January 2027. On a ₹1 crore GLE, a full 2.5% rise is ₹2,50,000, about ₹4,152/month more EMI. See our [January 2027 price hike tracker](/car-price-hike-january-2027/) for every brand.
 

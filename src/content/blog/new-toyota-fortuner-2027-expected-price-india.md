@@ -1,8 +1,8 @@
 ---
-title: "New Toyota Fortuner After 10 Years: ₹40 Lakh Expected"
+title: "New Toyota Fortuner is coming: should you wait or buy now?"
 description: "New Toyota Fortuner expected in India in 2027 from about ₹40 lakh, its first full change in 10 years. Expected on-road price, EMI and wait-or-buy verdict."
 pubDate: 2026-12-27T15:14:00+05:30
-updatedDate: 2026-12-27
+updatedDate: 2027-01-01
 category: Upcoming Cars
 tags: [new fortuner, fortuner price, toyota fortuner 2027, upcoming cars, fortuner on road price]
 image: /images/new-toyota-fortuner-2027.jpg
@@ -18,18 +18,18 @@ The **new Fortuner** is expected in India in **2027**, and it matters because th
 
 - **Status: Expected.** Test cars (reported codename 582D) have been spied, and a global debut is expected in 2027, with India a few months later. Reports differ on the exact month.
 - **Expected price:** About **₹40 lakh onwards** ex-showroom. Estimates we checked range from ₹36–49 lakh to ₹40–48.50 lakh, so ₹40 lakh is a planning figure, not a Toyota price.
-- **Expected EMI:** About **₹66,427 a month** at ₹40 lakh (20% down payment, 5 years, 9% interest).
+- **Expected EMI:** About **₹77,055 a month** at ₹40 lakh (20% of on-road paid upfront, 5 years, 9% interest).
 - **Our verdict:** Wait if you can hold on through 2027. Buy the current Fortuner now only if you need the SUV this month or a dealer gives you a written discount you cannot refuse.
 
 ## New Fortuner price: current vs expected, on-road and EMI
 
-Ex-showroom is the price before road tax and insurance. Our on-road estimate adds 10% road tax, 1% TCS (an extra tax on cars above ₹10 lakh) and ₹2,00,000 for insurance and other charges. EMI uses a 20% down payment, a 5-year loan and 9% interest on the ex-showroom price. Your state tax will change the final figure, so run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
+Ex-showroom is the price before road tax and insurance. Our on-road estimate adds 10% road tax, 1% TCS (an extra tax on cars above ₹10 lakh) and ₹2,00,000 for insurance and other charges. EMI uses a loan of 80% of the estimated on-road price (20% of the on-road price paid upfront as cash), 5 years and 9% interest. Your state tax will change the final figure, so run your own numbers in our [EMI Calculator](/tools/emi-calculator/) and [On-Road Price Calculator](/tools/on-road-price-calculator/).
 
-| Fortuner | Status | Ex-showroom | Est. on-road | EMI |
-|---|---|---:|---:|---:|
-| Current Fortuner (base petrol automatic) | On sale now | ₹35.11 lakh | ₹40.97 lakh | ₹58,306/month |
-| New Fortuner (expected starting price) | Expected 2027 | ₹40.00 lakh | ₹46.40 lakh | ₹66,427/month |
-| New Fortuner (expected top end) | Expected 2027 | ₹49.00 lakh | ₹56.39 lakh | ₹81,373/month |
+| Fortuner | Status | Ex-showroom | Est. on-road | EMI/month (80% on-road loan, 5y, 9%) | Upfront cash (20% on-road) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Current Fortuner (base petrol automatic) | On sale now | ₹35.11 lakh | ₹40.97 lakh | ₹68,038 | ₹8,19,400 |
+| New Fortuner (expected starting price) | Expected 2027 | ₹40.00 lakh | ₹46.40 lakh | ₹77,055 | ₹9,28,000 |
+| New Fortuner (expected top end) | Expected 2027 | ₹49.00 lakh | ₹56.39 lakh | ₹93,645 | ₹11,27,800 |
 
 The maths that matters: waiting for the new model could cost about **₹4.89 lakh more** at the entry point, or about **₹8,121 a month** extra in EMI on the same loan terms. That is the price of a 10-year-newer SUV — new design, newer cabin and safety tech are expected, but Toyota has not listed India features yet.
 
