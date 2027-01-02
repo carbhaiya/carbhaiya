@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [dzire on road price, maruti dzire price, dzire emi, dzire zxi price, dzire cng price]
 image: /images/maruti-dzire-on-road-price-emi-clean.jpg
 imageAlt: "Blue Maruti Suzuki Dzire front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -6,7 +6,7 @@ category: Car News
 tags: [car sales december, maruti sales, car sales india, mahindra sales, tata motors sales]
 image: /images/december-car-sales-maruti-stock-india.jpg
 imageAlt: "Red Maruti Suzuki Fronx SUV in full side view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

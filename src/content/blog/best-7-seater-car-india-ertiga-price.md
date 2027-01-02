@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [best 7 seater car, maruti ertiga, nissan gravite, kia carens clavis, 7 seater cars india]
 image: /images/best-7-seater-car-ertiga-india-clean.jpg
 imageAlt: "Maruti Suzuki Ertiga front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

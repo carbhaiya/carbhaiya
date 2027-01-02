@@ -7,7 +7,7 @@ category: Electric Cars
 tags: [electric car, petrol vs ev, running cost, india, ev charging]
 image: /images/petrol-vs-ev.jpg
 imageAlt: "Petrol car and electric car side by side comparing monthly running costs in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---
@@ -121,4 +121,4 @@ New electric options are coming in 2027 — see the [Mahindra Beacon](/blog/mahi
 
 High driving plus home charging: electric wins clearly on running cost. Low driving, no home charging, or frequent long trips: petrol is more practical. Run your own numbers, compare on-road prices, then decide.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Running-cost figures are worked examples using the fuel and electricity prices stated in the article. Your result will differ with local prices, driving pattern and charging mix — run your own numbers in our calculators. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Running-cost figures are worked examples using the fuel and electricity prices stated in the article. Your result will differ with local prices, driving pattern and charging mix — run your own numbers in our calculators. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

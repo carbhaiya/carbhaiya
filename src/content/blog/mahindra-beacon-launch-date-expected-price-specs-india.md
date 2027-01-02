@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [mahindra beacon, mahindra be 07, upcoming cars, electric suv, 7 seater ev, car launch india]
 image: /images/mahindra-beacon-2027-clean.jpg
 imageAlt: "Representative image of a large dark teal 7-seater electric SUV"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

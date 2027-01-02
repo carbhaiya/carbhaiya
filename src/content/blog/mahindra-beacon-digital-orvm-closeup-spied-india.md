@@ -6,7 +6,7 @@ category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, digital orvm, 7 seater electric suv, upcoming mahindra cars]
 image: /images/mahindra-beacon-digital-orvm-closeup-2027.jpg
 imageAlt: "Representative image of a copper-bronze large electric SUV on a coastal road"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

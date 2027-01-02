@@ -7,7 +7,7 @@ category: Car News
 tags: [toyota innova hycross limo, innova hycross limo on road price, innova hycross limo emi, fleet car india, hybrid mpv]
 image: /images/toyota-innova-hycross-limo-2026-clean.jpg
 imageAlt: "White Toyota Innova HyCross Limo front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

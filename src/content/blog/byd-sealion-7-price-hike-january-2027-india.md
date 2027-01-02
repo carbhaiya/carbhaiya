@@ -7,7 +7,7 @@ category: Car News
 tags: [sealion 7 price, byd sealion 7, byd price hike, electric suv india, car price hike january 2027]
 image: /images/byd-sealion-7-price-hike-january-2027-v2-clean.jpg
 imageAlt: "White BYD Sealion 7 front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -6,7 +6,7 @@ category: Buying Guide
 tags: [tata punch price, tata punch, punch on road price, micro suv]
 image: /images/tata-punch-price-india.jpg
 imageAlt: "Blue Tata Punch front three-quarter view, full car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

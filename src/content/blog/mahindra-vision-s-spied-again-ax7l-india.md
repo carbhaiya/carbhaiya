@@ -7,7 +7,7 @@ category: Car News
 tags: [mahindra vision s, mahindra vision s price, small scorpio, car spied india, upcoming cars]
 image: /images/mahindra-vision-s-spied-again-ax7l-india-clean.jpg
 imageAlt: "Representative image of a full boxy olive-green compact SUV on an Indian highway"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -7,7 +7,7 @@ category: Car News
 tags: [jsw combat, jsw motors, plug-in hybrid suv, car price india, car emi, upcoming cars]
 image: /images/jsw-combat-test-drive-clean.jpg
 imageAlt: "Representative image of a dark green boxy plug-in hybrid SUV"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -7,7 +7,7 @@ category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, soft close doors, 7 seater electric suv, upcoming mahindra cars]
 image: /images/mahindra-beacon-soft-close-doors-2027-clean.jpg
 imageAlt: "Copper-bronze three-row electric SUV with frameless windows, representative image"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

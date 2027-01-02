@@ -7,7 +7,7 @@ category: Electric Cars
 tags: [upcoming electric cars, electric suv january 2027, mahindra beacon price, tata safari ev price, hyundai ioniq p price]
 image: /images/3-electric-suvs-january-2027-clean.jpg
 imageAlt: "Large teal electric SUV front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

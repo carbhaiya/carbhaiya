@@ -7,7 +7,7 @@ category: Car News
 tags: [hyundai ni1i, hyundai ni1i price, hyundai fortuner rival, hyundai 7 seater suv, upcoming hyundai cars]
 image: /images/hyundai-ni1i-spied-india-first-time-2027-clean.jpg
 imageAlt: "Large boxy blue three-row SUV on a Himalayan mountain road, representative image"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

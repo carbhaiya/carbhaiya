@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [first car, buying guide, budget, variant, india]
 image: /images/first-car-guide.jpg
 imageAlt: "A family in India taking delivery of their first new car at a dealership"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---
@@ -103,4 +103,4 @@ Keep EMI easy even in a bad month, with fuel, insurance and servicing on top. As
 
 Your first car must fit your budget, roads and family for years. Fix the budget, match fuel to driving, put safety before extras, and test drive before booking.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Prices, offers and waiting periods change by city and month. Use this guide to prepare your budget and shortlist, then confirm the final on-road price and delivery terms with your dealer in writing. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Prices, offers and waiting periods change by city and month. Use this guide to prepare your budget and shortlist, then confirm the final on-road price and delivery terms with your dealer in writing. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

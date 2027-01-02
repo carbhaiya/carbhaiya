@@ -26,7 +26,7 @@ We do not copy articles or photos from other websites. Where a cover image is an
 
 ## Who writes Car Bhaiya
 
-Articles are published by the [Car Bhaiya Editorial Team](/author/car-bhaiya-editorial-team/), which is accountable for their accuracy. We are a small, independent publication, not a dealership, manufacturer or loan agent — we do not sell cars, loans or insurance, and no dealer or manufacturer pays us to recommend a model. Advertising, when enabled, does not decide our conclusions; see our [Editorial Policy](/editorial-policy/).
+Car Bhaiya was founded by **[Nikhil Chaudhary](/author/nikhil-chaudhary/)**, who is also its editor and is accountable for the accuracy of what we publish. We are a small, independent publication, not a dealership, manufacturer or loan agent — we do not sell cars, loans or insurance, and no dealer or manufacturer pays us to recommend a model. Advertising, when enabled, does not decide our conclusions; see our [Editorial Policy](/editorial-policy/).
 
 ## Contact and follow us
 

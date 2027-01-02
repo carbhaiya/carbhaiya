@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [mahindra scorpio n emi 5 lakh down payment, mahindra scorpio n on road price, scorpio n emi, scorpio n down payment, mahindra scorpio n price india]
 image: /images/mahindra-scorpio-n-emi-5-lakh-down-payment-clean.jpg
 imageAlt: "Dark green Mahindra Scorpio N front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

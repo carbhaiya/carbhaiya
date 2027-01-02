@@ -7,7 +7,7 @@ category: Car News
 tags: [car price hike, january 2027, maruti suzuki, hyundai, tata motors, car news india]
 image: /images/january-car-price-hike.jpg
 imageAlt: "Indian family looking at a red SUV in a showroom with a price hike from January 1 graphic showing up to ₹35,000"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

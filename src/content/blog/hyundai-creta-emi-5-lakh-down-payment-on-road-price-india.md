@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [creta on road price, creta price, creta top model price, creta s optional, hyundai creta price india]
 image: /images/hyundai-creta-on-road-price-v3-clean.jpg
 imageAlt: "White Hyundai Creta, full car in frame,"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

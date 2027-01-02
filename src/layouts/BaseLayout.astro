@@ -7,7 +7,7 @@ const {
   description = 'India car news, upcoming cars, electric car guides, prices and practical buying advice with honest numbers.',
   image = '/images/default-cover.jpg',
   imageAlt = 'Car Bhaiya — Ask Bhaiya before you buy a car',
-  type = 'website', pubDate, updatedDate, author = 'Car Bhaiya Editorial Team',
+  type = 'website', pubDate, updatedDate, author = 'Nikhil Chaudhary',
   category, breadcrumbs = [], noindex = false, preloadImage,
 } = Astro.props;
 // Title mein site naam ka suffix nahi (Kendall, 24 Dec 2026) — headline saaf rahegi
@@ -45,7 +45,8 @@ const org = {
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'editorial', url: new URL('/contact/', site).href, availableLanguage: ['en-IN'] }],
   publishingPrinciples: new URL('/editorial-policy/', site).href,
   correctionsPolicy: new URL('/corrections-policy/', site).href,
-  masthead: new URL('/author/car-bhaiya-editorial-team/', site).href,
+  masthead: new URL('/author/nikhil-chaudhary/', site).href,
+  founder: { '@type': 'Person', '@id': new URL('/author/nikhil-chaudhary/#author', site).href, name: 'Nikhil Chaudhary', url: new URL('/author/nikhil-chaudhary/', site).href },
   ...(settings.contactEmail ? { email: settings.contactEmail } : {}),
 };
 const website = {
@@ -67,7 +68,7 @@ if (type === 'article') {
     image: [{ '@type': 'ImageObject', url: imageUrl.href, width: 1200, height: 675 }],
     datePublished: pubDate?.toISOString(),
     dateModified: modifiedDate?.toISOString(),
-    author: { '@type': 'Organization', '@id': new URL('/author/car-bhaiya-editorial-team/#author', site).href, name: author, url: new URL('/author/car-bhaiya-editorial-team/', site).href, sameAs: ['https://x.com/carbhaiya'] },
+    author: { '@type': 'Person', '@id': new URL('/author/nikhil-chaudhary/#author', site).href, name: author, url: new URL('/author/nikhil-chaudhary/', site).href, jobTitle: 'Founder and Editor', worksFor: { '@id': org['@id'] }, sameAs: ['https://x.com/carbhaiya'] },
     publisher: { '@id': org['@id'] },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
     inLanguage: 'en-IN', isAccessibleForFree: true,
@@ -117,7 +118,7 @@ const year = new Date().getFullYear();
   {type === 'article' && pubDate && <meta property="article:published_time" content={pubDate.toISOString()} />}
   {type === 'article' && modifiedDate && <meta property="article:modified_time" content={modifiedDate.toISOString()} />}
   {type === 'article' && category && <meta property="article:section" content={category} />}
-  {type === 'article' && <meta property="article:author" content={new URL('/author/car-bhaiya-editorial-team/', site).href} />}
+  {type === 'article' && <meta property="article:author" content={new URL('/author/nikhil-chaudhary/', site).href} />}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@carbhaiya" />
   <meta name="twitter:creator" content="@carbhaiya" />
@@ -258,7 +259,7 @@ const year = new Date().getFullYear();
       <nav aria-label="Company">
         <p class="footer-head">Car Bhaiya</p>
         <a href="/about/">About</a>
-        <a href="/author/car-bhaiya-editorial-team/">Editorial Team</a>
+        <a href="/author/nikhil-chaudhary/">Nikhil Chaudhary</a>
         <a href="/contact/">Contact</a>
         <a href="/editorial-policy/">Editorial Policy</a>
         <a href="/corrections-policy/">Corrections Policy</a>

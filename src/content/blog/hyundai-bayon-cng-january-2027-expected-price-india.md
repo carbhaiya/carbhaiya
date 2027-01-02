@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [hyundai bayon cng, bayon cng price, cng cars, upcoming cars, bayon mileage]
 image: /images/hyundai-bayon-cng-january-2027-clean.jpg
 imageAlt: "Representative green compact SUV front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

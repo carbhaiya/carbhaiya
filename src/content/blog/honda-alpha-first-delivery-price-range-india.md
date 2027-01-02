@@ -7,7 +7,7 @@ category: Electric Cars
 tags: [honda alpha price, honda alpha, honda alpha ev, electric suv, honda cars]
 image: /images/honda-alpha-first-delivery-india-clean.jpg
 imageAlt: "Honda Alpha electric SUV front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

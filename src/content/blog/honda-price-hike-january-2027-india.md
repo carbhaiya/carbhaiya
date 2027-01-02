@@ -7,7 +7,7 @@ category: Car News
 tags: [honda price hike january 2027, honda amaze price, honda city price, honda elevate price, honda emi]
 image: /images/honda-price-hike-january-2027-v2-clean.jpg
 imageAlt: "Dark Honda Elevate SUV front three-quarter view in a showroom"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [car price hike january 2027, buy car in december, december car offers, car on road price, car emi]
 image: /images/car-price-hike-january-2027-v2-clean.jpg
 imageAlt: "White Hyundai Creta SUV, full car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

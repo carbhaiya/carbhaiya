@@ -7,7 +7,7 @@ category: Electric Cars
 tags: [ev road tax, electric car, telangana ev, odisha ev subsidy, car buying]
 image: /images/ev-road-tax-waiver-ends-31-december-2026-v3-clean.jpg
 imageAlt: "White MG ZS EV electric SUV front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

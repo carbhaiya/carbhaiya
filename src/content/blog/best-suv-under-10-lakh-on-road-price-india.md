@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [suv under 10 lakh, best suv under 10 lakh, tata nexon, maruti brezza, skoda kylaq]
 image: /images/best-suv-under-10-lakh-punch-india-clean.jpg
 imageAlt: "Blue Tata Punch front three-quarter view, full car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

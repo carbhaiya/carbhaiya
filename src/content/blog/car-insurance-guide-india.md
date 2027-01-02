@@ -7,7 +7,7 @@ category: Car Tips
 tags: [car insurance, comprehensive, third party, idv, ncb, india]
 image: /images/car-insurance.jpg
 imageAlt: "Car insurance policy documents and keys on a table in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -141,4 +141,4 @@ Policies are now issued in four separately priced sections with standard wording
 
 Buy insurance for the claim day, not the premium day. Keep valid third-party cover always, choose comprehensive while your car has meaningful value, set realistic IDV, protect NCB on small repairs, and pick add-ons matching your risks.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Insurance rules, premiums and add-on terms vary by insurer and policy wording. Check your policy document and the insurer's official terms before buying or renewing; this guide is general information, not insurance advice. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Insurance rules, premiums and add-on terms vary by insurer and policy wording. Check your policy document and the insurer's official terms before buying or renewing; this guide is general information, not insurance advice. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

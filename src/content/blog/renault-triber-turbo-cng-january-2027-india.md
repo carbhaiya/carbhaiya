@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [renault triber cng, triber cng price, triber cng mileage, 7 seater cng car, upcoming cars january 2027]
 image: /images/renault-triber-turbo-cng-january-2027-clean.jpg
 imageAlt: "Orange Renault Triber facelift front three-quarter view, whole car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

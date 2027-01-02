@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [best cng car, cng car mileage, maruti dzire cng, maruti swift cng, tata punch cng]
 image: /images/best-cng-car-india-swift-dzire-clean.jpg
 imageAlt: "Light green Maruti Suzuki Swift front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [used car buying checklist, used car, second hand car, rc transfer, india]
 image: /images/used-car-checklist-v2-clean.jpg
 imageAlt: "A buyer and mechanic inspecting a used car with the bonnet open"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -159,4 +159,4 @@ New car prices are rising from January 2027 (see our [price hike news](/blog/car
 
 A used car is smart when condition, papers and price all check out. Inspect in daylight, verify originals, confirm RTO steps, let repair costs shape your offer. Seller resisting checks? Walk away.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 2 January 2027; the MoRTH Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 (notified 16 December 2026, effective 1 January 2027). Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, updated 2 January 2027; the MoRTH Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 (notified 16 December 2026, effective 1 January 2027). Registration transfer, tax and loan-closure steps vary by state and RTO. Verify original documents yourself and complete the transfer through official channels before paying the full amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

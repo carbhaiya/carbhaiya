@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [best mileage car, dzire cng, celerio mileage, swift cng, victoris hybrid, running cost]
 image: /images/best-mileage-car-celerio-dzire-india-clean.jpg
 imageAlt: "Blue Maruti Suzuki Celerio front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

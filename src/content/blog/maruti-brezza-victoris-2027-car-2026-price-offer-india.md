@@ -7,7 +7,7 @@ category: Car News
 tags: [brezza price, victoris price, maruti price hike, brezza on road price, upcoming maruti cars]
 image: /images/maruti-brezza-victoris-2027-2026-price-v2-clean.jpg
 imageAlt: "Red Maruti Suzuki Brezza front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

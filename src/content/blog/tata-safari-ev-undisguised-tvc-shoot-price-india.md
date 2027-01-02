@@ -7,7 +7,7 @@ category: Car News
 tags: [tata safari ev, tata safari ev price, tata safari ev launch date, 7 seater electric suv, upcoming tata cars]
 image: /images/tata-safari-ev-undisguised-tvc-shoot-2027-clean.jpg
 imageAlt: "Mint-green three-row electric SUV with black roof on a rocky riverbed, representative image"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

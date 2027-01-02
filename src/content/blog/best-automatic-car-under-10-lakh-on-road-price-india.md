@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [best automatic car, automatic car under 10 lakh, maruti baleno amt, maruti dzire amt, tata punch amt]
 image: /images/best-automatic-car-under-10-lakh-baleno-india-clean.jpg
 imageAlt: "Dark blue Maruti Baleno front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

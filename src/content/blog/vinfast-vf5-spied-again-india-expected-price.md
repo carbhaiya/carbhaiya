@@ -7,7 +7,7 @@ category: Car News
 tags: [vinfast vf5, vinfast vf5 price, electric cars, upcoming cars]
 image: /images/vinfast-vf5-spied-again-india-expected-price-clean.jpg
 imageAlt: "Blue VinFast VF5 front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

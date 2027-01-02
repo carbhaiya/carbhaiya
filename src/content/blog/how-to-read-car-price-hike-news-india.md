@@ -7,7 +7,7 @@ category: Car News
 tags: [car price hike, car news, ex-showroom price, on-road price, india]
 image: /images/car-price-news.jpg
 imageAlt: "Car price list and calculator used to verify a price hike announcement in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -123,4 +123,4 @@ Planning a 2027 launch instead of buying now? Our [Upcoming Cars hub](/upcoming-
 
 A headline is only a starting point. Check your variant price from an official source, note the start date, compare full on-road quotes with discounts, and read booking terms. Then you will know what really changed — and can decide calmly.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Price-hike amounts and dates are as announced by the companies named in the article. Model-wise prices are confirmed only in the manufacturer's official price list — check your variant there before booking. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Price-hike amounts and dates are as announced by the companies named in the article. Model-wise prices are confirmed only in the manufacturer's official price list — check your variant there before booking. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

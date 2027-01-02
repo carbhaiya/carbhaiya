@@ -7,7 +7,7 @@ category: Car News
 tags: [new creta electric, creta electric, hyundai creta electric, electric suv india, car spied india]
 image: /images/new-creta-electric-spied-first-time-india-clean.jpg
 imageAlt: "Current Hyundai Creta Electric in full front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

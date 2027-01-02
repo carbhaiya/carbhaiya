@@ -276,7 +276,7 @@ Sach: badi sites ki ~80% Discover khabar sabke liye ek hi time public hoti hai �
 
 ## TRUST / E-E-A-T CHECKLIST (Kendall, 25 Dec 2026 — "Google ko website aur bharose mand dikhao")
 Har nayi post mein lazmi, publish se pehle tick karo:
-- Byline: Car Bhaiya Editorial Team, author page link; pubDate IST time ke saath; update ho to updatedDate badlo.
+- Byline: Nikhil Chaudhary (founder/editor, Kendall ka faisla 2 Jan 2027 — "Nikhil ke nam se bana do"), author page /author/nikhil-chaudhary/ link; nakli/separate invented author kabhi nahi; pubDate IST time ke saath; update ho to updatedDate badlo.
 - Source credit ek line: khabar kahan se mili (official announcement/filing/report ka naam) + figures kis date check hue. Guide ho to "How this guide was prepared" note.
 - Label saaf: Confirmed / Reported / Expected — expected price/date ko kabhi confirmed mat likho.
 - Image: asli car ki official/licensed photo credit ke saath, ya "Representative image" label; watermark kabhi mat hatao; dusri site/Google Images se copy kabhi nahi.

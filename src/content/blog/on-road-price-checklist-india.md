@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [on road price, ex-showroom price, rto, insurance, tcs, india]
 image: /images/on-road-price.jpg
 imageAlt: "Car buyer checking the on-road price breakup and dealer quotation in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---
@@ -90,4 +90,4 @@ Yes, extras are your choice — get a fresh written quote without them. Compare 
 
 Ex-showroom is only the starting point. Your real budget is on-road: car price plus RTO, insurance, TCS where it applies, and only extras you truly want. Get quotes in writing, compare line by line, check EMI on the final total, and book only when no charge is unexplained.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. RTO tax, registration and other charges vary by state and city. Treat every figure here as a checklist item to verify on your written dealer quote, not as a final price. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. RTO tax, registration and other charges vary by state and city. Treat every figure here as a checklist item to verify on your written dealer quote, not as a final price. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

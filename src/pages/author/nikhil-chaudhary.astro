@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const authorSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: 'https://carbhaiya.in/author/nikhil-chaudhary/',
+  mainEntity: {
+    '@type': 'Person',
+    '@id': 'https://carbhaiya.in/author/nikhil-chaudhary/#author',
+    name: 'Nikhil Chaudhary',
+    url: 'https://carbhaiya.in/author/nikhil-chaudhary/',
+    jobTitle: 'Founder and Editor',
+    description: 'Nikhil Chaudhary is the founder and editor of Car Bhaiya, working on car prices, EMI and on-road calculations and launch news for buyers in India.',
+    worksFor: { '@id': 'https://carbhaiya.in/#organization' },
+    sameAs: ['https://x.com/carbhaiya'],
+    knowsAbout: ['Car prices in India', 'Upcoming car launches in India', 'Electric cars in India', 'Car loans and EMI', 'On-road price'],
+  },
+};
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Nikhil Chaudhary', url: '/author/nikhil-chaudhary/' },
+];
+---
+<BaseLayout
+  title="Nikhil Chaudhary — Founder and Editor, Car Bhaiya"
+  description="Nikhil Chaudhary is the founder and editor of Car Bhaiya, working on car prices, EMI and on-road calculations and launch news for buyers in India."
+  breadcrumbs={breadcrumbs}
+>
+<script type="application/ld+json" set:html={JSON.stringify(authorSchema)} />
+<article class="article">
+  <Breadcrumbs items={breadcrumbs} />
+  <div class="author-box" style="margin-top:20px">
+    <span class="author-initials" aria-hidden="true">NC</span>
+    <div>
+      <h1 style="font-size:30px;margin:0 0 4px">Nikhil Chaudhary</h1>
+      <p>Founder and editor of Car Bhaiya.</p>
+    </div>
+  </div>
+  <p><strong>Nikhil Chaudhary</strong> is the founder and editor of Car Bhaiya. He started the site in December 2026 so that car buyers in India can understand the full cost of a car — on-road price, EMI, running cost and resale thinking — in plain language, before they book.</p>
+  <p>His work at Car Bhaiya covers car prices and price changes, EMI and on-road calculations, upcoming launch news, and buying guides. Expected prices and dates are labelled expected, confirmed figures are separated from estimates, and every calculation shows its assumptions so readers can check the maths themselves.</p>
+  <h2>What he covers</h2>
+  <ul>
+    <li>Car news and price changes in India, explained in buyer terms</li>
+    <li>Upcoming launches, with expected figures clearly separated from confirmed ones</li>
+    <li>On-road prices, EMI and loan maths with the upfront cash shown in rupees</li>
+    <li>Electric cars: running costs, home charging and honest suitability advice</li>
+    <li>Buying decisions: budgets, insurance, used cars and ownership costs</li>
+  </ul>
+  <h2>How he works</h2>
+  <p>Car Bhaiya shows its calculations, labels estimates as estimates, and prefers official manufacturer and government sources for facts. Every news article states its source and the date figures were checked. When prices or rules change, the article and its update date are updated. The standards are set out in the <a href="/editorial-policy/">Editorial Policy</a>, and mistakes are handled under the <a href="/corrections-policy/">Corrections Policy</a>. As editor, Nikhil Chaudhary is accountable for the accuracy of what Car Bhaiya publishes.</p>
+  <h2>What Car Bhaiya does not claim</h2>
+  <ul>
+    <li>Car Bhaiya does not sell cars, loans or insurance, and no dealer or manufacturer pays us to recommend a model.</li>
+    <li>We do not publish fake reviews, fake ratings or invented test-drive impressions. If we have not driven a car, we do not say we have.</li>
+    <li>Expected prices and launch dates are labelled expected — they are not confirmed figures.</li>
+    <li>Illustrations and representative images are labelled as such, never passed off as photos of the real car.</li>
+  </ul>
+  <h2>Contact</h2>
+  <p>Spotted an error or have a topic you want explained? Reach us via the <a href="/contact/">Contact page</a> — corrections are reviewed, normally within two working days. Daily updates are posted at <a href="https://x.com/carbhaiya" rel="me noopener" target="_blank">@carbhaiya on X</a>.</p>
+  <p>Car Bhaiya launched in December 2026 and is written for car buyers in India. {posts.length} articles have been published so far.</p>
+</article>
+<section class="section soft"><div class="wrap">
+  <h2>Latest articles by Nikhil Chaudhary</h2>
+  <div class="grid">{posts.slice(0, 6).map((post) => <PostCard post={post} />)}</div>
+</div></section>
+</BaseLayout>

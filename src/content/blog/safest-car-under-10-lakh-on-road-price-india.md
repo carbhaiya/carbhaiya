@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [safest car under 10 lakh, bharat ncap, hyundai venue, tata punch, skoda kylaq]
 image: /images/safest-car-under-10-lakh-venue-india-clean.jpg
 imageAlt: "Black Hyundai Venue front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

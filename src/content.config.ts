@@ -12,7 +12,7 @@ const blog = defineCollection({
     tags: z.array(z.string()).default([]),
     image: z.string().default('/images/default-cover.jpg'),
     imageAlt: z.string().default('Car Bhaiya car guide'),
-    author: z.string().default('Car Bhaiya Editorial Team'),
+    author: z.string().default('Nikhil Chaudhary'),
     draft: z.boolean().default(false),
     featured: z.boolean().default(false),
   }),

@@ -6,7 +6,7 @@ category: Buying Guide
 tags: [kia seltos price, kia seltos, seltos on road price, compact suv]
 image: /images/kia-seltos-price-india.jpg
 imageAlt: "White Kia Seltos rear three-quarter view, full car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -6,7 +6,7 @@ category: Car News
 tags: [tata curvv cng, tata curvv icng, curvv cng price, cng suv india, car spied india]
 image: /images/tata-curvv-icng-spied-testing-india.jpg
 imageAlt: "Tata Curvv petrol SUV in full front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

@@ -7,7 +7,7 @@ category: Car Tips
 tags: [automatic car, manual car, gearbox, car buying guide, india]
 image: /images/automatic-vs-manual-v2-clean.jpg
 imageAlt: "Automatic car interior and gear lever in Indian city traffic"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -133,4 +133,4 @@ Pick an automatic if city traffic and comfort matter most and your budget allows
 
 Gearbox choice also changes your yearly bill — compare our [car maintenance cost guide](/blog/car-maintenance-cost-india/) and [best mileage car picks](/blog/best-mileage-car-india-dzire-celerio-running-cost/) before booking.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 30 December 2026 with a gearbox-type table and sharper mileage guidance. Mileage and price differences vary by model and variant — compare the official figures for the exact variants you are choosing between, and test-drive both before deciding. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, updated 30 December 2026 with a gearbox-type table and sharper mileage guidance. Mileage and price differences vary by model and variant — compare the official figures for the exact variants you are choosing between, and test-drive both before deciding. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

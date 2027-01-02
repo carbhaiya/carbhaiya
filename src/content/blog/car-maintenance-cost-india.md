@@ -7,7 +7,7 @@ category: Car Tips
 tags: [car maintenance, service cost, tyres, battery, yearly budget, india]
 image: /images/car-maintenance-v2-clean.jpg
 imageAlt: "A mechanic servicing a car at a workshop in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -120,4 +120,4 @@ Maintenance is predictable if you budget: list yearly heads, average big expense
 
 Buying used? Maintenance history is part of the price — use our [used car buying checklist](/blog/used-car-buying-checklist-india/) before paying.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, updated 30 December 2026 with the yearly range and monthly figure up front. Service and parts costs vary by model, city and workshop. Figures here are planning estimates, not quotes — check your car's service schedule and take a written estimate before authorising work. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, updated 30 December 2026 with the yearly range and monthly figure up front. Service and parts costs vary by model, city and workshop. Figures here are planning estimates, not quotes — check your car's service schedule and take a written estimate before authorising work. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*

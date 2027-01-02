@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [hyundai ioniq p, hyundai ioniq p price, hyundai ioniq p cabin spotted, ioniq p launch date, compact electric suv india, upcoming cars, hyundai ev]
 image: /images/hyundai-ioniq-p-cabin-spotted-2027-clean.jpg
 imageAlt: "Representative image of a teal boxy compact electric SUV"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

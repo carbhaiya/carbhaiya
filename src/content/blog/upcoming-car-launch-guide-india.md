@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [upcoming cars, car launch, booking guide, waiting period, india]
 image: /images/upcoming-car-guide.jpg
 imageAlt: "New car under a cover at a launch event representing upcoming cars in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -97,7 +97,7 @@ Production, variant/colour demand and city allocation move the wait — ask for 
 
 Separate estimates from confirmation. Plan with expected price, book early only with written refund terms, keep a buffer, and decide after official price, features and a test drive. Early-booking benefit, without a launch-day surprise.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Expected prices and launch dates are estimates until the manufacturer announces them officially. Booking terms and refund rules vary by dealer — get them in writing before paying any booking amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Expected prices and launch dates are estimates until the manufacturer announces them officially. Booking terms and refund rules vary by dealer — get them in writing before paying any booking amount. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
 
 
 See the live list with dates and expected prices on our [Upcoming Cars in India 2027](/upcoming-cars/) page.

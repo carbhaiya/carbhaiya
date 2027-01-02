@@ -25,10 +25,10 @@ Car Bhaiya publishes original car guides for readers in India. Our aim is to mak
 
 ## Originality and images
 
-- Articles are written by the Car Bhaiya Editorial Team in our own words. We do not copy text from other publications.
+- Articles are written under the byline of Nikhil Chaudhary, Car Bhaiya's founder and editor, in our own words. We do not copy text from other publications.
 - Cover images are original illustrations, representative images, or manufacturer/licensed photos used where permitted — each article states which, with a credit where one is due.
 - Illustrative or AI-generated images are never presented as photographs of a real production car, and watermarks are never removed.
-- We use digital tools, including AI assistance, to organise research and check calculations. Editorial judgement, source selection and final responsibility for every published figure rest with the Car Bhaiya Editorial Team, and no article is published without the checks above.
+- We use digital tools, including AI assistance, to organise research and check calculations. Editorial judgement, source selection and final responsibility for every published figure rest with Nikhil Chaudhary as editor, and no article is published without the checks above.
 
 ## Updates
 
@@ -43,4 +43,4 @@ Car prices, offers, tax rules and launch plans change. Important articles are re
 
 ## Who is responsible
 
-Articles carry the byline of the [Car Bhaiya Editorial Team](/author/car-bhaiya-editorial-team/), which is accountable for their accuracy. Readers who spot an error can report it through our [Contact page](/contact/); how we handle corrections is described in our [Corrections Policy](/corrections-policy/).
+Articles carry the byline of [Nikhil Chaudhary](/author/nikhil-chaudhary/), Car Bhaiya's founder and editor, who is accountable for their accuracy. Readers who spot an error can report it through our [Contact page](/contact/); how we handle corrections is described in our [Corrections Policy](/corrections-policy/).

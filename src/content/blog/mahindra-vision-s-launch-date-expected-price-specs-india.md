@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [mahindra vision s, small scorpio, upcoming cars, compact suv, car launch india, mahindra nu iq]
 image: /images/mahindra-vision-s-2027-clean.jpg
 imageAlt: "Representative image of a boxy yellow compact SUV"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

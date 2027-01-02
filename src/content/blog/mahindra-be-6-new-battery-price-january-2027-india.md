@@ -6,7 +6,7 @@ category: Car News
 tags: [mahindra be 6 price, mahindra xev 9s, electric suv, mahindra]
 image: /images/mahindra-be-6-new-battery-price-january-2027-clean.jpg
 imageAlt: "Orange Mahindra BE 6 electric SUV full front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

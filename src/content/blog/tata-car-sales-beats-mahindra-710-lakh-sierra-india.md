@@ -7,7 +7,7 @@ category: Car News
 tags: [tata car sales, tata punch, tata nexon, tata sierra, mahindra]
 image: /images/tata-car-sales-710-lakh-sierra-india-clean.jpg
 imageAlt: "Yellow Tata Sierra front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

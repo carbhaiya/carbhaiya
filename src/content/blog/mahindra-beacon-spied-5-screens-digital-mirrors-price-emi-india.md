@@ -7,7 +7,7 @@ category: Car News
 tags: [mahindra beacon, mahindra beacon price, mahindra beacon launch date, 7 seater electric suv, upcoming mahindra cars, digital orvm]
 image: /images/mahindra-beacon-spied-5-screens-2027-clean.jpg
 imageAlt: "Representative image of a large teal 7-seater electric SUV"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

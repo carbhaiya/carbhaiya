@@ -6,7 +6,7 @@ category: Buying Guide
 tags: [nexon on road price, tata nexon price, tata nexon, compact suv]
 image: /images/tata-nexon-on-road-price-india-clean.jpg
 imageAlt: "White Tata Nexon rear three-quarter view, full car in frame"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

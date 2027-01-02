@@ -7,7 +7,7 @@ category: Upcoming Cars
 tags: [mercedes gle price, mercedes gle, mercedes gls, upcoming cars, luxury suv]
 image: /images/mercedes-gle-facelift-7-january-2027-india-clean.jpg
 imageAlt: "Mercedes-Benz GLE grey SUV front three-quarter view"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: true
 ---

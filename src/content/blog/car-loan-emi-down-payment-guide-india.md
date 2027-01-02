@@ -7,7 +7,7 @@ category: Buying Guide
 tags: [car loan, emi, down payment, interest, india]
 image: /images/car-loan-emi.jpg
 imageAlt: "Car buyer calculating loan EMI and down payment before buying a car in India"
-author: Car Bhaiya Editorial Team
+author: Nikhil Chaudhary
 draft: false
 featured: false
 ---
@@ -111,4 +111,4 @@ Often yes, but charges may apply. Ask before signing.
 
 Good car loan: down payment leaving savings safe, shortest needed period, EMI payable with fuel, insurance and maintenance. Run the [EMI calculator](/tools/emi-calculator/), compare lenders, read the agreement — then book.
 
-*How this guide was prepared: general guidance by the Car Bhaiya Editorial Team, last updated on the date shown above. Interest rates, fees and eligibility vary by bank and borrower. Example figures in this guide are illustrations with the assumptions shown — confirm your actual EMI and total cost with the lender in writing before signing. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
+*How this guide was prepared: general guidance by Nikhil Chaudhary, last updated on the date shown above. Interest rates, fees and eligibility vary by bank and borrower. Example figures in this guide are illustrations with the assumptions shown — confirm your actual EMI and total cost with the lender in writing before signing. Found an error? Tell us via the [Contact page](/contact/) — see our [Corrections Policy](/corrections-policy/).*
