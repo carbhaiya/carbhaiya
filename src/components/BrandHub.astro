@@ -10,7 +10,8 @@ const breadcrumbs = [
   { name: 'Upcoming Cars', url: '/upcoming-cars/' },
   { name: `Upcoming ${hub.brand} Cars`, url },
 ];
-const title = `Upcoming ${hub.brand} Cars 2027: ${hub.cars.length} Launches, Prices, EMI`;
+const title = hub.seoTitle ?? `Upcoming ${hub.brand} Cars 2027: ${hub.cars.length} Launches, Prices, EMI`;
+const updated = hub.updated ?? UPDATED;
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -22,7 +23,7 @@ const schema = {
 const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
 ---
 <BaseLayout title={`${title}`}
-  description={`${hub.cars.length} upcoming ${hub.brand} cars in India for 2027: ${hub.cars.slice(0, 2).map((c) => c.name.replace(`${hub.brand} `, '').replace('Maruti ', '')).join(', ')}${hub.cars.length > 2 ? ' and more' : ''}. Launch dates, expected prices and EMI.`}
+  description={hub.seoDescription ?? `${hub.cars.length} upcoming ${hub.brand} cars in India for 2027: ${hub.cars.slice(0, 2).map((c) => c.name.replace(`${hub.brand} `, '').replace('Maruti ', '')).join(', ')}${hub.cars.length > 2 ? ' and more' : ''}. Launch dates, expected prices and EMI.`}
   image={hub.image}
   imageAlt={`New ${hub.brand} car launches in India in 2027 — expected launch dates and prices`}
   breadcrumbs={breadcrumbs}>
@@ -30,7 +31,7 @@ const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
 <section class="section"><div class="wrap">
   <Breadcrumbs items={breadcrumbs} />
   <h1 class="hub-title">{title}</h1>
-  <p class="hub-meta">By <a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a> · Updated {UPDATED} · {hub.cars.length} cars</p>
+  <p class="hub-meta">By <a href="/author/car-bhaiya-editorial-team/">Car Bhaiya Editorial Team</a> · Updated {updated} · {hub.cars.length} cars</p>
   <figure class="hub-hero">
     <img src={hub.image}
       srcset={`${hub.image.replace('.jpg', '-480.webp')} 480w, ${hub.image.replace('.jpg', '-800.webp')} 800w, ${hub.image.replace('.jpg', '-1200.webp')} 1200w`}
@@ -67,7 +68,7 @@ const others = BRAND_HUBS.filter((h) => h.slug !== hub.slug);
 
   <div class="section-head hub-head"><h2>Upcoming cars by brand</h2></div>
   <p class="hub-intro">{others.map((h, i) => (<>{i > 0 && ' · '}<a href={`/upcoming-${h.slug}-cars/`}>Upcoming {h.brand} Cars</a></>))} · <a href="/upcoming-cars/">All Upcoming Cars</a></p>
-  <p class="hub-note">Last updated {UPDATED}. Expected prices and launch timing are based on manufacturer statements and industry reports and may change. We update this page when {hub.brand} confirms details.</p>
+  <p class="hub-note">Last updated {updated}. Expected prices and launch timing are based on manufacturer statements and industry reports and may change. We update this page when {hub.brand} confirms details.</p>
 </div></section>
 <style>
   .hub-title{font-size:clamp(28px,4.5vw,42px);letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
